@@ -137,8 +137,9 @@ so the queue and history survive between runs.
    - `LLM_API_KEY` (OpenRouter, `sk-or-v1-...`)
 3. Optional: override the defaults under **Settings → Secrets and variables → Actions →
    Variables**: `LLM_MODEL`, `LLM_FALLBACK_MODELS`, `DAILY_START_TIME`, `DAILY_END_TIME`,
-   `DAILY_WORD_LIMIT`. Without variables, the workflow uses the model chain from
-   [Model choice](#model-choice), 08:00, 17:30 and 20. If you set `LLM_MODEL` as a variable
+   `DAILY_WORD_LIMIT`, `REVIEW_END_TIME`, `REVIEW_INTERVAL_MINUTES`. Without variables, the
+   workflow uses the model chain from [Model choice](#model-choice), new words 08:00–17:40,
+   20 per day, and repeats every 15 minutes until 00:00. If you set `LLM_MODEL` as a variable
    earlier, update or delete it, otherwise it overrides the new default.
 4. Check **Settings → Actions → General → Workflow permissions** allows "Read and write
    permissions". The workflow also requests `contents: write` itself.
@@ -160,21 +161,28 @@ With the GitHub CLI you can set the secrets without them appearing anywhere:
 
 ### Schedule
 
-Cron `7,22,37,52 4-19 * * *` (UTC), i.e. at :07, :22, :37 and :52:
+Cron `7,22,37,52 4-22 * * *` (UTC), i.e. at :07, :22, :37 and :52:
 
 | | UTC+offset | Runs in Berlin time |
 |---|---|---|
-| Winter (CET) | UTC+1 | 05:07 – 20:52 |
-| Summer (CEST) | UTC+2 | 06:07 – 21:52 |
+| Winter (CET) | UTC+1 | 05:07 – 23:52 |
+| Summer (CEST) | UTC+2 | 06:07 – 00:52 (runs after midnight just skip) |
 
-Both cover 06:00–20:30 Berlin, so you can move the window via variables without touching
-cron. The app filters the runs: inside the window, under the daily limit, and at least 25
-minutes after the last send. So sends land every 30 minutes (e.g. 08:07, 08:37, …). If a
-scheduled run is delayed or dropped (GitHub does this under load), the next run 15 minutes
-later picks it up.
+Both cover 06:00–23:59 Berlin, so you can move the window via variables without touching
+cron. The app filters the runs itself:
 
-Note: with runs at :07/:37 and the default 08:00–17:30 window, the last send is at 17:07, so
-the maximum is **19 per day**. Set `DAILY_END_TIME` to `17:40` (repo variable) to get 20.
+| Berlin time | What is sent |
+|---|---|
+| 08:00 – 17:40 (`DAILY_START_TIME`–`DAILY_END_TIME`) | A **new word** every 30 minutes (at least 25 minutes apart) until `DAILY_WORD_LIMIT` (20) is reached: 08:07, 08:37, … 17:37 |
+| After the 20th word (or after 17:40) until 00:00 (`REVIEW_END_TIME`) | A **repeat** of one of today's words every 15 minutes (`REVIEW_INTERVAL_MINUTES`): 17:52, 18:07, … 23:52 |
+
+Repeats are marked "🔁 Wiederholung". They go through today's words, least repeated first,
+so all 20 come back once (about 25 repeats per evening) before any comes back twice. Repeats
+never count toward the daily limit and never use the queue. On a day without new words,
+repeats use the words of the last 7 days. Set `REVIEW_END_TIME` empty to turn repeats off.
+
+If a scheduled run is delayed or dropped (GitHub does this under load), the next run 15
+minutes later picks it up.
 
 ### How state stays consistent
 
@@ -188,6 +196,12 @@ that you did receive.
 
 Each delivery adds two small commits (`chore: claim vocabulary item`,
 `chore: update vocabulary state`) by `github-actions[bot]`. Runs that send nothing don't commit.
+A repeat adds one commit (no write-ahead claim: in the worst case a lost push means one word is
+repeated twice). That is about 65 bot commits per day.
+
+**Actions minutes:** the schedule makes about 76 runs a day of under a minute each. Public
+repos have unlimited minutes. A private repo on the free plan gets 2,000 minutes a month,
+which this would exceed; there, set `REVIEW_END_TIME` empty and narrow the cron hours.
 
 **Public repos:** the database, word history and Actions logs are visible to anyone. Secrets
 stay masked. GitHub may disable scheduled workflows in repos with no activity for 60 days;

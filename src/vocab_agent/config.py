@@ -42,6 +42,9 @@ class Config(BaseModel):
     daily_start_time: str = "08:00"
     daily_end_time: str = "17:30"
     send_first_immediately: bool = True
+    # Repetition of today's words after the new-word window. Empty = off. "00:00" = midnight.
+    review_end_time: str = ""
+    review_interval_minutes: int = Field(default=15, ge=5)
 
     vocabulary_level: str = "B2"
     database_path: str = "data/vocabulary.db"
@@ -53,6 +56,17 @@ class Config(BaseModel):
             msg = f"Time must be HH:MM, got {v!r}"
             raise ValueError(msg)
         return v.strip()
+
+    @field_validator("review_end_time")
+    @classmethod
+    def _validate_review_end(cls, v: str) -> str:
+        v = v.strip()
+        if v in ("", "24:00"):
+            return "00:00" if v else ""
+        if not _TIME_RE.match(v):
+            msg = f"REVIEW_END_TIME must be HH:MM, got {v!r}"
+            raise ValueError(msg)
+        return v
 
     @field_validator("timezone")
     @classmethod
@@ -68,6 +82,10 @@ class Config(BaseModel):
     def _validate_window(self) -> Config:
         if self.start_time >= self.end_time:
             msg = "DAILY_START_TIME must be before DAILY_END_TIME"
+            raise ValueError(msg)
+        end = self.review_end
+        if self.review_enabled and end is not None and end <= self.end_time:
+            msg = "REVIEW_END_TIME must be after DAILY_END_TIME (or 00:00 for midnight)"
             raise ValueError(msg)
         return self
 
@@ -85,6 +103,25 @@ class Config(BaseModel):
     def end_time(self) -> time:
         h, m = self.daily_end_time.split(":")
         return time(int(h), int(m))
+
+    @property
+    def review_enabled(self) -> bool:
+        return bool(self.review_end_time)
+
+    @property
+    def review_end(self) -> time | None:
+        """End of the review window; None means midnight (end of the local day)."""
+        if not self.review_end_time or self.review_end_time in ("00:00", "0:00"):
+            return None
+        h, m = self.review_end_time.split(":")
+        return time(int(h), int(m))
+
+    def in_review_hours(self, t: time) -> bool:
+        """True between DAILY_START_TIME and REVIEW_END_TIME when reviews are enabled."""
+        if not self.review_enabled or t < self.start_time:
+            return False
+        end = self.review_end
+        return end is None or t <= end
 
     @property
     def database_file(self) -> Path:
@@ -210,6 +247,8 @@ def load_config(env_path: str | None = None) -> Config:
         daily_start_time=_str(env, "DAILY_START_TIME", "08:00"),
         daily_end_time=_str(env, "DAILY_END_TIME", "17:30"),
         send_first_immediately=_bool(env.get("SEND_FIRST_IMMEDIATELY"), True),
+        review_end_time=_str(env, "REVIEW_END_TIME", ""),
+        review_interval_minutes=int(_str(env, "REVIEW_INTERVAL_MINUTES", "15")),
         vocabulary_level=_str(env, "VOCABULARY_LEVEL", "B2"),
         database_path=_str(env, "DATABASE_PATH", "data/vocabulary.db"),
     )

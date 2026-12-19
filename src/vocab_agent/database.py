@@ -16,7 +16,7 @@ from vocab_agent.models import DeliveryStatus, QueueStats, VocabularyItem, Vocab
 
 logger = logging.getLogger(__name__)
 
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 
 # Column name -> SQL type/definition used when adding to an older table.
 COLUMNS: dict[str, str] = {
@@ -126,6 +126,14 @@ class Database:
             conn.execute(
                 "CREATE TABLE IF NOT EXISTS scheduler_state (key TEXT PRIMARY KEY, value TEXT)"
             )
+            # Repetitions of already delivered words (one row per review message).
+            conn.execute(
+                "CREATE TABLE IF NOT EXISTS reviews ("
+                "id INTEGER PRIMARY KEY AUTOINCREMENT, vocabulary_id TEXT NOT NULL, "
+                "sent_ts TIMESTAMP NOT NULL, telegram_message_id INTEGER, "
+                "status TEXT NOT NULL DEFAULT 'delivered')"
+            )
+            conn.execute("CREATE INDEX IF NOT EXISTS idx_reviews_ts ON reviews(sent_ts)")
             # Only write when needed: a no-op run must leave the file byte-identical, so the
             # GitHub workflow does not commit an unchanged database.
             if conn.execute("PRAGMA user_version").fetchone()[0] != SCHEMA_VERSION:
@@ -300,6 +308,54 @@ class Database:
                 " WHERE delivery_status = 'uncertain')"
             ).fetchone()
             return _parse(row["t"]) if row else None
+
+    # ---- reviews (repetition of delivered words) ------------------------------
+    def pick_review_word(self, day: date, tz: ZoneInfo) -> VocabularyRecord | None:
+        """The word to repeat next: today's words, least repeated today first, oldest first.
+
+        On a day without new words, falls back to words from the last 7 days.
+        """
+        start, end = local_day_bounds_utc(day, tz)
+        week_start, _ = local_day_bounds_utc(day - timedelta(days=6), tz)
+        query = (
+            "SELECT v.* FROM vocabulary v LEFT JOIN ("
+            "  SELECT vocabulary_id, COUNT(*) AS n FROM reviews WHERE sent_ts >= ?"
+            "  GROUP BY vocabulary_id) r ON r.vocabulary_id = v.vocabulary_id "
+            "WHERE v.delivery_status = 'delivered' "
+            "AND v.actual_delivery_timestamp >= ? AND v.actual_delivery_timestamp < ? "
+            "ORDER BY COALESCE(r.n, 0), v.actual_delivery_timestamp, v.id LIMIT 1"
+        )
+        with self.connect() as conn:
+            row = conn.execute(query, (_iso(start), _iso(start), _iso(end))).fetchone()
+            if row is None:
+                row = conn.execute(
+                    query, (_iso(week_start), _iso(week_start), _iso(end))
+                ).fetchone()
+            return self._row(row) if row else None
+
+    def add_review(
+        self, vocabulary_id: str, when: datetime, message_id: int | None, status: str
+    ) -> None:
+        with self.connect() as conn:
+            conn.execute(
+                "INSERT INTO reviews (vocabulary_id, sent_ts, telegram_message_id, status) "
+                "VALUES (?, ?, ?, ?)",
+                (vocabulary_id, _iso(when), message_id, status),
+            )
+
+    def last_review_time(self) -> datetime | None:
+        with self.connect() as conn:
+            row = conn.execute("SELECT MAX(sent_ts) AS t FROM reviews").fetchone()
+            return _parse(row["t"]) if row else None
+
+    def review_count_on(self, day: date, tz: ZoneInfo) -> int:
+        start, end = local_day_bounds_utc(day, tz)
+        with self.connect() as conn:
+            return conn.execute(
+                "SELECT COUNT(*) FROM reviews WHERE status = 'delivered' "
+                "AND sent_ts >= ? AND sent_ts < ?",
+                (_iso(start), _iso(end)),
+            ).fetchone()[0]
 
     def queue_stats(self, today: date, tz: ZoneInfo) -> QueueStats:
         with self.connect() as conn:

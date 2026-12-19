@@ -23,6 +23,8 @@ DUE_TOLERANCE = timedelta(seconds=5)
 MAX_REQUESTS_PER_REFILL = 3
 TICK_MIN_GAP = timedelta(minutes=25)  # absorbs cron jitter, prevents double sends
 TICK_MAX_REFILL_REQUESTS = 2  # keep each scheduled run short
+REVIEW_GAP_SLACK = timedelta(minutes=5)  # review gap = REVIEW_INTERVAL_MINUTES minus this
+REVIEW_HEADER = "🔁 <b>Wiederholung</b>"
 
 
 @dataclass
@@ -214,13 +216,17 @@ class VocabularyAgent:
         if problems:
             return TickResult("error", "; ".join(problems), 2)
         now = self.now()
-        if not self.in_window(now):
+        new_window = self.in_window(now)
+        review_hours = self.config.in_review_hours(now.astimezone(self.config.tz).time())
+        if not new_window and not review_hours:
             return TickResult("skipped", f"outside window ({now:%H:%M %Z})")
         recovered = self.db.recover_interrupted_sends()
         if recovered:
             logger.warning("Marked %d interrupted send(s) as uncertain (never resent)", recovered)
         today = self.delivered_today()
-        if today >= self.config.daily_word_limit:
+        if not new_window or today >= self.config.daily_word_limit:
+            if review_hours:
+                return self._review_tick(now)
             return TickResult("skipped", f"daily limit reached ({today})")
         last = self.db.last_delivery_time()
         if last is not None and now - last < TICK_MIN_GAP:
@@ -239,6 +245,32 @@ class VocabularyAgent:
             german = record.german if record else "?"
             return TickResult("sent", f"{german} (Telegram message {result.message_id})")
         return TickResult("error", f"not sent ({result.outcome}): {result.error}", 1)
+
+    def _review_tick(self, now: datetime) -> TickResult:
+        """Repeat one already delivered word (after today's new words are done)."""
+        times = [t for t in (self.db.last_delivery_time(), self.db.last_review_time()) if t]
+        gap = timedelta(minutes=self.config.review_interval_minutes) - REVIEW_GAP_SLACK
+        if times and now - max(times) < max(gap, timedelta(minutes=1)):
+            minutes = (now - max(times)).total_seconds() / 60
+            return TickResult("skipped", f"last message {minutes:.0f} min ago (review)")
+        if not self.telegram.is_configured():
+            return TickResult("error", "Telegram not configured", 2)
+        record = self.db.pick_review_word(now.astimezone(self.config.tz).date(), self.config.tz)
+        if record is None:
+            return TickResult("skipped", "nothing to review yet")
+        text = f"{REVIEW_HEADER}\n\n{record.to_item().to_telegram_html()}"
+        result = self.telegram.send_html(text)
+        if result.outcome == SendOutcome.OK:
+            self.db.add_review(record.vocabulary_id, self.clock(), result.message_id, "delivered")
+            logger.info("Reviewed %r (message %s)", record.german, result.message_id)
+            return TickResult(
+                "sent", f"review: {record.german} (Telegram message {result.message_id})"
+            )
+        if result.outcome == SendOutcome.UNCERTAIN:
+            # May have arrived: record it so the spacing holds; a review is never retried.
+            self.db.add_review(record.vocabulary_id, self.clock(), None, "uncertain")
+        code = 2 if result.outcome == SendOutcome.CONFIG else 1
+        return TickResult("error", f"review not sent ({result.outcome}): {result.error}", code)
 
     # ---- service -----------------------------------------------------------
     def preflight(self) -> list[str]:
