@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 from pydantic import BaseModel, Field, SecretStr, field_validator, model_validator
 
 OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
-DEFAULT_MODEL = "z-ai/glm-5.3:free"
+DEFAULT_MODEL = "nvidia/nemotron-3.5-super-vl:free"
 
 _TIME_RE = re.compile(r"^([01]?\d|2[0-3]):[0-5]\d$")
 
@@ -29,11 +29,12 @@ class Config(BaseModel):
     llm_base_url: str = OPENROUTER_BASE_URL
     llm_api_key: SecretStr = SecretStr("")
     llm_model: str = DEFAULT_MODEL
+    llm_fallback_models: list[str] = Field(default_factory=list)
     allow_paid_models: bool = False
     openrouter_app_name: str = "German B2 Vocab Agent"
     openrouter_site_url: str = ""
-    llm_timeout_seconds: int = Field(default=120, ge=5)
-    llm_batch_size: int = Field(default=25, ge=1, le=50)
+    llm_timeout_seconds: int = Field(default=150, ge=5)
+    llm_batch_size: int = Field(default=6, ge=1, le=50)
 
     daily_word_limit: int = Field(default=20, ge=1, le=200)
     notification_interval_minutes: int = Field(default=30, ge=1)
@@ -102,6 +103,16 @@ class Config(BaseModel):
     def model_is_free(self) -> bool:
         return self.llm_model.strip().endswith(":free")
 
+    @property
+    def model_chain(self) -> list[str]:
+        """Primary model followed by fallbacks, in order, without duplicates."""
+        chain: list[str] = []
+        for m in [self.llm_model, *self.llm_fallback_models]:
+            m = m.strip()
+            if m and m not in chain:
+                chain.append(m)
+        return chain
+
     def secrets(self) -> list[str]:
         """Secret values that must never appear in logs or output."""
         return [
@@ -137,21 +148,36 @@ class Config(BaseModel):
         return None
 
     def check_free_model_guard(self) -> None:
-        """Refuse paid models unless ALLOW_PAID_MODELS=true is set explicitly."""
-        if self.allow_paid_models:
-            return
-        if not self.model_is_free:
-            msg = (
-                f"LLM_MODEL={self.llm_model!r} is not a free model (must end in ':free'). "
-                "Set ALLOW_PAID_MODELS=true to override."
-            )
-            raise ConfigError(msg)
+        """Validate LLM_MODEL and every LLM_FALLBACK_MODELS entry.
+
+        "~" alias models (which OpenRouter may repoint at any time) are always refused.
+        Models not ending in ":free" are refused unless ALLOW_PAID_MODELS=true.
+        """
+        for name, models in (
+            ("LLM_MODEL", [self.llm_model]),
+            ("LLM_FALLBACK_MODELS", self.llm_fallback_models),
+        ):
+            for model in models:
+                m = model.strip()
+                if m.startswith("~"):
+                    msg = f"{name} contains alias model {m!r}; '~' aliases are not allowed"
+                    raise ConfigError(msg)
+                if not self.allow_paid_models and not m.endswith(":free"):
+                    msg = (
+                        f"{name} contains {m!r}, which is not a free model (must end in "
+                        "':free'). Set ALLOW_PAID_MODELS=true to override."
+                    )
+                    raise ConfigError(msg)
 
 
 def _bool(value: str | None, default: bool) -> bool:
     if value is None or value.strip() == "":
         return default
     return value.strip().lower() in {"1", "true", "yes", "on"}
+
+
+def _list(value: str | None) -> list[str]:
+    return [v.strip() for v in (value or "").split(",") if v.strip()]
 
 
 def _str(env: dict[str, str], key: str, default: str) -> str:
@@ -172,11 +198,12 @@ def load_config(env_path: str | None = None) -> Config:
         llm_base_url=_str(env, "LLM_BASE_URL", OPENROUTER_BASE_URL).rstrip("/"),
         llm_api_key=SecretStr(_str(env, "LLM_API_KEY", "")),
         llm_model=_str(env, "LLM_MODEL", DEFAULT_MODEL),
+        llm_fallback_models=_list(env.get("LLM_FALLBACK_MODELS")),
         allow_paid_models=_bool(env.get("ALLOW_PAID_MODELS"), False),
         openrouter_app_name=_str(env, "OPENROUTER_APP_NAME", "German B2 Vocab Agent"),
         openrouter_site_url=_str(env, "OPENROUTER_SITE_URL", ""),
-        llm_timeout_seconds=int(_str(env, "LLM_TIMEOUT_SECONDS", "120")),
-        llm_batch_size=int(_str(env, "LLM_BATCH_SIZE", "25")),
+        llm_timeout_seconds=int(_str(env, "LLM_TIMEOUT_SECONDS", "150")),
+        llm_batch_size=int(_str(env, "LLM_BATCH_SIZE", "6")),
         daily_word_limit=int(_str(env, "DAILY_WORD_LIMIT", "20")),
         notification_interval_minutes=int(_str(env, "NOTIFICATION_INTERVAL_MINUTES", "30")),
         timezone=_str(env, "TIMEZONE", "Europe/Berlin"),

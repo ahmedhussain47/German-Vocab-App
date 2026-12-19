@@ -84,13 +84,14 @@ class VocabularyAgent:
                     break
                 added = 0
                 for item in result.items:
-                    if self.db.add_item(item, self.config.llm_model):
+                    if self.db.add_item(item, result.model or self.config.llm_model):
                         added += 1
                     else:
                         logger.info("Skipped already-known lemma %r", item.lemma)
                 added_total += added
                 logger.info(
-                    "Generated %d valid items (%d rejected, mode=%s); %d new queued",
+                    "Model %s generated %d valid items (%d rejected, mode=%s); %d new queued",
+                    result.model,
                     len(result.items),
                     len(result.rejected),
                     result.mode,
@@ -260,11 +261,11 @@ class VocabularyAgent:
                 logger.warning("Marked %d interrupted send(s) as uncertain", recovered)
             stats = self.db.queue_stats(self.now().date(), self.config.tz)
             logger.info(
-                "Starting: %d queued, %d/%d delivered today, model %s",
+                "Starting: %d queued, %d/%d delivered today, models %s",
                 stats.pending,
                 stats.delivered_today,
                 self.config.daily_word_limit,
-                self.config.llm_model,
+                " > ".join(self.config.model_chain),
             )
             if stats.pending < self.config.queue_refill_threshold:
                 self.refill_queue()

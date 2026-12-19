@@ -31,29 +31,59 @@ cp .env.example .env    # then fill in the values below
 | `TELEGRAM_CHAT_ID` | Your chat id. For a private chat with the bot it equals your Telegram user id. Send the bot a message first so it is allowed to write to you. |
 | `LLM_API_KEY` | OpenRouter key (`sk-or-v1-...`) from https://openrouter.ai/keys |
 | `LLM_MODEL` | A free OpenRouter model id (must end in `:free`) |
+| `LLM_FALLBACK_MODELS` | Optional, comma-separated free models tried in order when `LLM_MODEL` fails |
 
 All other settings have sensible defaults; see `.env.example`.
 
 ## Model choice
 
-Default: **`z-ai/glm-5.3:free`**. Chosen from OpenRouter's free model list (December 2026)
-because it is a large multilingual model with good German, a long context, and native support
-for `response_format` / structured outputs, which makes the JSON reliable. It is a pinned model
-id, not a `~...-latest` alias that could silently change.
+Free OpenRouter models are often rate-limited upstream (HTTP 429, "temporarily rate-limited
+upstream") or degraded (HTTP 400 "Provider returned error"). So the app uses a primary model
+plus a free-only fallback list. The current defaults come from a live test on 19 Dec 2026:
+one tiny German prompt per free model.
 
-Alternative if it is rate-limited or removed: `google/gemma-4-31b-it:free` (good German, supports
-JSON mode). Check the current list with:
+| Order | Model | Result of the test |
+|---|---|---|
+| `LLM_MODEL` | `nvidia/nemotron-3.5-super-vl:free` | Answered in 3 s with a correct B2 word and sentence; supports structured outputs |
+| fallback 1 | `google/gemma-4-31b-it:free` | Very good German, but 429 (shared upstream pool) at the time |
+| fallback 2 | `z-ai/glm-5.3:free` | Good German, structured outputs, but 429 at the time |
+| fallback 3 | `recursive/flint-v1.1:free` | Answered correctly, but slow (about 20–35 s, reasoning model) |
+| fallback 4 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | Answered, but simpler German |
+
+Not used: `nvidia/nemotron-3-ultra-550b-a55b:free` (400, provider degraded),
+`prime-intellect/intellect-4:free` and `google/gemma-4-26b-a4b-it:free` (429),
+`nvidia/nemotron-3.5-lightning:free` (spent its whole budget reasoning, empty answer),
+`liquid/lfm-3-1.7b:free` (too small, ignored the instructions), and the
+`scaledown/toolcall*` models (tool calls only).
+
+The list changes often. `uv run vocab-agent test-llm` checks every model in the chain once.
+To see all free models:
 
 ```bash
 curl -s https://openrouter.ai/api/v1/models | python -c "import json,sys;[print(m['id']) for m in json.load(sys.stdin)['data'] if m['id'].endswith(':free')]"
 ```
 
+### How fallback works
+
+- Each request names exactly one model. The fallback happens in this app, one model after
+  another. It never uses OpenRouter's `models` array, `openrouter/auto` or `~` alias models.
+- The primary model gets up to 4 attempts, each fallback model up to 2. The app moves to the
+  next model after 429, 5xx, timeouts, provider errors (400), "model not found" (404) or
+  repeated malformed JSON. A refused key (401/402/403) stops immediately, because every model
+  uses the same key.
+- One request is cut off after `LLM_TIMEOUT_SECONDS` (150 s), even if OpenRouter keeps the
+  connection alive, and a model that hangs is not retried. One generation call is capped at
+  5 minutes across all models. If every model fails, delivery
+  continues from the queue and the refill is tried again on a later run.
+- The log line `Model <id> generated N valid items` says which model produced each batch, and
+  the model is stored with every item (`llm_model` column, also in the CSV export).
+
 ### Free-only guard
 
-- The app refuses to start if `LLM_MODEL` does not end in `:free`, unless `ALLOW_PAID_MODELS=true`.
-- It sends exactly one model per request: no `models` fallback array, no `openrouter/auto`.
-- It never changes the model at runtime. On failure it retries with backoff and keeps
-  delivering from the queue.
+- The app refuses to start if `LLM_MODEL` or any entry in `LLM_FALLBACK_MODELS` does not end in
+  `:free`, unless `ALLOW_PAID_MODELS=true`.
+- `~` alias models are always refused, even with `ALLOW_PAID_MODELS=true`.
+- The model list never changes at runtime.
 
 ## Commands
 
@@ -106,8 +136,10 @@ so the queue and history survive between runs.
    - `TELEGRAM_CHAT_ID`
    - `LLM_API_KEY` (OpenRouter, `sk-or-v1-...`)
 3. Optional: override the defaults under **Settings → Secrets and variables → Actions →
-   Variables**: `LLM_MODEL`, `DAILY_START_TIME`, `DAILY_END_TIME`, `DAILY_WORD_LIMIT`.
-   Without variables, the workflow uses `z-ai/glm-5.3:free`, 08:00, 17:30 and 20.
+   Variables**: `LLM_MODEL`, `LLM_FALLBACK_MODELS`, `DAILY_START_TIME`, `DAILY_END_TIME`,
+   `DAILY_WORD_LIMIT`. Without variables, the workflow uses the model chain from
+   [Model choice](#model-choice), 08:00, 17:30 and 20. If you set `LLM_MODEL` as a variable
+   earlier, update or delete it, otherwise it overrides the new default.
 4. Check **Settings → Actions → General → Workflow permissions** allows "Read and write
    permissions". The workflow also requests `contents: write` itself.
 
@@ -163,7 +195,7 @@ the bot's commits normally count as activity, but re-enable the workflow if it e
 
 ## How it works
 
-- **Queue**: items are generated in batches of `LLM_BATCH_SIZE` (25) and kept at least two
+- **Queue**: items are generated in batches of `LLM_BATCH_SIZE` (6; free models need about 10 s per item, and one request may take at most `LLM_TIMEOUT_SECONDS`, 150 s) and kept at least two
   days ahead (40 items). A refill check runs every 20 minutes and after deliveries, with at
   most 3 requests per refill to stay within free-tier limits.
 - **Generation**: the prompt asks for a mix of nouns, verbs, adjectives, adverbs, connectors,

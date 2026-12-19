@@ -168,6 +168,8 @@ def cmd_test_llm(agent: VocabularyAgent, _args: argparse.Namespace) -> int:
     cfg = agent.config
     print(f"Provider: {cfg.llm_base_url}")
     print(f"Model:    {cfg.llm_model}")
+    if cfg.llm_fallback_models:
+        print(f"Fallback: {', '.join(cfg.llm_fallback_models)}")
     if not cfg.llm_api_key.get_secret_value():
         print("FAIL  LLM_API_KEY is not set")
         return 1
@@ -181,8 +183,12 @@ def cmd_test_llm(agent: VocabularyAgent, _args: argparse.Namespace) -> int:
         return 1
     ok = True
     for step, passed, detail in results:
-        ok &= passed
-        print(f"{'OK  ' if passed else 'FAIL'}  {step}: {detail}")
+        # A single model not answering is a warning; "At least one model answers" decides.
+        informational = step.endswith(" answers") and not step.startswith("At least")
+        if not informational:
+            ok &= passed
+        label = "OK  " if passed else ("WARN" if informational else "FAIL")
+        print(f"{label}  {step}: {detail}")
     return 0 if ok else 1
 
 

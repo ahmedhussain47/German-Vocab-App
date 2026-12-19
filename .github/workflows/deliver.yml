@@ -25,11 +25,12 @@ jobs:
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
       LLM_BASE_URL: https://openrouter.ai/api/v1
-      LLM_MODEL: ${{ vars.LLM_MODEL || 'z-ai/glm-5.3:free' }}
+      LLM_MODEL: ${{ vars.LLM_MODEL || 'nvidia/nemotron-3.5-super-vl:free' }}
+      LLM_FALLBACK_MODELS: ${{ vars.LLM_FALLBACK_MODELS || 'google/gemma-4-31b-it:free,z-ai/glm-5.3:free,recursive/flint-v1.1:free,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free' }}
       ALLOW_PAID_MODELS: "false"
       OPENROUTER_APP_NAME: German B2 Vocab Agent
-      LLM_TIMEOUT_SECONDS: "120"
-      LLM_BATCH_SIZE: "25"
+      LLM_TIMEOUT_SECONDS: "150"
+      LLM_BATCH_SIZE: "6"
       DAILY_WORD_LIMIT: ${{ vars.DAILY_WORD_LIMIT || '20' }}
       NOTIFICATION_INTERVAL_MINUTES: "30"
       TIMEZONE: Europe/Berlin
