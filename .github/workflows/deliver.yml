@@ -40,7 +40,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: astral-sh/setup-uv@v10
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           python-version: "3.11"
           enable-cache: true
@@ -58,4 +58,5 @@ jobs:
 
       - name: Persist vocabulary state
         if: always()
-        run: bash .github/scripts/persist-state.sh "chore: update vocabulary state"
+        run: |
+          bash .github/scripts/persist-state.sh "chore: update vocabulary state"
