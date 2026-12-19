@@ -1,0 +1,188 @@
+"""Configuration loaded from environment variables (.env)."""
+
+from __future__ import annotations
+
+import os
+import re
+from datetime import time
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from pydantic import BaseModel, Field, SecretStr, field_validator, model_validator
+
+OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
+DEFAULT_MODEL = "z-ai/glm-5.3:free"
+
+_TIME_RE = re.compile(r"^([01]?\d|2[0-3]):[0-5]\d$")
+
+
+class ConfigError(ValueError):
+    """Raised when the configuration is invalid or unsafe."""
+
+
+class Config(BaseModel):
+    """Application settings. Secrets are SecretStr so they never show in repr/logs."""
+
+    telegram_bot_token: SecretStr = SecretStr("")
+    telegram_chat_id: str = ""
+
+    llm_base_url: str = OPENROUTER_BASE_URL
+    llm_api_key: SecretStr = SecretStr("")
+    llm_model: str = DEFAULT_MODEL
+    allow_paid_models: bool = False
+    openrouter_app_name: str = "German B2 Vocab Agent"
+    openrouter_site_url: str = ""
+    llm_timeout_seconds: int = Field(default=120, ge=5)
+    llm_batch_size: int = Field(default=25, ge=1, le=50)
+
+    daily_word_limit: int = Field(default=20, ge=1, le=200)
+    notification_interval_minutes: int = Field(default=30, ge=1)
+    timezone: str = "Europe/Berlin"
+    daily_start_time: str = "08:00"
+    daily_end_time: str = "17:30"
+    send_first_immediately: bool = True
+
+    vocabulary_level: str = "B2"
+    database_path: str = "data/vocabulary.db"
+
+    @field_validator("daily_start_time", "daily_end_time")
+    @classmethod
+    def _validate_time(cls, v: str) -> str:
+        if not _TIME_RE.match(v.strip()):
+            msg = f"Time must be HH:MM, got {v!r}"
+            raise ValueError(msg)
+        return v.strip()
+
+    @field_validator("timezone")
+    @classmethod
+    def _validate_tz(cls, v: str) -> str:
+        try:
+            ZoneInfo(v)
+        except Exception as e:
+            msg = f"Invalid timezone: {v!r}"
+            raise ValueError(msg) from e
+        return v
+
+    @model_validator(mode="after")
+    def _validate_window(self) -> Config:
+        if self.start_time >= self.end_time:
+            msg = "DAILY_START_TIME must be before DAILY_END_TIME"
+            raise ValueError(msg)
+        return self
+
+    # ---- derived values -------------------------------------------------
+    @property
+    def tz(self) -> ZoneInfo:
+        return ZoneInfo(self.timezone)
+
+    @property
+    def start_time(self) -> time:
+        h, m = self.daily_start_time.split(":")
+        return time(int(h), int(m))
+
+    @property
+    def end_time(self) -> time:
+        h, m = self.daily_end_time.split(":")
+        return time(int(h), int(m))
+
+    @property
+    def database_file(self) -> Path:
+        return Path(self.database_path)
+
+    @property
+    def lock_file(self) -> Path:
+        return self.database_file.with_suffix(".lock")
+
+    @property
+    def queue_refill_threshold(self) -> int:
+        """Refill when fewer than two days' worth of items are queued."""
+        return self.daily_word_limit * 2
+
+    @property
+    def model_is_free(self) -> bool:
+        return self.llm_model.strip().endswith(":free")
+
+    def secrets(self) -> list[str]:
+        """Secret values that must never appear in logs or output."""
+        return [
+            s
+            for s in (
+                self.telegram_bot_token.get_secret_value(),
+                self.llm_api_key.get_secret_value(),
+            )
+            if s
+        ]
+
+    def missing_telegram(self) -> list[str]:
+        missing = []
+        if not self.telegram_bot_token.get_secret_value():
+            missing.append("TELEGRAM_BOT_TOKEN")
+        if not self.telegram_chat_id:
+            missing.append("TELEGRAM_CHAT_ID")
+        return missing
+
+    def missing_llm(self) -> list[str]:
+        missing = []
+        if not self.llm_api_key.get_secret_value():
+            missing.append("LLM_API_KEY")
+        if not self.llm_model:
+            missing.append("LLM_MODEL")
+        return missing
+
+    def llm_key_problem(self) -> str | None:
+        """Catch keys meant for another provider before they are sent to OpenRouter."""
+        key = self.llm_api_key.get_secret_value()
+        if key and "openrouter.ai" in self.llm_base_url and not key.startswith("sk-or-"):
+            return "LLM_API_KEY is not an OpenRouter key (expected it to start with 'sk-or-')"
+        return None
+
+    def check_free_model_guard(self) -> None:
+        """Refuse paid models unless ALLOW_PAID_MODELS=true is set explicitly."""
+        if self.allow_paid_models:
+            return
+        if not self.model_is_free:
+            msg = (
+                f"LLM_MODEL={self.llm_model!r} is not a free model (must end in ':free'). "
+                "Set ALLOW_PAID_MODELS=true to override."
+            )
+            raise ConfigError(msg)
+
+
+def _bool(value: str | None, default: bool) -> bool:
+    if value is None or value.strip() == "":
+        return default
+    return value.strip().lower() in {"1", "true", "yes", "on"}
+
+
+def _str(env: dict[str, str], key: str, default: str) -> str:
+    v = env.get(key)
+    return v.strip() if v and v.strip() else default
+
+
+def load_config(env_path: str | None = None) -> Config:
+    """Load settings from the environment, after reading .env (does not override real env)."""
+    from dotenv import dotenv_values
+
+    file_values = {k: v for k, v in dotenv_values(env_path or ".env").items() if v is not None}
+    env: dict[str, str] = {**file_values, **{k: v for k, v in os.environ.items() if v}}
+
+    return Config(
+        telegram_bot_token=SecretStr(_str(env, "TELEGRAM_BOT_TOKEN", "")),
+        telegram_chat_id=_str(env, "TELEGRAM_CHAT_ID", ""),
+        llm_base_url=_str(env, "LLM_BASE_URL", OPENROUTER_BASE_URL).rstrip("/"),
+        llm_api_key=SecretStr(_str(env, "LLM_API_KEY", "")),
+        llm_model=_str(env, "LLM_MODEL", DEFAULT_MODEL),
+        allow_paid_models=_bool(env.get("ALLOW_PAID_MODELS"), False),
+        openrouter_app_name=_str(env, "OPENROUTER_APP_NAME", "German B2 Vocab Agent"),
+        openrouter_site_url=_str(env, "OPENROUTER_SITE_URL", ""),
+        llm_timeout_seconds=int(_str(env, "LLM_TIMEOUT_SECONDS", "120")),
+        llm_batch_size=int(_str(env, "LLM_BATCH_SIZE", "25")),
+        daily_word_limit=int(_str(env, "DAILY_WORD_LIMIT", "20")),
+        notification_interval_minutes=int(_str(env, "NOTIFICATION_INTERVAL_MINUTES", "30")),
+        timezone=_str(env, "TIMEZONE", "Europe/Berlin"),
+        daily_start_time=_str(env, "DAILY_START_TIME", "08:00"),
+        daily_end_time=_str(env, "DAILY_END_TIME", "17:30"),
+        send_first_immediately=_bool(env.get("SEND_FIRST_IMMEDIATELY"), True),
+        vocabulary_level=_str(env, "VOCABULARY_LEVEL", "B2"),
+        database_path=_str(env, "DATABASE_PATH", "data/vocabulary.db"),
+    )

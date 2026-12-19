@@ -1,0 +1,197 @@
+# German B2 Vocabulary Agent
+
+Sends you one German B2 word or expression on Telegram every 30 minutes, 20 per day, between
+08:00 and 17:30 (Europe/Berlin). Vocabulary is chosen and written by a free LLM on OpenRouter,
+validated, de-duplicated by lemma and queued in SQLite. No interaction is needed after start.
+
+```
+🇩🇪 dennoch
+
+Meaning: Nevertheless / Nonetheless
+
+Example: Es war schwierig. Dennoch haben wir es geschafft.
+
+Translation: It was difficult. Nevertheless, we managed it.
+
+Grammar: When dennoch is in first position, the finite verb comes next.
+```
+
+## Setup
+
+Requirements: Python 3.11+, [uv](https://docs.astral.sh/uv/).
+
+```bash
+uv sync
+cp .env.example .env    # then fill in the values below
+```
+
+| Variable | What to put there |
+|---|---|
+| `TELEGRAM_BOT_TOKEN` | Token from @BotFather (an existing bot is fine; this app only sends) |
+| `TELEGRAM_CHAT_ID` | Your chat id. For a private chat with the bot it equals your Telegram user id. Send the bot a message first so it is allowed to write to you. |
+| `LLM_API_KEY` | OpenRouter key (`sk-or-v1-...`) from https://openrouter.ai/keys |
+| `LLM_MODEL` | A free OpenRouter model id (must end in `:free`) |
+
+All other settings have sensible defaults; see `.env.example`.
+
+## Model choice
+
+Default: **`z-ai/glm-5.3:free`**. Chosen from OpenRouter's free model list (December 2026)
+because it is a large multilingual model with good German, a long context, and native support
+for `response_format` / structured outputs, which makes the JSON reliable. It is a pinned model
+id, not a `~...-latest` alias that could silently change.
+
+Alternative if it is rate-limited or removed: `google/gemma-4-31b-it:free` (good German, supports
+JSON mode). Check the current list with:
+
+```bash
+curl -s https://openrouter.ai/api/v1/models | python -c "import json,sys;[print(m['id']) for m in json.load(sys.stdin)['data'] if m['id'].endswith(':free')]"
+```
+
+### Free-only guard
+
+- The app refuses to start if `LLM_MODEL` does not end in `:free`, unless `ALLOW_PAID_MODELS=true`.
+- It sends exactly one model per request: no `models` fallback array, no `openrouter/auto`.
+- It never changes the model at runtime. On failure it retries with backoff and keeps
+  delivering from the queue.
+
+## Commands
+
+Run with `uv run vocab-agent <command>`:
+
+| Command | Purpose |
+|---|---|
+| `start` | Start the service (runs until stopped). Sends immediately if inside the window, then every 30 min. |
+| `tick [--checkpoint CMD]` | One run: send at most one item if due (window, daily limit, 25-min gap), then exit. Used by GitHub Actions. |
+| `send-now` | Send the next queued item now. Counts toward today's limit. |
+| `today` | Show today's delivery count, e.g. `7/20` |
+| `next` | Show the next scheduled notification and whether the service is running |
+| `queue` | Queue statistics (pending, delivered, failed/uncertain, by category) |
+| `generate [--batches N]` | Generate vocabulary into the queue now |
+| `test-llm` | Test OpenRouter: key is valid, model exists and is free, one tiny request |
+| `export [-o file.csv]` | Export full history to CSV |
+
+Global options: `--env PATH` (alternative .env), `-v` (debug logging).
+
+### Running in the background (Windows)
+
+```powershell
+Start-Process -WindowStyle Hidden -FilePath uv -ArgumentList "run","vocab-agent","start" -WorkingDirectory "<project folder>"
+```
+
+To start automatically at logon, create a Task Scheduler task with trigger "At log on" and
+action `uv run vocab-agent start` (start in: the project folder). Only one instance can run
+at a time (lock file `data/vocabulary.lock`), so a second start exits harmlessly.
+
+Logs: `data/vocab_agent.log` (rotated). Stop the service with Ctrl+C, or end the process.
+
+## Running on GitHub Actions (no computer needed)
+
+The workflow [.github/workflows/deliver.yml](.github/workflows/deliver.yml) runs
+`vocab-agent tick` on GitHub's servers every 15 minutes. Each run sends at most one item and
+then exits. The database `data/vocabulary.db` is committed back to the repo after each change,
+so the queue and history survive between runs.
+
+> **One sender only.** Run *either* GitHub Actions *or* a local `vocab-agent start`, never
+> both. They would each keep their own database and send different words on their own
+> schedules. To switch to local, disable the workflow first, then `git pull` to get the
+> latest `data/vocabulary.db`.
+
+### Setup
+
+1. Push this repo to GitHub (the default branch must be `main`).
+2. Add three repository secrets: **Settings → Secrets and variables → Actions → Secrets → New
+   repository secret**:
+   - `TELEGRAM_BOT_TOKEN`
+   - `TELEGRAM_CHAT_ID`
+   - `LLM_API_KEY` (OpenRouter, `sk-or-v1-...`)
+3. Optional: override the defaults under **Settings → Secrets and variables → Actions →
+   Variables**: `LLM_MODEL`, `DAILY_START_TIME`, `DAILY_END_TIME`, `DAILY_WORD_LIMIT`.
+   Without variables, the workflow uses `z-ai/glm-5.3:free`, 08:00, 17:30 and 20.
+4. Check **Settings → Actions → General → Workflow permissions** allows "Read and write
+   permissions". The workflow also requests `contents: write` itself.
+
+With the GitHub CLI you can set the secrets without them appearing anywhere:
+`gh secret set TELEGRAM_BOT_TOKEN` (it prompts for the value).
+
+### Manual run, logs, pausing
+
+- **Run now:** Actions tab → "Deliver vocabulary" → **Run workflow**, or
+  `gh workflow run deliver.yml`. Outside the time window it exits with
+  `SKIPPED: outside window`.
+- **Logs:** Actions tab → pick a run → job `tick` → step "Deliver at most one item". The last
+  line is `SENT: <word> (Telegram message N)`, `SKIPPED: <reason>` or `ERROR: ...`.
+- **Pause:** Actions tab → "Deliver vocabulary" → **⋯ → Disable workflow** (re-enable the
+  same way), or `gh workflow disable deliver.yml`.
+- A run fails (red) only on real errors: missing secrets, a paid model, a bad OpenRouter key,
+  or a Telegram failure. Skips are green.
+
+### Schedule
+
+Cron `7,22,37,52 4-19 * * *` (UTC), i.e. at :07, :22, :37 and :52:
+
+| | UTC+offset | Runs in Berlin time |
+|---|---|---|
+| Winter (CET) | UTC+1 | 05:07 – 20:52 |
+| Summer (CEST) | UTC+2 | 06:07 – 21:52 |
+
+Both cover 06:00–20:30 Berlin, so you can move the window via variables without touching
+cron. The app filters the runs: inside the window, under the daily limit, and at least 25
+minutes after the last send. So sends land every 30 minutes (e.g. 08:07, 08:37, …). If a
+scheduled run is delayed or dropped (GitHub does this under load), the next run 15 minutes
+later picks it up.
+
+Note: with runs at :07/:37 and the default 08:00–17:30 window, the last send is at 17:07, so
+the maximum is **19 per day**. Set `DAILY_END_TIME` to `17:40` (repo variable) to get 20.
+
+### How state stays consistent
+
+`tick` uses a write-ahead claim. Before calling Telegram it marks the item `sending`, stamps
+the time, and commits and pushes the database (`--checkpoint`). If that push fails, nothing
+is sent. After Telegram confirms, the item becomes `delivered` and the database is pushed
+again. If this second push fails, the next run checks out the `sending` state, marks the item
+`uncertain` (never resent), and counts it for the 25-minute gap. A lost push can therefore
+never cause a duplicate word or a burst. The worst case is one item recorded as `uncertain`
+that you did receive.
+
+Each delivery adds two small commits (`chore: claim vocabulary item`,
+`chore: update vocabulary state`) by `github-actions[bot]`. Runs that send nothing don't commit.
+
+**Public repos:** the database, word history and Actions logs are visible to anyone. Secrets
+stay masked. GitHub may disable scheduled workflows in repos with no activity for 60 days;
+the bot's commits normally count as activity, but re-enable the workflow if it ever stops.
+
+## How it works
+
+- **Queue**: items are generated in batches of `LLM_BATCH_SIZE` (25) and kept at least two
+  days ahead (40 items). A refill check runs every 20 minutes and after deliveries, with at
+  most 3 requests per refill to stay within free-tier limits.
+- **Generation**: the prompt asks for a mix of nouns, verbs, adjectives, adverbs, connectors,
+  verbs with prepositions, Nomen-Verb-Verbindungen, collocations and idioms. It rotates topics
+  and sends the 400 most recent lemmas to avoid.
+- **Structured output**: tries a strict JSON schema first, then JSON mode, then a JSON-only
+  prompt. It remembers which mode works. Every item is validated with Pydantic: required
+  fields, CEFR level, noun article, complete example sentence, translation different from the
+  example. Invalid items are discarded and logged.
+- **Duplicates**: lemmas are normalized (lowercase, articles, `sich`, plural notes removed).
+  An item is rejected if its lemma was ever queued or delivered.
+- **Rate limits**: on HTTP 429 it honours `Retry-After` (up to 120 s, otherwise it gives up
+  until the next refill). Timeouts, 5xx and malformed JSON get exponential backoff with
+  jitter, 4 attempts at most.
+- **Scheduling**: next slot = max(now, window start, last delivery + 30 min). After downtime
+  it sends at most one message immediately, then continues every 30 minutes. Missed slots are
+  skipped, never caught up. Days are counted in local time, so DST is handled. The schedule
+  is derived from the database, so it survives restarts.
+- **Delivery safety**: an item is claimed before sending and marked delivered only after
+  Telegram returns a message id. If it is unclear whether a message arrived (e.g. a read
+  timeout or a crash mid-send), the item is marked `uncertain` and never resent. Connection
+  failures leave it queued and retry in 5 minutes.
+- **Credentials**: never printed. Secrets are `SecretStr`, a log filter redacts them, and
+  `httpx` request logging (which would include the bot token in URLs) is silenced.
+
+## Development
+
+```bash
+uv run pytest        # all external services are mocked
+uv run ruff check src tests
+```

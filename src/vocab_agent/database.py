@@ -1,0 +1,353 @@
+"""SQLite persistence: vocabulary queue, delivery history and scheduler state."""
+
+from __future__ import annotations
+
+import csv
+import logging
+import sqlite3
+import uuid
+from collections.abc import Iterator
+from contextlib import contextmanager
+from datetime import UTC, date, datetime, time, timedelta
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from vocab_agent.models import DeliveryStatus, QueueStats, VocabularyItem, VocabularyRecord
+
+logger = logging.getLogger(__name__)
+
+SCHEMA_VERSION = 2
+
+# Column name -> SQL type/definition used when adding to an older table.
+COLUMNS: dict[str, str] = {
+    "vocabulary_id": "TEXT",
+    "german": "TEXT NOT NULL DEFAULT ''",
+    "lemma": "TEXT NOT NULL DEFAULT ''",
+    "meaning": "TEXT NOT NULL DEFAULT ''",
+    "category": "TEXT NOT NULL DEFAULT 'expression'",
+    "cefr_level": "TEXT NOT NULL DEFAULT 'B2'",
+    "german_example": "TEXT NOT NULL DEFAULT ''",
+    "english_translation": "TEXT NOT NULL DEFAULT ''",
+    "grammatical_info": "TEXT",
+    "article": "TEXT",
+    "plural": "TEXT",
+    "prepositions": "TEXT",
+    "cases": "TEXT",
+    "generation_timestamp": "TIMESTAMP",
+    "scheduled_delivery_timestamp": "TIMESTAMP",
+    "actual_delivery_timestamp": "TIMESTAMP",
+    "telegram_message_id": "INTEGER",
+    "delivery_status": "TEXT NOT NULL DEFAULT 'pending'",
+    "llm_model": "TEXT",
+    "last_error": "TEXT",
+    "created_at": "TIMESTAMP",
+    "updated_at": "TIMESTAMP",
+}
+
+
+def utcnow() -> datetime:
+    return datetime.now(UTC)
+
+
+def _iso(dt: datetime | None) -> str | None:
+    if dt is None:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=UTC)
+    return dt.astimezone(UTC).isoformat()
+
+
+def _parse(value: str | None) -> datetime | None:
+    if not value:
+        return None
+    dt = datetime.fromisoformat(str(value))
+    return dt if dt.tzinfo else dt.replace(tzinfo=UTC)
+
+
+def local_day_bounds_utc(day: date, tz: ZoneInfo) -> tuple[datetime, datetime]:
+    """UTC instants of local midnight at the start and end of `day` (DST-aware)."""
+    start = datetime.combine(day, time(0, 0), tzinfo=tz)
+    end = datetime.combine(day + timedelta(days=1), time(0, 0), tzinfo=tz)
+    return start.astimezone(UTC), end.astimezone(UTC)
+
+
+class Database:
+    def __init__(self, db_path: str | Path):
+        self.db_path = Path(db_path)
+        self.db_path.parent.mkdir(parents=True, exist_ok=True)
+        self._migrate()
+
+    @contextmanager
+    def connect(self) -> Iterator[sqlite3.Connection]:
+        conn = sqlite3.connect(self.db_path, timeout=30)
+        conn.row_factory = sqlite3.Row
+        try:
+            yield conn
+            conn.commit()
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            conn.close()
+
+    # ---- schema / migrations -------------------------------------------
+    def _migrate(self) -> None:
+        with self.connect() as conn:
+            conn.execute("PRAGMA journal_mode=WAL")
+            cols_sql = ",\n".join(f"{name} {sql}" for name, sql in COLUMNS.items())
+            conn.execute(
+                f"CREATE TABLE IF NOT EXISTS vocabulary ("
+                f"id INTEGER PRIMARY KEY AUTOINCREMENT,\n{cols_sql})"
+            )
+            existing = {r["name"] for r in conn.execute("PRAGMA table_info(vocabulary)")}
+            for name, sql in COLUMNS.items():
+                if name not in existing:
+                    logger.info("Migrating: adding column vocabulary.%s", name)
+                    conn.execute(f"ALTER TABLE vocabulary ADD COLUMN {name} {sql}")
+            # Backfill ids for rows created before vocabulary_id existed.
+            for row in conn.execute(
+                "SELECT id FROM vocabulary WHERE vocabulary_id IS NULL OR vocabulary_id = ''"
+            ).fetchall():
+                conn.execute(
+                    "UPDATE vocabulary SET vocabulary_id = ? WHERE id = ?",
+                    (uuid.uuid4().hex, row["id"]),
+                )
+            conn.execute(
+                "CREATE UNIQUE INDEX IF NOT EXISTS idx_vocab_uid ON vocabulary(vocabulary_id)"
+            )
+            conn.execute("CREATE INDEX IF NOT EXISTS idx_vocab_lemma ON vocabulary(lemma)")
+            conn.execute(
+                "CREATE INDEX IF NOT EXISTS idx_vocab_status ON vocabulary(delivery_status)"
+            )
+            conn.execute(
+                "CREATE INDEX IF NOT EXISTS idx_vocab_delivered "
+                "ON vocabulary(actual_delivery_timestamp)"
+            )
+            conn.execute(
+                "CREATE TABLE IF NOT EXISTS scheduler_state (key TEXT PRIMARY KEY, value TEXT)"
+            )
+            # Only write when needed: a no-op run must leave the file byte-identical, so the
+            # GitHub workflow does not commit an unchanged database.
+            if conn.execute("PRAGMA user_version").fetchone()[0] != SCHEMA_VERSION:
+                conn.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")
+
+    def flush(self) -> None:
+        """Merge the WAL into the main file so it can be committed as a single file."""
+        with self.connect() as conn:
+            conn.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+
+    def schema_version(self) -> int:
+        with self.connect() as conn:
+            return conn.execute("PRAGMA user_version").fetchone()[0]
+
+    # ---- key/value state ---------------------------------------------------
+    def set_state(self, key: str, value: str | None) -> None:
+        with self.connect() as conn:
+            conn.execute(
+                "INSERT INTO scheduler_state(key, value) VALUES(?, ?) "
+                "ON CONFLICT(key) DO UPDATE SET value = excluded.value",
+                (key, value),
+            )
+
+    def get_state(self, key: str) -> str | None:
+        with self.connect() as conn:
+            row = conn.execute("SELECT value FROM scheduler_state WHERE key = ?", (key,)).fetchone()
+            return row["value"] if row else None
+
+    # ---- vocabulary ------------------------------------------------------
+    def known_lemmas(self) -> set[str]:
+        with self.connect() as conn:
+            return {r["lemma"] for r in conn.execute("SELECT lemma FROM vocabulary")}
+
+    def recent_lemmas(self, limit: int = 400) -> list[str]:
+        with self.connect() as conn:
+            rows = conn.execute(
+                "SELECT lemma FROM vocabulary ORDER BY id DESC LIMIT ?", (limit,)
+            ).fetchall()
+            return [r["lemma"] for r in rows]
+
+    def is_duplicate(self, lemma: str) -> bool:
+        with self.connect() as conn:
+            return (
+                conn.execute(
+                    "SELECT 1 FROM vocabulary WHERE lemma = ? LIMIT 1", (lemma,)
+                ).fetchone()
+                is not None
+            )
+
+    def add_item(self, item: VocabularyItem, model: str) -> bool:
+        """Queue an item. Returns False if its lemma already exists (any status, any day)."""
+        if self.is_duplicate(item.lemma):
+            return False
+        now = _iso(utcnow())
+        with self.connect() as conn:
+            conn.execute(
+                """INSERT INTO vocabulary (vocabulary_id, german, lemma, meaning, category,
+                   cefr_level, german_example, english_translation, grammatical_info, article,
+                   plural, prepositions, cases, generation_timestamp, delivery_status, llm_model,
+                   created_at, updated_at)
+                   VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                (
+                    uuid.uuid4().hex,
+                    item.german,
+                    item.lemma,
+                    item.meaning,
+                    item.category.value,
+                    item.cefr_level,
+                    item.example,
+                    item.translation,
+                    item.grammar or None,
+                    item.article,
+                    item.plural,
+                    item.prepositions,
+                    item.cases,
+                    now,
+                    DeliveryStatus.PENDING.value,
+                    model,
+                    now,
+                    now,
+                ),
+            )
+        return True
+
+    def next_pending(self) -> VocabularyRecord | None:
+        with self.connect() as conn:
+            row = conn.execute(
+                "SELECT * FROM vocabulary WHERE delivery_status = 'pending' ORDER BY id LIMIT 1"
+            ).fetchone()
+            return self._row(row) if row else None
+
+    def claim(self, vocabulary_id: str) -> bool:
+        """Atomically move an item from pending to sending. False if someone else got it."""
+        with self.connect() as conn:
+            cur = conn.execute(
+                "UPDATE vocabulary SET delivery_status = 'sending', updated_at = ? "
+                "WHERE vocabulary_id = ? AND delivery_status = 'pending'",
+                (_iso(utcnow()), vocabulary_id),
+            )
+            return cur.rowcount == 1
+
+    def release_claim(self, vocabulary_id: str, error: str) -> None:
+        """Return a claimed item to the queue (only when it was definitely not sent)."""
+        self._update(
+            vocabulary_id, delivery_status=DeliveryStatus.PENDING.value, last_error=error[:500]
+        )
+
+    def recover_interrupted_sends(self) -> int:
+        """Items left in 'sending' by a crash may have been delivered: mark them uncertain."""
+        with self.connect() as conn:
+            cur = conn.execute(
+                "UPDATE vocabulary SET delivery_status = 'uncertain', "
+                "last_error = 'process stopped during send', updated_at = ? "
+                "WHERE delivery_status = 'sending'",
+                (_iso(utcnow()),),
+            )
+            return cur.rowcount
+
+    def mark_scheduled(self, vocabulary_id: str, when: datetime) -> None:
+        self._update(vocabulary_id, scheduled_delivery_timestamp=_iso(when))
+
+    def mark_delivered(self, vocabulary_id: str, message_id: int, when: datetime) -> None:
+        self._update(
+            vocabulary_id,
+            delivery_status=DeliveryStatus.DELIVERED.value,
+            telegram_message_id=message_id,
+            actual_delivery_timestamp=_iso(when),
+            last_error=None,
+        )
+
+    def mark_status(self, vocabulary_id: str, status: DeliveryStatus, error: str) -> None:
+        self._update(vocabulary_id, delivery_status=status.value, last_error=error[:500])
+
+    def note_error(self, vocabulary_id: str, error: str) -> None:
+        self._update(vocabulary_id, last_error=error[:500])
+
+    def _update(self, vocabulary_id: str, **fields: object) -> None:
+        fields["updated_at"] = _iso(utcnow())
+        assignments = ", ".join(f"{k} = ?" for k in fields)
+        with self.connect() as conn:
+            conn.execute(
+                f"UPDATE vocabulary SET {assignments} WHERE vocabulary_id = ?",
+                (*fields.values(), vocabulary_id),
+            )
+
+    def get(self, vocabulary_id: str) -> VocabularyRecord | None:
+        with self.connect() as conn:
+            row = conn.execute(
+                "SELECT * FROM vocabulary WHERE vocabulary_id = ?", (vocabulary_id,)
+            ).fetchone()
+            return self._row(row) if row else None
+
+    # ---- delivery accounting --------------------------------------------
+    def delivered_count_on(self, day: date, tz: ZoneInfo) -> int:
+        start, end = local_day_bounds_utc(day, tz)
+        with self.connect() as conn:
+            return conn.execute(
+                "SELECT COUNT(*) FROM vocabulary WHERE delivery_status = 'delivered' "
+                "AND actual_delivery_timestamp >= ? AND actual_delivery_timestamp < ?",
+                (_iso(start), _iso(end)),
+            ).fetchone()[0]
+
+    def last_delivery_time(self) -> datetime | None:
+        with self.connect() as conn:
+            # Uncertain sends count for spacing (they may have arrived), not for the daily limit.
+            row = conn.execute(
+                "SELECT MAX(t) AS t FROM ("
+                " SELECT MAX(actual_delivery_timestamp) AS t FROM vocabulary"
+                " WHERE delivery_status = 'delivered'"
+                " UNION ALL"
+                " SELECT MAX(scheduled_delivery_timestamp) FROM vocabulary"
+                " WHERE delivery_status = 'uncertain')"
+            ).fetchone()
+            return _parse(row["t"]) if row else None
+
+    def queue_stats(self, today: date, tz: ZoneInfo) -> QueueStats:
+        with self.connect() as conn:
+            counts = {
+                r["delivery_status"]: r["n"]
+                for r in conn.execute(
+                    "SELECT delivery_status, COUNT(*) AS n FROM vocabulary GROUP BY delivery_status"
+                )
+            }
+            by_cat = {
+                r["category"]: r["n"]
+                for r in conn.execute(
+                    "SELECT category, COUNT(*) AS n FROM vocabulary "
+                    "WHERE delivery_status = 'pending' GROUP BY category ORDER BY n DESC"
+                )
+            }
+        return QueueStats(
+            pending=counts.get("pending", 0),
+            delivered_today=self.delivered_count_on(today, tz),
+            delivered_total=counts.get("delivered", 0),
+            failed=counts.get("failed", 0),
+            uncertain=counts.get("uncertain", 0),
+            by_category=by_cat,
+        )
+
+    def export_csv(self, output_path: str | Path) -> int:
+        with self.connect() as conn:
+            rows = conn.execute("SELECT * FROM vocabulary ORDER BY id").fetchall()
+        path = Path(output_path)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with path.open("w", newline="", encoding="utf-8-sig") as f:
+            writer = csv.writer(f)
+            if rows:
+                writer.writerow(rows[0].keys())
+            writer.writerows([tuple(r) for r in rows])
+        return len(rows)
+
+    @staticmethod
+    def _row(row: sqlite3.Row) -> VocabularyRecord:
+        d = dict(row)
+        for key in (
+            "generation_timestamp",
+            "scheduled_delivery_timestamp",
+            "actual_delivery_timestamp",
+        ):
+            try:
+                d[key] = _parse(d.get(key))
+            except ValueError:
+                d[key] = None
+        fields = VocabularyRecord.model_fields
+        return VocabularyRecord(**{k: v for k, v in d.items() if k in fields})

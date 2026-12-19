@@ -1,0 +1,61 @@
+name: Deliver vocabulary
+
+on:
+  schedule:
+    # Every 15 min at off-peak minutes, 04:00-19:59 UTC. That covers 06:00-20:30 Berlin in
+    # both winter (UTC+1) and summer (UTC+2). The app checks DAILY_START_TIME/END_TIME in
+    # Europe/Berlin and the 25-minute gap itself, so extra runs simply exit without sending.
+    # 15-minute runs (not 30) mean a delayed or dropped GitHub run costs at most 15 minutes.
+    - cron: "7,22,37,52 4-19 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: vocab-delivery
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LLM_BASE_URL: https://openrouter.ai/api/v1
+      LLM_MODEL: ${{ vars.LLM_MODEL || 'z-ai/glm-5.3:free' }}
+      ALLOW_PAID_MODELS: "false"
+      OPENROUTER_APP_NAME: German B2 Vocab Agent
+      LLM_TIMEOUT_SECONDS: "120"
+      LLM_BATCH_SIZE: "25"
+      DAILY_WORD_LIMIT: ${{ vars.DAILY_WORD_LIMIT || '20' }}
+      NOTIFICATION_INTERVAL_MINUTES: "30"
+      TIMEZONE: Europe/Berlin
+      DAILY_START_TIME: ${{ vars.DAILY_START_TIME || '08:00' }}
+      DAILY_END_TIME: ${{ vars.DAILY_END_TIME || '17:30' }}
+      VOCABULARY_LEVEL: B2
+      DATABASE_PATH: data/vocabulary.db
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v10
+        with:
+          python-version: "3.11"
+          enable-cache: true
+
+      - name: Install
+        run: uv sync --frozen
+
+      # The --checkpoint command commits+pushes the DB with the item marked "sending"
+      # BEFORE the Telegram call. If that push fails, nothing is sent. If the final push
+      # below fails, the next run sees "sending", marks it uncertain and never resends it.
+      - name: Deliver at most one item
+        run: >-
+          uv run --frozen vocab-agent tick
+          --checkpoint "bash .github/scripts/persist-state.sh 'chore: claim vocabulary item'"
+
+      - name: Persist vocabulary state
+        if: always()
+        run: bash .github/scripts/persist-state.sh "chore: update vocabulary state"
