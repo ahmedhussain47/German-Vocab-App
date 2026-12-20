@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 37,
+ "today": 39,
  "exam_list": {
-  "done": 36,
+  "done": 38,
   "total": 109
  },
  "words": [
+  {
+   "word": "der Zusammenschluss",
+   "meaning": "union / merger / alliance",
+   "example": "Der Zusammenschluss der beiden Firmen wurde im März bekannt gegeben.",
+   "translation": "The merger of the two companies was announced in March.",
+   "hint": "Pl. die Zusammenschlüsse",
+   "date": "2026-12-20",
+   "time": "16:52",
+   "exam": true
+  },
+  {
+   "word": "die Eidgenossenschaft",
+   "meaning": "confederation (especially Switzerland)",
+   "example": "Die Schweizerische Eidgenossenschaft ist der offizielle Name der Schweiz.",
+   "translation": "The Swiss Confederation is the official name of Switzerland.",
+   "hint": "Pl. die Eidgenossenschaften",
+   "date": "2026-12-20",
+   "time": "16:52",
+   "exam": true
+  },
   {
    "word": "hinweisen auf",
    "meaning": "to point out / to draw attention to",
