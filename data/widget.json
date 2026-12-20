@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 11,
+ "today": 13,
  "exam_list": {
-  "done": 10,
+  "done": 12,
   "total": 109
  },
  "words": [
+  {
+   "word": "anfügen",
+   "meaning": "to attach / to add",
+   "example": "Bitte fügen Sie Ihrer Bewerbung ein aktuelles Zeugnis an.",
+   "translation": "Please attach a current certificate to your application.",
+   "hint": "+ Dativ + Akkusativ",
+   "date": "2026-12-20",
+   "time": "13:37",
+   "exam": true
+  },
+  {
+   "word": "die Maßnahme",
+   "meaning": "measure / step",
+   "example": "Die Stadt ergreift weitere Maßnahmen gegen die Luftverschmutzung.",
+   "translation": "The city is taking further measures against air pollution.",
+   "hint": "Pl. die Maßnahmen",
+   "date": "2026-12-20",
+   "time": "13:37",
+   "exam": true
+  },
   {
    "word": "beitragen zu",
    "meaning": "to contribute to",
