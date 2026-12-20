@@ -225,3 +225,23 @@ def test_skip_leaves_database_file_unchanged(config, db):
     type(db)(db.db_path)  # re-open runs migrations
     db.flush()
     assert hashlib.sha256(Path(db.db_path).read_bytes()).hexdigest() == mid
+
+
+def test_widget_feed_lists_latest_words_and_only_changes_on_send(config, db, tmp_path):
+    import json as _json
+
+    fill(db, 5)
+    agent, clock, _ = make_agent(config, db)
+    feed = tmp_path / "widget.json"
+    at(agent, clock, 2026, 3, 10, 9, 7)
+    assert agent.write_widget_feed(feed) is True
+    data = _json.loads(feed.read_text(encoding="utf-8"))
+    assert data["today"] == 1
+    w = data["words"][0]
+    assert w["word"] == "tick0" and w["time"] == "09:07" and w["exam"] is False
+    assert {"meaning", "example", "translation", "hint", "date"} <= w.keys()
+    at(agent, clock, 2026, 3, 10, 9, 20)  # skipped tick
+    assert agent.write_widget_feed(feed) is False  # unchanged: no commit
+    at(agent, clock, 2026, 3, 10, 9, 37)
+    assert agent.write_widget_feed(feed) is True
+    assert _json.loads(feed.read_text(encoding="utf-8"))["words"][0]["word"] == "tick1"

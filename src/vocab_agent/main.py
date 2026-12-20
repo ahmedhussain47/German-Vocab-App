@@ -116,6 +116,10 @@ def cmd_tick(agent: VocabularyAgent, args: argparse.Namespace) -> int:
                 return rc == 0
 
         result = agent.tick(before_send=before_send)
+        try:
+            agent.write_widget_feed(agent.config.database_file.parent / "widget.json")
+        except Exception:
+            logging.exception("Could not write the widget feed")
         agent.db.flush()
     finally:
         lock.release()

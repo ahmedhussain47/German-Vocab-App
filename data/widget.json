@@ -1,0 +1,50 @@
+{
+ "timezone": "Europe/Berlin",
+ "today": 3,
+ "exam_list": {
+  "done": 2,
+  "total": 109
+ },
+ "words": [
+  {
+   "word": "zurechtkommen",
+   "meaning": "to cope / to manage",
+   "example": "Nach ein paar Wochen kam sie mit dem neuen System gut zurecht.",
+   "translation": "After a few weeks she coped well with the new system.",
+   "hint": "mit + Dativ",
+   "date": "2026-12-20",
+   "time": "12:12",
+   "exam": true
+  },
+  {
+   "word": "vertraut",
+   "meaning": "familiar / trusted",
+   "example": "Mit den Abläufen im Büro bin ich inzwischen gut vertraut.",
+   "translation": "By now I am well familiar with the office procedures.",
+   "hint": "mit + Dativ",
+   "date": "2026-12-20",
+   "time": "12:12",
+   "exam": true
+  },
+  {
+   "word": "der Ausgleich",
+   "meaning": "balance / compensation",
+   "example": "Sport ist für mich ein wichtiger Ausgleich zur sitzenden Büroarbeit.",
+   "translation": "Sport is an important counterbalance to my sedentary office job.",
+   "hint": "Pl. die Ausgleiche",
+   "date": "2026-12-20",
+   "time": "11:03",
+   "exam": false
+  },
+  {
+   "word": "dennoch",
+   "meaning": "Nevertheless / Nonetheless",
+   "example": "Es war schwierig. Dennoch haben wir es geschafft.",
+   "translation": "It was difficult. Nevertheless, we managed it.",
+   "hint": "",
+   "date": "2026-12-19",
+   "time": "18:35",
+   "exam": false
+  }
+ ]
+}

@@ -320,6 +320,64 @@ class VocabularyAgent:
         )
         return added
 
+    # ---- phone widget feed ------------------------------------------------------
+    def widget_feed(self, limit: int = 40) -> dict:
+        """Small, stable JSON of the latest delivered words for a phone widget.
+
+        Deterministic (no "generated at" time), so it only changes when a word is sent.
+        """
+        tz = self.config.tz
+        with self.db.connect() as conn:
+            rows = conn.execute(
+                "SELECT * FROM vocabulary WHERE delivery_status = 'delivered' "
+                "ORDER BY actual_delivery_timestamp DESC, id DESC LIMIT ?",
+                (limit,),
+            ).fetchall()
+        words = []
+        for row in rows:
+            record = self.db._row(row)
+            item = record.to_item()
+            when = record.actual_delivery_timestamp.astimezone(tz)
+            hint_parts = []
+            if item.plural:
+                hint_parts.append(f"Pl. {item.plural}")
+            if item.prepositions and item.cases:
+                hint_parts.append(f"{item.prepositions} + {item.cases}")
+            elif item.cases:
+                hint_parts.append(f"+ {item.cases}")
+            words.append(
+                {
+                    "word": item.display_headword(),
+                    "meaning": item.meaning,
+                    "example": item.example,
+                    "translation": item.translation,
+                    "hint": " · ".join(hint_parts),
+                    "date": when.date().isoformat(),
+                    "time": when.strftime("%H:%M"),
+                    "exam": record.priority > 0,
+                }
+            )
+        done, _pending, total = self.db.special_progress()
+        today = self.now().date().isoformat()
+        return {
+            "timezone": self.config.timezone,
+            "today": sum(1 for w in words if w["date"] == today),
+            "exam_list": {"done": done, "total": total},
+            "words": words,
+        }
+
+    def write_widget_feed(self, path: Path) -> bool:
+        """Write the widget feed only if it changed. Returns True when the file changed."""
+        text = json.dumps(self.widget_feed(), ensure_ascii=False, indent=1) + "\n"
+        try:
+            if path.read_text(encoding="utf-8") == text:
+                return False
+        except FileNotFoundError:
+            pass
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8", newline="\n")
+        return True
+
     def _send_pronunciation(self, record: VocabularyRecord, reply_to: int | None) -> None:
         """Follow the word with a voice note. Best effort: never affects delivery state."""
         if self.pronouncer is None:

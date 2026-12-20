@@ -12,8 +12,10 @@ export GIT_AUTHOR_EMAIL="41898282+github-actions[bot]@users.noreply.github.com"
 export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME"
 export GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
 
+feed="data/widget.json"  # small public word list for the phone widget
 git add -- "$db"
-if git diff --cached --quiet -- "$db"; then
+[ -f "$feed" ] && git add -- "$feed"
+if git diff --cached --quiet; then
   echo "Vocabulary state unchanged; nothing to commit."
   exit 0
 fi
