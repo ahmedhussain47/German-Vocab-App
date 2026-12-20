@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 31,
+ "today": 33,
  "exam_list": {
-  "done": 30,
+  "done": 32,
   "total": 109
  },
  "words": [
+  {
+   "word": "teilnehmen an",
+   "meaning": "to participate in / to take part in",
+   "example": "Nächste Woche nehme ich an einem Deutschkurs teil.",
+   "translation": "Next week I am taking part in a German course.",
+   "hint": "an + Dativ",
+   "date": "2026-12-20",
+   "time": "16:07",
+   "exam": true
+  },
+  {
+   "word": "sich bewerben um",
+   "meaning": "to apply for",
+   "example": "Ich bewerbe mich um eine Stelle als Datenanalyst.",
+   "translation": "I am applying for a position as a data analyst.",
+   "hint": "um (+ Akk.), bei (+ Dat.) + Akkusativ",
+   "date": "2026-12-20",
+   "time": "16:07",
+   "exam": true
+  },
   {
    "word": "sich wohlfühlen",
    "meaning": "to feel comfortable / at ease",
