@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 13,
+ "today": 15,
  "exam_list": {
-  "done": 12,
+  "done": 14,
   "total": 109
  },
  "words": [
+  {
+   "word": "verbergen",
+   "meaning": "to hide / to conceal",
+   "example": "Er konnte seine Enttäuschung kaum verbergen.",
+   "translation": "He could hardly hide his disappointment.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-20",
+   "time": "13:52",
+   "exam": true
+  },
+  {
+   "word": "ausbremsen",
+   "meaning": "to slow down / to hold back",
+   "example": "Die viele Bürokratie bremst kleine Unternehmen oft aus.",
+   "translation": "All the bureaucracy often holds small companies back.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-20",
+   "time": "13:52",
+   "exam": true
+  },
   {
    "word": "anfügen",
    "meaning": "to attach / to add",
