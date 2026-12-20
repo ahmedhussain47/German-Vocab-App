@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 19,
+ "today": 21,
  "exam_list": {
-  "done": 18,
+  "done": 20,
   "total": 109
  },
  "words": [
+  {
+   "word": "feststellen",
+   "meaning": "to establish / to determine / to notice",
+   "example": "Der Arzt hat keine Verletzung festgestellt.",
+   "translation": "The doctor did not find any injury.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-20",
+   "time": "14:37",
+   "exam": true
+  },
+  {
+   "word": "ermöglichen",
+   "meaning": "to make possible / to enable",
+   "example": "Das Stipendium ermöglicht ihr ein Studium in Deutschland.",
+   "translation": "The scholarship makes it possible for her to study in Germany.",
+   "hint": "+ Dativ + Akkusativ",
+   "date": "2026-12-20",
+   "time": "14:37",
+   "exam": true
+  },
   {
    "word": "beobachten",
    "meaning": "to observe / to watch",
