@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 39,
+ "today": 40,
  "exam_list": {
-  "done": 38,
+  "done": 39,
   "total": 109
  },
  "words": [
+  {
+   "word": "das Gefühl",
+   "meaning": "feeling / emotion",
+   "example": "Ich habe das Gefühl, dass wir etwas vergessen haben.",
+   "translation": "I have the feeling that we have forgotten something.",
+   "hint": "Pl. die Gefühle",
+   "date": "2026-12-20",
+   "time": "17:07",
+   "exam": true
+  },
   {
    "word": "der Zusammenschluss",
    "meaning": "union / merger / alliance",
@@ -394,16 +404,6 @@
    "hint": "Pl. die Ausgleiche",
    "date": "2026-12-20",
    "time": "11:03",
-   "exam": false
-  },
-  {
-   "word": "dennoch",
-   "meaning": "Nevertheless / Nonetheless",
-   "example": "Es war schwierig. Dennoch haben wir es geschafft.",
-   "translation": "It was difficult. Nevertheless, we managed it.",
-   "hint": "",
-   "date": "2026-12-19",
-   "time": "18:35",
    "exam": false
   }
  ]
