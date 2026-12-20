@@ -149,27 +149,30 @@ With the GitHub CLI you can set the secrets without them appearing anywhere:
 
 ### Manual run, logs, pausing
 
-- **Run now:** Actions tab → "Deliver vocabulary" → **Run workflow**, or
-  `gh workflow run deliver.yml`. Outside the time window it exits with
-  `SKIPPED: outside window`.
-- **Logs:** Actions tab → pick a run → job `tick` → step "Deliver at most one item". The last
-  line is `SENT: <word> (Telegram message N)`, `SKIPPED: <reason>` or `ERROR: ...`.
-- **Pause:** Actions tab → "Deliver vocabulary" → **⋯ → Disable workflow** (re-enable the
-  same way), or `gh workflow disable deliver.yml`.
-- A run fails (red) only on real errors: missing secrets, a paid model, a bad OpenRouter key,
-  or a Telegram failure. Skips are green.
+- **Start / restart:** Actions tab → "Deliver vocabulary" → **Run workflow**. Normally not
+  needed: the chain restarts itself, and pushing a change to the workflow starts it too.
+- **Logs:** Actions tab → the running (yellow) run → job `tick` → step "Deliver every 15
+  minutes…". Each tick is a collapsible group ending in `SENT: <word> (Telegram message N)`,
+  `SKIPPED: <reason>` or `ERROR: ...`.
+- **Pause:** first **⋯ → Disable workflow** on "Deliver vocabulary" (stops new runs, including
+  the chain), then cancel the running run. Re-enable and click **Run workflow** to resume.
+- A run ends red only if a tick hit a real error (missing secrets, paid model, bad key,
+  Telegram failure) or the next run could not be started. Skips are normal.
 
 ### Schedule
 
-Cron `7,22,37,52 4-22 * * *` (UTC), i.e. at :07, :22, :37 and :52:
+GitHub's `schedule` trigger is best effort: in practice runs came hours late or not at all.
+So the workflow does not rely on it. One run is a long loop
+([delivery-loop.sh](.github/scripts/delivery-loop.sh)): it runs `tick` at :07, :22, :37 and
+:52 (UTC minutes, the same in Berlin) for about 5 h 20 min, then starts the next run itself
+(`workflow_dispatch`, allowed with the built-in token). It never ends early, even if ticks
+fail, so a broken setup can never turn into a fast loop of failing runs.
 
-| | UTC+offset | Runs in Berlin time |
-|---|---|---|
-| Winter (CET) | UTC+1 | 05:07 – 23:52 |
-| Summer (CEST) | UTC+2 | 06:07 – 00:52 (runs after midnight just skip) |
+The chain is restarted if it ever breaks: by a backup cron every 3 hours (`41 */3 * * *`), by
+any push that changes the workflow, or by **Run workflow**. The concurrency group keeps
+exactly one loop running; extra starts wait and only the newest waiting run is kept.
 
-Both cover 06:00–23:59 Berlin, so you can move the window via variables without touching
-cron. The app filters the runs itself:
+The app filters the ticks itself:
 
 | Berlin time | What is sent |
 |---|---|
@@ -181,8 +184,9 @@ so all 20 come back once (about 25 repeats per evening) before any comes back tw
 never count toward the daily limit and never use the queue. On a day without new words,
 repeats use the words of the last 7 days. Set `REVIEW_END_TIME` empty to turn repeats off.
 
-If a scheduled run is delayed or dropped (GitHub does this under load), the next run 15
-minutes later picks it up.
+Between two runs there is a gap of a minute or two (runner start, install). A tick that
+falls into it is picked up by the first tick of the next run, so at worst one message is
+a few minutes late.
 
 ### How state stays consistent
 
@@ -199,9 +203,10 @@ Each delivery adds two small commits (`chore: claim vocabulary item`,
 A repeat adds one commit (no write-ahead claim: in the worst case a lost push means one word is
 repeated twice). That is about 65 bot commits per day.
 
-**Actions minutes:** the schedule makes about 76 runs a day of under a minute each. Public
-repos have unlimited minutes. A private repo on the free plan gets 2,000 minutes a month,
-which this would exceed; there, set `REVIEW_END_TIME` empty and narrow the cron hours.
+**Actions minutes:** the loop keeps one runner busy around the clock (about 4–5 runs a day).
+That costs nothing in a **public** repo, where minutes are unlimited. A private repo on the free
+plan gets 2,000 minutes a month, which this would use up in under two days, so keep the repo
+public or run the app locally with `vocab-agent start` instead.
 
 **Public repos:** the database, word history and Actions logs are visible to anyone. Secrets
 stay masked. GitHub may disable scheduled workflows in repos with no activity for 60 days;

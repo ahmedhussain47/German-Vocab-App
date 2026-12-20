@@ -1,25 +1,32 @@
 name: Deliver vocabulary
 
+# One run is a long loop (.github/scripts/delivery-loop.sh) that ticks at :07/:22/:37/:52
+# for about 5 h 20 min and then starts the next run itself. GitHub's cron alone proved
+# unreliable (runs hours late or skipped), so cron here is only a backup to restart the chain.
 on:
   schedule:
-    # Every 15 min at off-peak minutes, 04:00-22:59 UTC. That covers 06:00-23:59 Berlin in
-    # both winter (UTC+1) and summer (UTC+2). The app checks the Berlin window (new words
-    # 08:00-17:40, repeats until midnight) and the gaps itself, so extra runs simply exit.
-    # 15-minute runs (not 30) mean a delayed or dropped GitHub run costs at most 15 minutes.
-    - cron: "7,22,37,52 4-22 * * *"
+    - cron: "41 */3 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/deliver.yml"
+      - ".github/scripts/**"
   workflow_dispatch:
 
+# Exactly one loop at a time. A run started while one is active waits; if several wait, GitHub
+# keeps only the newest, so restarts from cron, push and the chain never pile up.
 concurrency:
   group: vocab-delivery
   cancel-in-progress: false
 
 permissions:
-  contents: write
+  contents: write  # commit data/vocabulary.db
+  actions: write   # start the next run of this workflow
 
 jobs:
   tick:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 360
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -51,15 +58,10 @@ jobs:
       - name: Install
         run: uv sync --frozen
 
-      # The --checkpoint command commits+pushes the DB with the item marked "sending"
-      # BEFORE the Telegram call. If that push fails, nothing is sent. If the final push
-      # below fails, the next run sees "sending", marks it uncertain and never resends it.
-      - name: Deliver at most one item
-        run: >-
-          uv run --frozen vocab-agent tick
-          --checkpoint "bash .github/scripts/persist-state.sh 'chore: claim vocabulary item'"
-
-      - name: Persist vocabulary state
-        if: always()
-        run: |
-          bash .github/scripts/persist-state.sh "chore: update vocabulary state"
+      # Each tick uses a write-ahead claim: the DB is pushed with the item marked "sending"
+      # BEFORE the Telegram call (--checkpoint). If that push fails, nothing is sent. If the
+      # push after sending fails, the next tick marks the item uncertain and never resends it.
+      - name: Deliver every 15 minutes, then start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/scripts/delivery-loop.sh
