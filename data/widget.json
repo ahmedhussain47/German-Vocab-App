@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 3,
+ "today": 5,
  "exam_list": {
-  "done": 2,
+  "done": 4,
   "total": 109
  },
  "words": [
+  {
+   "word": "betreffen",
+   "meaning": "to concern / to affect",
+   "example": "Die neue Regelung betrifft alle Mitarbeitenden im Außendienst.",
+   "translation": "The new rule affects all field staff.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-20",
+   "time": "12:37",
+   "exam": true
+  },
+  {
+   "word": "voraussetzen",
+   "meaning": "to require / to assume",
+   "example": "Die Stelle setzt sehr gute Deutschkenntnisse voraus.",
+   "translation": "The position requires very good German skills.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-20",
+   "time": "12:37",
+   "exam": true
+  },
   {
    "word": "zurechtkommen",
    "meaning": "to cope / to manage",
