@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 35,
+ "today": 37,
  "exam_list": {
-  "done": 34,
+  "done": 36,
   "total": 109
  },
  "words": [
+  {
+   "word": "hinweisen auf",
+   "meaning": "to point out / to draw attention to",
+   "example": "Der Lehrer wies uns auf einen wichtigen Fehler hin.",
+   "translation": "The teacher pointed out an important mistake to us.",
+   "hint": "auf + Akkusativ",
+   "date": "2026-12-20",
+   "time": "16:37",
+   "exam": true
+  },
+  {
+   "word": "bestehen aus",
+   "meaning": "to consist of",
+   "example": "Das Team besteht aus fünf Personen aus vier Ländern.",
+   "translation": "The team consists of five people from four countries.",
+   "hint": "aus + Dativ",
+   "date": "2026-12-20",
+   "time": "16:37",
+   "exam": true
+  },
   {
    "word": "verzichten auf",
    "meaning": "to do without / to give up",
