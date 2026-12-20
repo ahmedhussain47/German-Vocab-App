@@ -188,6 +188,22 @@ Between two runs there is a gap of a minute or two (runner start, install). A ti
 falls into it is picked up by the first tick of the next run, so at worst one message is
 a few minutes late.
 
+### Your own word list (sent first)
+
+[data/special_words.json](data/special_words.json) holds your own exam vocabulary (109 words
+from your B1–B2 deck, each with meaning, example, translation and grammar). While any of them
+are still unsent:
+
+- they come **before** AI-generated words: `priority: 2` (revision priorities) first, then
+  `priority: 1`, in file order;
+- **2 words every 15 minutes** (`SPECIAL_WORDS_PER_TICK`), up to **40 per day**
+  (`SPECIAL_DAILY_LIMIT`), then the evening repeats of today's words;
+- each message starts with "⭐ Dein Prüfungswort · n/109".
+
+The list takes about three days. Afterwards it is back to normal: 20 AI words a day, one every
+30 minutes. To add words, append entries to the file and push; the next run imports only new
+words (a word already delivered is not queued again).
+
 ### How state stays consistent
 
 `tick` uses a write-ahead claim. Before calling Telegram it marks the item `sending`, stamps

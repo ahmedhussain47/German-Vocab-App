@@ -45,6 +45,10 @@ class Config(BaseModel):
     # Repetition of today's words after the new-word window. Empty = off. "00:00" = midnight.
     review_end_time: str = ""
     review_interval_minutes: int = Field(default=15, ge=5)
+    # The user's own word list, sent before AI-generated words.
+    special_words_file: str = "data/special_words.json"
+    special_daily_limit: int = Field(default=40, ge=1, le=200)
+    special_words_per_tick: int = Field(default=2, ge=1, le=5)
 
     vocabulary_level: str = "B2"
     database_path: str = "data/vocabulary.db"
@@ -249,6 +253,9 @@ def load_config(env_path: str | None = None) -> Config:
         send_first_immediately=_bool(env.get("SEND_FIRST_IMMEDIATELY"), True),
         review_end_time=_str(env, "REVIEW_END_TIME", ""),
         review_interval_minutes=int(_str(env, "REVIEW_INTERVAL_MINUTES", "15")),
+        special_words_file=_str(env, "SPECIAL_WORDS_FILE", "data/special_words.json"),
+        special_daily_limit=int(_str(env, "SPECIAL_DAILY_LIMIT", "40")),
+        special_words_per_tick=int(_str(env, "SPECIAL_WORDS_PER_TICK", "2")),
         vocabulary_level=_str(env, "VOCABULARY_LEVEL", "B2"),
         database_path=_str(env, "DATABASE_PATH", "data/vocabulary.db"),
     )

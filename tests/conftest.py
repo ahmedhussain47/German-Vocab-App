@@ -126,6 +126,7 @@ def config(tmp_path) -> Config:
         llm_api_key=SecretStr(FAKE_KEY),
         llm_model="test/model:free",
         database_path=str(tmp_path / "vocab.db"),
+        special_words_file=str(tmp_path / "special_words.json"),
         llm_batch_size=5,
         daily_word_limit=20,
     )

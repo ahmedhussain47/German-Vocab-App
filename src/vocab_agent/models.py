@@ -218,6 +218,7 @@ class VocabularyRecord(BaseModel):
     telegram_message_id: int | None = None
     delivery_status: str = DeliveryStatus.PENDING
     llm_model: str | None = None
+    priority: int = 0
 
     def to_item(self) -> VocabularyItem:
         return VocabularyItem.model_construct(

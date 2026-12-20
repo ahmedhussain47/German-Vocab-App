@@ -2,16 +2,19 @@
 
 from __future__ import annotations
 
+import hashlib
+import json
 import logging
 import threading
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime, timedelta
+from pathlib import Path
 
 from vocab_agent.config import Config
 from vocab_agent.database import Database, utcnow
 from vocab_agent.llm import LLMClient, LLMError
-from vocab_agent.models import DeliveryStatus, VocabularyRecord
+from vocab_agent.models import DeliveryStatus, VocabularyItem, VocabularyRecord
 from vocab_agent.scheduler import SchedulerManager, SingleInstanceLock, compute_next_slot
 from vocab_agent.telegram_sender import SendOutcome, SendResult, TelegramSender
 
@@ -25,6 +28,8 @@ TICK_MIN_GAP = timedelta(minutes=25)  # absorbs cron jitter, prevents double sen
 TICK_MAX_REFILL_REQUESTS = 2  # keep each scheduled run short
 REVIEW_GAP_SLACK = timedelta(minutes=5)  # review gap = REVIEW_INTERVAL_MINUTES minus this
 REVIEW_HEADER = "🔁 <b>Wiederholung</b>"
+SPECIAL_HEADER = "⭐ <b>Dein Prüfungswort</b>"
+SPECIAL_MIN_GAP = timedelta(minutes=10)  # special words come every 15 min; allows cron jitter
 
 
 @dataclass
@@ -127,7 +132,7 @@ class VocabularyAgent:
         call. If it returns False the claim is released and nothing is sent (used to persist a
         write-ahead record of the attempt before sending).
         """
-        if self.delivered_today() >= self.config.daily_word_limit:
+        if self.delivered_today() >= self.daily_limit_now():
             return SendResult(SendOutcome.RETRY, error="daily limit reached"), None
         if not self.telegram.is_configured():
             return SendResult(SendOutcome.CONFIG, error="Telegram not configured"), None
@@ -144,7 +149,7 @@ class VocabularyAgent:
             self.db.release_claim(record.vocabulary_id, "pre-send checkpoint failed")
             return SendResult(SendOutcome.RETRY, error="pre-send checkpoint failed"), record
 
-        result = self.telegram.send_html(record.to_item().to_telegram_html())
+        result = self.telegram.send_html(self._message_for(record))
 
         if result.outcome == SendOutcome.OK and result.message_id is not None:
             self.db.mark_delivered(record.vocabulary_id, result.message_id, self.clock())
@@ -153,7 +158,7 @@ class VocabularyAgent:
                 record.german,
                 result.message_id,
                 self.delivered_today(),
-                self.config.daily_word_limit,
+                self.daily_limit_now(),
             )
         elif result.outcome in (SendOutcome.RETRY, SendOutcome.CONFIG):
             self.db.release_claim(record.vocabulary_id, result.error)
@@ -223,13 +228,17 @@ class VocabularyAgent:
         recovered = self.db.recover_interrupted_sends()
         if recovered:
             logger.warning("Marked %d interrupted send(s) as uncertain (never resent)", recovered)
+        self.sync_special_words()
         today = self.delivered_today()
-        if not new_window or today >= self.config.daily_word_limit:
+        limit = self.daily_limit_now()
+        if not new_window or today >= limit:
             if review_hours:
                 return self._review_tick(now)
             return TickResult("skipped", f"daily limit reached ({today})")
+        special = self.special_mode()
+        min_gap = SPECIAL_MIN_GAP if special else TICK_MIN_GAP
         last = self.db.last_delivery_time()
-        if last is not None and now - last < TICK_MIN_GAP:
+        if last is not None and now - last < min_gap:
             minutes = (now - last).total_seconds() / 60
             return TickResult("skipped", f"last send {minutes:.0f} min ago")
         if (
@@ -240,11 +249,77 @@ class VocabularyAgent:
         if self.db.next_pending() is None:
             logger.warning("Queue is empty and generation failed; nothing to send")
             return TickResult("skipped", "queue empty")
-        result, record = self.deliver_next(before_send=before_send)
-        if result.outcome == SendOutcome.OK:
+        per_tick = self.config.special_words_per_tick if special else 1
+        sent: list[str] = []
+        for _ in range(per_tick):
+            if sent and (
+                not self.special_mode()
+                or self.delivered_today() >= self.daily_limit_now()
+                or self.db.next_pending() is None
+            ):
+                break
+            result, record = self.deliver_next(before_send=before_send)
+            if result.outcome != SendOutcome.OK:
+                if sent:  # the first word went out; report it, retry the rest next tick
+                    logger.warning("Second word not sent (%s): %s", result.outcome, result.error)
+                    break
+                return TickResult("error", f"not sent ({result.outcome}): {result.error}", 1)
             german = record.german if record else "?"
-            return TickResult("sent", f"{german} (Telegram message {result.message_id})")
-        return TickResult("error", f"not sent ({result.outcome}): {result.error}", 1)
+            sent.append(f"{german} (Telegram message {result.message_id})")
+        return TickResult("sent", "; ".join(sent))
+
+    # ---- the user's own word list --------------------------------------------
+    def special_mode(self) -> bool:
+        """True while some of the user's own words are still waiting to be sent."""
+        return self.db.special_progress()[1] > 0
+
+    def daily_limit_now(self) -> int:
+        return (
+            self.config.special_daily_limit if self.special_mode() else self.config.daily_word_limit
+        )
+
+    def sync_special_words(self) -> int:
+        """Import the user's word file when it changed. Never raises; returns words added."""
+        path = Path(self.config.special_words_file)
+        try:
+            data = path.read_bytes()
+        except FileNotFoundError:
+            return 0
+        except OSError as e:
+            logger.warning("Cannot read %s: %s", path, e)
+            return 0
+        digest = hashlib.sha256(data).hexdigest()
+        if self.db.get_state("special_words_sha256") == digest:
+            return 0  # unchanged: no DB write, so idle runs stay commit-free
+        try:
+            raw = json.loads(data.decode("utf-8"))
+            entries = raw["items"] if isinstance(raw, dict) else raw
+        except (ValueError, KeyError, TypeError) as e:
+            logger.warning("Ignoring %s: not valid JSON with an 'items' list (%s)", path, e)
+            return 0
+        items: list[tuple[VocabularyItem, int]] = []
+        for entry in entries:
+            if not isinstance(entry, dict):
+                continue
+            fields = {k: v for k, v in entry.items() if k != "priority"}
+            try:
+                priority = max(1, int(entry.get("priority", 1)))
+                items.append((VocabularyItem.model_validate(fields), priority))
+            except (ValueError, TypeError) as e:
+                logger.warning("Skipping word %r from %s: %s", entry.get("german"), path, e)
+        added, raised = self.db.import_special(items)
+        self.db.set_state("special_words_sha256", digest)
+        logger.info(
+            "Imported your word list: %d new, %d already queued moved to the front", added, raised
+        )
+        return added
+
+    def _message_for(self, record: VocabularyRecord) -> str:
+        body = record.to_item().to_telegram_html()
+        if record.priority <= 0:
+            return body
+        delivered, _pending, total = self.db.special_progress()
+        return f"{SPECIAL_HEADER} · {delivered + 1}/{total}\n\n{body}"
 
     def _review_tick(self, now: datetime) -> TickResult:
         """Repeat one already delivered word (after today's new words are done)."""
@@ -291,6 +366,7 @@ class VocabularyAgent:
             recovered = self.db.recover_interrupted_sends()
             if recovered:
                 logger.warning("Marked %d interrupted send(s) as uncertain", recovered)
+            self.sync_special_words()
             stats = self.db.queue_stats(self.now().date(), self.config.tz)
             logger.info(
                 "Starting: %d queued, %d/%d delivered today, models %s",
