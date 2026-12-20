@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 21,
+ "today": 23,
  "exam_list": {
-  "done": 20,
+  "done": 22,
   "total": 109
  },
  "words": [
+  {
+   "word": "beschriften",
+   "meaning": "to label / to write on",
+   "example": "Bitte beschriften Sie jeden Karton mit Ihrem Namen.",
+   "translation": "Please label every box with your name.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-20",
+   "time": "14:52",
+   "exam": true
+  },
+  {
+   "word": "veröffentlichen",
+   "meaning": "to publish",
+   "example": "Die Studie wurde letzte Woche veröffentlicht.",
+   "translation": "The study was published last week.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-20",
+   "time": "14:52",
+   "exam": true
+  },
   {
    "word": "feststellen",
    "meaning": "to establish / to determine / to notice",
