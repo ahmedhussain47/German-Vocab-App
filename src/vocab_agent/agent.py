@@ -30,7 +30,7 @@ TICK_MAX_REFILL_REQUESTS = 2  # keep each scheduled run short
 REVIEW_GAP_SLACK = timedelta(minutes=5)  # review gap = REVIEW_INTERVAL_MINUTES minus this
 REVIEW_HEADER = "🔁 <b>Wiederholung</b>"
 SPECIAL_HEADER = "⭐ <b>Dein Prüfungswort</b>"
-SPECIAL_MIN_GAP = timedelta(minutes=10)  # special words come every 15 min; allows cron jitter
+SPECIAL_MIN_GAP = timedelta(minutes=7)  # rounds are 15 min apart; tolerates an off-grid start
 
 
 @dataclass

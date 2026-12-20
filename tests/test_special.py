@@ -206,3 +206,11 @@ def test_each_word_gets_its_own_checkpoint(scfg, db):
     clock.set(datetime(2026, 3, 10, 8, 7, tzinfo=BERLIN))
     agent.tick(before_send=lambda: calls.append(1) or True)
     assert len(calls) == 2
+
+
+def test_off_grid_start_does_not_skip_the_next_round(scfg, db):
+    write_words(scfg.special_words_file, [f"w{i}" for i in range(10)])
+    agent, clock, _ = make_agent(scfg, db)
+    assert at(agent, clock, 12, 12).reason.count("Telegram message") == 2  # run started late
+    clock.set(datetime(2026, 3, 10, 12, 22, 5, tzinfo=BERLIN))  # next round, 9m53s later
+    assert agent.tick().reason.count("Telegram message") == 2
