@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 29,
+ "today": 31,
  "exam_list": {
-  "done": 28,
+  "done": 30,
   "total": 109
  },
  "words": [
+  {
+   "word": "sich wohlfühlen",
+   "meaning": "to feel comfortable / at ease",
+   "example": "In meiner neuen Wohnung fühle ich mich sehr wohl.",
+   "translation": "I feel very comfortable in my new flat.",
+   "hint": "",
+   "date": "2026-12-20",
+   "time": "15:52",
+   "exam": true
+  },
+  {
+   "word": "sorgen für",
+   "meaning": "to take care of / to ensure",
+   "example": "Die Eltern sorgen dafür, dass die Kinder pünktlich schlafen gehen.",
+   "translation": "The parents make sure that the children go to bed on time.",
+   "hint": "für + Akkusativ",
+   "date": "2026-12-20",
+   "time": "15:52",
+   "exam": true
+  },
   {
    "word": "leuchten",
    "meaning": "to shine / to glow",
