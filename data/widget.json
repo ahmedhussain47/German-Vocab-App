@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 15,
+ "today": 17,
  "exam_list": {
-  "done": 14,
+  "done": 16,
   "total": 109
  },
  "words": [
+  {
+   "word": "scheitern",
+   "meaning": "to fail",
+   "example": "Das Projekt ist an fehlendem Geld gescheitert.",
+   "translation": "The project failed because of a lack of money.",
+   "hint": "an + Dativ",
+   "date": "2026-12-20",
+   "time": "14:07",
+   "exam": true
+  },
+  {
+   "word": "bewältigen",
+   "meaning": "to cope with / to overcome / to manage",
+   "example": "Mit guter Planung lässt sich auch viel Arbeit bewältigen.",
+   "translation": "With good planning, even a lot of work can be managed.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-20",
+   "time": "14:07",
+   "exam": true
+  },
   {
    "word": "verbergen",
    "meaning": "to hide / to conceal",
