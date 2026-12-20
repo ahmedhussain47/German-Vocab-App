@@ -20,6 +20,11 @@ slot_period=${SLOT_PERIOD_SECONDS:-900}   # then every 15 minutes
 tick_cmd=${TICK_CMD:-"uv run --frozen --extra tts vocab-agent tick --checkpoint \"bash .github/scripts/persist-state.sh 'chore: claim vocabulary item'\""}
 persist_cmd=${PERSIST_CMD:-"bash .github/scripts/persist-state.sh 'chore: update vocabulary state'"}
 dispatch_cmd=${DISPATCH_CMD:-"gh workflow run deliver.yml --ref \"\${GITHUB_REF_NAME:-main}\""}
+branch=${GITHUB_REF_NAME:-main}
+# Before every tick, make the working copy identical to the remote branch: the remote database
+# is the only truth (the write-ahead claim is always pushed before a send, so dropping local
+# leftovers can never cause a duplicate), and code updates take effect at the next tick.
+sync_cmd=${SYNC_CMD:-"git fetch --quiet origin \"$branch\" && git reset --quiet --hard \"origin/$branch\" && rm -f data/*.db-wal data/*.db-shm"}
 
 deadline=$(( $(date +%s) + loop_seconds ))
 errors=0
@@ -28,6 +33,9 @@ ticks=0
 run_tick() {
   ticks=$((ticks + 1))
   echo "::group::tick $(date -u +%H:%M:%S) UTC"
+  if ! bash -c "$sync_cmd"; then
+    echo "::warning::Could not sync with origin/$branch; the tick will not be able to send"
+  fi
   bash -c "$tick_cmd"
   local rc=$?
   if ! bash -c "$persist_cmd"; then

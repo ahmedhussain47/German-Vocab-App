@@ -49,7 +49,11 @@ jobs:
       DATABASE_PATH: data/vocabulary.db
       PRONUNCIATION_VOICE: voices/de_DE-thorsten-medium.onnx
     steps:
+      # The branch tip, not the commit that triggered the run: a run that waited in the queue
+      # must start from the latest database.
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
 
       - uses: astral-sh/setup-uv@v10.4.2
         with:
@@ -81,4 +85,8 @@ jobs:
       - name: Deliver every 15 minutes, then start the next run
         env:
           GH_TOKEN: ${{ github.token }}
-        run: bash .github/scripts/delivery-loop.sh
+        # Run a copy: the loop updates the working tree, and bash must not read a script that
+        # changes underneath it.
+        run: |
+          cp .github/scripts/delivery-loop.sh "$RUNNER_TEMP/delivery-loop.sh"
+          bash "$RUNNER_TEMP/delivery-loop.sh"
