@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 25,
+ "today": 27,
  "exam_list": {
-  "done": 24,
+  "done": 26,
   "total": 109
  },
  "words": [
+  {
+   "word": "abnehmen",
+   "meaning": "to decrease; to lose weight; to take off",
+   "example": "Im Herbst nimmt die Zahl der Touristen deutlich ab.",
+   "translation": "In autumn the number of tourists drops significantly.",
+   "hint": "",
+   "date": "2026-12-20",
+   "time": "15:22",
+   "exam": true
+  },
+  {
+   "word": "zunehmen",
+   "meaning": "to increase; to gain weight",
+   "example": "Die Zahl der Online-Bestellungen hat stark zugenommen.",
+   "translation": "The number of online orders has risen sharply.",
+   "hint": "",
+   "date": "2026-12-20",
+   "time": "15:22",
+   "exam": true
+  },
   {
    "word": "stammen",
    "meaning": "to come from / to originate",
