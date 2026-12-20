@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 27,
+ "today": 29,
  "exam_list": {
-  "done": 26,
+  "done": 28,
   "total": 109
  },
  "words": [
+  {
+   "word": "leuchten",
+   "meaning": "to shine / to glow",
+   "example": "Nachts leuchten die Lichter der Stadt bis zum Fluss.",
+   "translation": "At night the city lights shine all the way to the river.",
+   "hint": "",
+   "date": "2026-12-20",
+   "time": "15:37",
+   "exam": true
+  },
+  {
+   "word": "gründen",
+   "meaning": "to found / to establish",
+   "example": "Ihr Großvater gründete die Firma im Jahr 1952.",
+   "translation": "Her grandfather founded the company in 1952.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-20",
+   "time": "15:37",
+   "exam": true
+  },
   {
    "word": "abnehmen",
    "meaning": "to decrease; to lose weight; to take off",
