@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 33,
+ "today": 35,
  "exam_list": {
-  "done": 32,
+  "done": 34,
   "total": 109
  },
  "words": [
+  {
+   "word": "verzichten auf",
+   "meaning": "to do without / to give up",
+   "example": "Aus gesundheitlichen Gründen verzichtet er auf Zucker.",
+   "translation": "For health reasons he does without sugar.",
+   "hint": "auf + Akkusativ",
+   "date": "2026-12-20",
+   "time": "16:22",
+   "exam": true
+  },
+  {
+   "word": "sich beschäftigen mit",
+   "meaning": "to deal with / to occupy oneself with",
+   "example": "In meiner Masterarbeit beschäftige ich mich mit künstlicher Intelligenz.",
+   "translation": "In my master's thesis I deal with artificial intelligence.",
+   "hint": "mit + Dativ",
+   "date": "2026-12-20",
+   "time": "16:22",
+   "exam": true
+  },
   {
    "word": "teilnehmen an",
    "meaning": "to participate in / to take part in",
