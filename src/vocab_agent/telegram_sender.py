@@ -8,7 +8,7 @@ from dataclasses import dataclass
 from enum import StrEnum
 
 import httpx
-from telegram import Bot
+from telegram import Bot, ReplyParameters
 from telegram.constants import ParseMode
 from telegram.error import BadRequest, Forbidden, InvalidToken, NetworkError, RetryAfter, TimedOut
 
@@ -88,6 +88,35 @@ class TelegramSender:
                 link_preview_options=None,
                 read_timeout=30,
                 write_timeout=30,
+                connect_timeout=15,
+            )
+        return SendResult(SendOutcome.OK, message_id=message.message_id)
+
+    def send_voice(self, ogg: bytes, reply_to: int | None = None) -> SendResult:
+        """Send an OGG/Opus voice note, as a reply to the word message when given."""
+        if not self.is_configured():
+            return SendResult(SendOutcome.CONFIG, error="Telegram token or chat id missing")
+        try:
+            return asyncio.run(self._send_voice(ogg, reply_to))
+        except Exception as e:
+            result = classify_error(e)
+            logger.warning("Telegram voice send failed (%s): %s", result.outcome, result.error)
+            return result
+
+    async def _send_voice(self, ogg: bytes, reply_to: int | None) -> SendResult:
+        async with Bot(self._token) as bot:
+            message = await bot.send_voice(
+                chat_id=self.chat_id,
+                voice=ogg,
+                filename="aussprache.ogg",
+                reply_parameters=ReplyParameters(
+                    message_id=reply_to, allow_sending_without_reply=True
+                )
+                if reply_to
+                else None,
+                disable_notification=True,  # the word message already notified
+                read_timeout=30,
+                write_timeout=60,
                 connect_timeout=15,
             )
         return SendResult(SendOutcome.OK, message_id=message.message_id)

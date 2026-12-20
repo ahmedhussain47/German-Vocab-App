@@ -17,7 +17,7 @@ set -uo pipefail
 loop_seconds=${LOOP_SECONDS:-$(( ${LOOP_MINUTES:-320} * 60 ))}
 slot_offset=${SLOT_OFFSET_SECONDS:-420}   # first slot at minute :07
 slot_period=${SLOT_PERIOD_SECONDS:-900}   # then every 15 minutes
-tick_cmd=${TICK_CMD:-"uv run --frozen vocab-agent tick --checkpoint \"bash .github/scripts/persist-state.sh 'chore: claim vocabulary item'\""}
+tick_cmd=${TICK_CMD:-"uv run --frozen --extra tts vocab-agent tick --checkpoint \"bash .github/scripts/persist-state.sh 'chore: claim vocabulary item'\""}
 persist_cmd=${PERSIST_CMD:-"bash .github/scripts/persist-state.sh 'chore: update vocabulary state'"}
 dispatch_cmd=${DISPATCH_CMD:-"gh workflow run deliver.yml --ref \"\${GITHUB_REF_NAME:-main}\""}
 

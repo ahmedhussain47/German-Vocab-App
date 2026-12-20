@@ -15,6 +15,7 @@ from vocab_agent.config import Config
 from vocab_agent.database import Database, utcnow
 from vocab_agent.llm import LLMClient, LLMError
 from vocab_agent.models import DeliveryStatus, VocabularyItem, VocabularyRecord
+from vocab_agent.pronunciation import Pronouncer
 from vocab_agent.scheduler import SchedulerManager, SingleInstanceLock, compute_next_slot
 from vocab_agent.telegram_sender import SendOutcome, SendResult, TelegramSender
 
@@ -47,6 +48,7 @@ class VocabularyAgent:
         llm: LLMClient | None = None,
         telegram: TelegramSender | None = None,
         clock: Callable[[], datetime] = utcnow,
+        pronouncer: Pronouncer | None = None,
     ):
         self.config = config
         self.db = db or Database(config.database_path)
@@ -55,6 +57,9 @@ class VocabularyAgent:
         self.clock = clock
         self._refill_lock = threading.Lock()
         self._scheduler: SchedulerManager | None = None
+        if pronouncer is None and config.pronunciation_voice:
+            pronouncer = Pronouncer(config.pronunciation_voice)
+        self.pronouncer = pronouncer
 
     @property
     def llm(self) -> LLMClient:
@@ -153,6 +158,7 @@ class VocabularyAgent:
 
         if result.outcome == SendOutcome.OK and result.message_id is not None:
             self.db.mark_delivered(record.vocabulary_id, result.message_id, self.clock())
+            self._send_pronunciation(record, result.message_id)
             logger.info(
                 "Delivered %r (message %s); %d/%d today",
                 record.german,
@@ -314,6 +320,20 @@ class VocabularyAgent:
         )
         return added
 
+    def _send_pronunciation(self, record: VocabularyRecord, reply_to: int | None) -> None:
+        """Follow the word with a voice note. Best effort: never affects delivery state."""
+        if self.pronouncer is None:
+            return
+        try:
+            ogg = self.pronouncer.ogg_for(record.to_item())
+            if ogg is None:
+                return
+            result = self.telegram.send_voice(ogg, reply_to=reply_to)
+            if result.outcome != SendOutcome.OK:
+                logger.warning("Pronunciation for %r not sent: %s", record.german, result.error)
+        except Exception:
+            logger.exception("Pronunciation for %r failed", record.german)
+
     def _message_for(self, record: VocabularyRecord) -> str:
         body = record.to_item().to_telegram_html()
         if record.priority <= 0:
@@ -337,6 +357,7 @@ class VocabularyAgent:
         result = self.telegram.send_html(text)
         if result.outcome == SendOutcome.OK:
             self.db.add_review(record.vocabulary_id, self.clock(), result.message_id, "delivered")
+            self._send_pronunciation(record, result.message_id)
             logger.info("Reviewed %r (message %s)", record.german, result.message_id)
             return TickResult(
                 "sent", f"review: {record.german} (Telegram message {result.message_id})"

@@ -47,6 +47,7 @@ jobs:
       REVIEW_INTERVAL_MINUTES: ${{ vars.REVIEW_INTERVAL_MINUTES || '15' }}
       VOCABULARY_LEVEL: B2
       DATABASE_PATH: data/vocabulary.db
+      PRONUNCIATION_VOICE: voices/de_DE-thorsten-medium.onnx
     steps:
       - uses: actions/checkout@v7
 
@@ -56,7 +57,23 @@ jobs:
           enable-cache: true
 
       - name: Install
-        run: uv sync --frozen
+        run: uv sync --frozen --extra tts
+
+      # Free offline German voice (Piper "thorsten", ~60 MB), downloaded once and cached.
+      # If it is missing, words are still sent, just without the pronunciation audio.
+      - name: Cache German voice
+        uses: actions/cache@v6.1.0
+        with:
+          path: voices
+          key: piper-voice-de_DE-thorsten-medium
+
+      - name: Download German voice
+        run: |
+          if [ ! -f voices/de_DE-thorsten-medium.onnx ]; then
+            uv run --frozen --extra tts python -m piper_tts.download_voices \
+              de_DE-thorsten-medium --data-dir voices \
+              || echo "::warning::Voice download failed; words are sent without audio."
+          fi
 
       # Each tick uses a write-ahead claim: the DB is pushed with the item marked "sending"
       # BEFORE the Telegram call (--checkpoint). If that push fails, nothing is sent. If the

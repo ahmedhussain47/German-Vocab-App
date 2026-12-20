@@ -204,6 +204,14 @@ The list takes about three days. Afterwards it is back to normal: 20 AI words a 
 30 minutes. To add words, append entries to the file and push; the next run imports only new
 words (a word already delivered is not queued again).
 
+### Pronunciation
+
+After every word (and every repeat) the bot sends a short **voice note** as a reply: the word,
+with its article for nouns, then the example sentence, read a little slower than normal. It
+is made on the GitHub runner by [Piper](https://github.com/OHF-Voice/piper1-gpl), a free
+offline voice (German "thorsten"); no paid service and no API key. The model (~60 MB) is
+downloaded once and cached. If audio fails for any reason, the word is still sent as text.
+
 ### How state stays consistent
 
 `tick` uses a write-ahead claim. Before calling Telegram it marks the item `sending`, stamps

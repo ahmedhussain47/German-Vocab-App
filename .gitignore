@@ -136,3 +136,6 @@ vocabulary_history.csv
 !.env.example
 *.backup
 env.backup
+
+# Downloaded TTS voice models
+voices/

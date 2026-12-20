@@ -49,6 +49,8 @@ class Config(BaseModel):
     special_words_file: str = "data/special_words.json"
     special_daily_limit: int = Field(default=40, ge=1, le=200)
     special_words_per_tick: int = Field(default=2, ge=1, le=5)
+    # Path to a Piper voice model (.onnx). Empty = no pronunciation audio.
+    pronunciation_voice: str = ""
 
     vocabulary_level: str = "B2"
     database_path: str = "data/vocabulary.db"
@@ -256,6 +258,7 @@ def load_config(env_path: str | None = None) -> Config:
         special_words_file=_str(env, "SPECIAL_WORDS_FILE", "data/special_words.json"),
         special_daily_limit=int(_str(env, "SPECIAL_DAILY_LIMIT", "40")),
         special_words_per_tick=int(_str(env, "SPECIAL_WORDS_PER_TICK", "2")),
+        pronunciation_voice=_str(env, "PRONUNCIATION_VOICE", ""),
         vocabulary_level=_str(env, "VOCABULARY_LEVEL", "B2"),
         database_path=_str(env, "DATABASE_PATH", "data/vocabulary.db"),
     )

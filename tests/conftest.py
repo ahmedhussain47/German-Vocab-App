@@ -94,10 +94,19 @@ class FakeTelegram:
     def __init__(self, outcomes: list[SendResult] | None = None):
         self.outcomes = list(outcomes or [])
         self.sent: list[str] = []
+        self.voices: list[tuple[bytes, int | None]] = []
+        self.voice_outcomes: list[SendResult] = []
         self._next_id = 100
 
     def is_configured(self) -> bool:
         return True
+
+    def send_voice(self, ogg: bytes, reply_to: int | None = None) -> SendResult:
+        self.voices.append((ogg, reply_to))
+        if self.voice_outcomes:
+            return self.voice_outcomes.pop(0)
+        self._next_id += 1
+        return SendResult(SendOutcome.OK, message_id=self._next_id)
 
     def send_html(self, text: str) -> SendResult:
         self.sent.append(text)
