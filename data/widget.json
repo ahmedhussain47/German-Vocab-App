@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 7,
+ "today": 9,
  "exam_list": {
-  "done": 6,
+  "done": 8,
   "total": 109
  },
  "words": [
+  {
+   "word": "gewährleisten",
+   "meaning": "to ensure / to guarantee",
+   "example": "Die Firma muss die Sicherheit der Kundendaten gewährleisten.",
+   "translation": "The company must ensure the security of customer data.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-20",
+   "time": "13:07",
+   "exam": true
+  },
+  {
+   "word": "berücksichtigen",
+   "meaning": "to take into account / to consider",
+   "example": "Bei der Planung müssen wir auch die Kosten berücksichtigen.",
+   "translation": "When planning, we also have to take the costs into account.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-20",
+   "time": "13:07",
+   "exam": true
+  },
   {
    "word": "sämtliche",
    "meaning": "all / every single one",
