@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 9,
+ "today": 11,
  "exam_list": {
-  "done": 8,
+  "done": 10,
   "total": 109
  },
  "words": [
+  {
+   "word": "beitragen zu",
+   "meaning": "to contribute to",
+   "example": "Jeder kann etwas zum Umweltschutz beitragen.",
+   "translation": "Everyone can contribute something to environmental protection.",
+   "hint": "zu + Dativ",
+   "date": "2026-12-20",
+   "time": "13:22",
+   "exam": true
+  },
+  {
+   "word": "sich auseinandersetzen mit",
+   "meaning": "to examine / to engage critically with",
+   "example": "Im Studium setzen wir uns intensiv mit dem Klimawandel auseinander.",
+   "translation": "In our studies we engage intensively with climate change.",
+   "hint": "mit + Dativ",
+   "date": "2026-12-20",
+   "time": "13:22",
+   "exam": true
+  },
   {
    "word": "gewährleisten",
    "meaning": "to ensure / to guarantee",
