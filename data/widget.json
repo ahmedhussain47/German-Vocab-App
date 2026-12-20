@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 23,
+ "today": 25,
  "exam_list": {
-  "done": 22,
+  "done": 24,
   "total": 109
  },
  "words": [
+  {
+   "word": "stammen",
+   "meaning": "to come from / to originate",
+   "example": "Meine Großeltern stammen aus einem kleinen Dorf in Bayern.",
+   "translation": "My grandparents come from a small village in Bavaria.",
+   "hint": "aus + Dativ",
+   "date": "2026-12-20",
+   "time": "15:07",
+   "exam": true
+  },
+  {
+   "word": "beherrschen",
+   "meaning": "to master / to have a command of; to control",
+   "example": "Sie beherrscht drei Sprachen fließend.",
+   "translation": "She has a fluent command of three languages.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-20",
+   "time": "15:07",
+   "exam": true
+  },
   {
    "word": "beschriften",
    "meaning": "to label / to write on",
