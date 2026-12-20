@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 17,
+ "today": 19,
  "exam_list": {
-  "done": 16,
+  "done": 18,
   "total": 109
  },
  "words": [
+  {
+   "word": "beobachten",
+   "meaning": "to observe / to watch",
+   "example": "Wir haben beobachtet, dass die Preise im Winter steigen.",
+   "translation": "We have observed that prices rise in winter.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-20",
+   "time": "14:22",
+   "exam": true
+  },
+  {
+   "word": "vermeiden",
+   "meaning": "to avoid",
+   "example": "Um Fehler zu vermeiden, lese ich den Text zweimal.",
+   "translation": "To avoid mistakes, I read the text twice.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-20",
+   "time": "14:22",
+   "exam": true
+  },
   {
    "word": "scheitern",
    "meaning": "to fail",
