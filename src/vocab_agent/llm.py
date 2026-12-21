@@ -63,8 +63,18 @@ class _ModelUnavailable(Exception):
 
 
 @dataclass
+class GenerationJob:
+    """One kind of generation: how to build the prompt, the JSON schema, and the parser."""
+
+    build: Callable[[bool], list[dict]]  # json_only_hint -> messages
+    schema: dict
+    parse: Callable[[dict], GenerationResult]
+    max_tokens: int = 12000
+
+
+@dataclass
 class GenerationResult:
-    items: list[VocabularyItem] = field(default_factory=list)
+    items: list = field(default_factory=list)
     rejected: list[tuple[str, str]] = field(default_factory=list)  # (german, reason)
     mode: str = ""
     model: str = ""
@@ -191,6 +201,17 @@ class LLMClient:
 
         Raises LLMError when every model failed, the time budget ran out, or the key was refused.
         """
+        job = GenerationJob(
+            build=lambda json_only: build_messages(
+                count, self.config.vocabulary_level, avoid_lemmas, json_only_hint=json_only
+            ),
+            schema=VOCAB_JSON_SCHEMA,
+            parse=lambda data: validate_items(data["items"]),
+        )
+        return self.run_job(job)
+
+    def run_job(self, job: GenerationJob) -> GenerationResult:
+        """Run one generation job through the model chain (retries, fallback, time budget)."""
         deadline = self._monotonic() + self.budget_seconds
         failures: list[str] = []
         for index, model in enumerate(self.models):
@@ -201,7 +222,7 @@ class LLMClient:
                 self.max_attempts if index == 0 else min(self.max_attempts, FALLBACK_MAX_ATTEMPTS)
             )
             try:
-                result = self._generate_with(model, count, avoid_lemmas, attempts, deadline)
+                result = self._generate_with(model, job, attempts, deadline)
             except _ModelUnavailable as e:
                 failures.append(f"{model}: {e}")
                 if index + 1 < len(self.models):
@@ -218,7 +239,7 @@ class LLMClient:
         raise LLMError(msg)
 
     def _generate_with(
-        self, model: str, count: int, avoid_lemmas: list[str], max_attempts: int, deadline: float
+        self, model: str, job: GenerationJob, max_attempts: int, deadline: float
     ) -> GenerationResult:
         """Bounded retries against one model. Raises _ModelUnavailable or LLMError (fatal)."""
         last_error: Exception | None = None
@@ -226,9 +247,9 @@ class LLMClient:
         while attempt < max_attempts:
             attempt += 1
             try:
-                content = self._request(model, count, avoid_lemmas, deadline)
+                content = self._request(model, job, deadline)
                 data = extract_json(content)
-                result = validate_items(data["items"])
+                result = job.parse(data)
                 result.mode = self.mode_for(model)
                 for german, reason in result.rejected:
                     logger.info("Discarded generated item %r: %s", german, reason)
@@ -299,26 +320,21 @@ class LLMClient:
     def _backoff(self, attempt: int) -> float:
         return min(60.0, 2.0 * (2 ** (attempt - 1))) + random.uniform(0, 1.5)
 
-    def _request(self, model: str, count: int, avoid_lemmas: list[str], deadline: float) -> str:
+    def _request(self, model: str, job: GenerationJob, deadline: float) -> str:
         mode = self.mode_for(model)
         remaining = deadline - self._monotonic()
         kwargs: dict = {
             "model": model,
-            "messages": build_messages(
-                count,
-                self.config.vocabulary_level,
-                avoid_lemmas,
-                json_only_hint=mode != MODE_SCHEMA,
-            ),
+            "messages": job.build(mode != MODE_SCHEMA),
             "temperature": 0.8,
-            "max_tokens": 12000,
+            "max_tokens": job.max_tokens,
         }
         # Never let one request use more than half the budget, so fallbacks still get a turn.
         cap = min(float(self.config.llm_timeout_seconds), self.budget_seconds / 2)
         limit = max(1.0, min(cap, remaining))
         kwargs["timeout"] = limit
         if mode == MODE_SCHEMA:
-            kwargs["response_format"] = {"type": "json_schema", "json_schema": VOCAB_JSON_SCHEMA}
+            kwargs["response_format"] = {"type": "json_schema", "json_schema": job.schema}
         elif mode == MODE_JSON_OBJECT:
             kwargs["response_format"] = {"type": "json_object"}
         response = self._call_with_deadline(kwargs, limit)

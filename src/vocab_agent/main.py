@@ -116,6 +116,7 @@ def cmd_tick(agent: VocabularyAgent, args: argparse.Namespace) -> int:
                 return rc == 0
 
         result = agent.tick(before_send=before_send)
+        pattern = agent.pattern_tick(before_send=before_send)
         try:
             agent.write_widget_feed(agent.config.database_file.parent / "widget.json")
         except Exception:
@@ -124,7 +125,8 @@ def cmd_tick(agent: VocabularyAgent, args: argparse.Namespace) -> int:
     finally:
         lock.release()
     print(f"{result.action.upper()}: {result.reason}")
-    return result.exit_code
+    print(f"PATTERNS {pattern.action.upper()}: {pattern.reason}")
+    return max(result.exit_code, pattern.exit_code)
 
 
 def cmd_today(agent: VocabularyAgent, _args: argparse.Namespace) -> int:

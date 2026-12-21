@@ -51,6 +51,9 @@ class Config(BaseModel):
     special_words_per_tick: int = Field(default=2, ge=1, le=5)
     # Path to a Piper voice model (.onnx). Empty = no pronunciation audio.
     pronunciation_voice: str = ""
+    # English -> German pattern packs: N words per message, one message per interval. 0 = off.
+    pattern_pack_size: int = Field(default=10, ge=0, le=20)
+    pattern_pack_interval_minutes: int = Field(default=60, ge=15)
 
     vocabulary_level: str = "B2"
     database_path: str = "data/vocabulary.db"
@@ -259,6 +262,8 @@ def load_config(env_path: str | None = None) -> Config:
         special_daily_limit=int(_str(env, "SPECIAL_DAILY_LIMIT", "40")),
         special_words_per_tick=int(_str(env, "SPECIAL_WORDS_PER_TICK", "2")),
         pronunciation_voice=_str(env, "PRONUNCIATION_VOICE", ""),
+        pattern_pack_size=int(_str(env, "PATTERN_PACK_SIZE", "10")),
+        pattern_pack_interval_minutes=int(_str(env, "PATTERN_PACK_INTERVAL_MINUTES", "60")),
         vocabulary_level=_str(env, "VOCABULARY_LEVEL", "B2"),
         database_path=_str(env, "DATABASE_PATH", "data/vocabulary.db"),
     )

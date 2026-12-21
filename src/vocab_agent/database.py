@@ -16,7 +16,7 @@ from vocab_agent.models import DeliveryStatus, QueueStats, VocabularyItem, Vocab
 
 logger = logging.getLogger(__name__)
 
-SCHEMA_VERSION = 4
+SCHEMA_VERSION = 5
 
 # Column name -> SQL type/definition used when adding to an older table.
 COLUMNS: dict[str, str] = {
@@ -135,6 +135,16 @@ class Database:
                 "status TEXT NOT NULL DEFAULT 'delivered')"
             )
             conn.execute("CREATE INDEX IF NOT EXISTS idx_reviews_ts ON reviews(sent_ts)")
+            # English -> German pattern words, sent in hourly packs (one batch = one pack).
+            conn.execute(
+                "CREATE TABLE IF NOT EXISTS pattern_words ("
+                "id INTEGER PRIMARY KEY AUTOINCREMENT, batch_id INTEGER NOT NULL, "
+                "category TEXT NOT NULL, english TEXT NOT NULL, german TEXT NOT NULL, "
+                "article TEXT, meaning TEXT NOT NULL, example TEXT NOT NULL, kind TEXT, "
+                "lemma TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'pending', "
+                "sent_ts TIMESTAMP, telegram_message_id INTEGER, model TEXT, created_at TIMESTAMP)"
+            )
+            conn.execute("CREATE INDEX IF NOT EXISTS idx_pattern_lemma ON pattern_words(lemma)")
             # Only write when needed: a no-op run must leave the file byte-identical, so the
             # GitHub workflow does not commit an unchanged database.
             if conn.execute("PRAGMA user_version").fetchone()[0] != SCHEMA_VERSION:
@@ -340,6 +350,127 @@ class Database:
                 " WHERE delivery_status = 'uncertain')"
             ).fetchone()
             return _parse(row["t"]) if row else None
+
+    # ---- English -> German pattern packs ---------------------------------------
+    def known_pattern_lemmas(self, category: str | None = None) -> list[str]:
+        with self.connect() as conn:
+            if category:
+                rows = conn.execute(
+                    "SELECT german FROM pattern_words WHERE category = ? ORDER BY id", (category,)
+                )
+            else:
+                rows = conn.execute("SELECT german FROM pattern_words ORDER BY id")
+            return [r[0] for r in rows]
+
+    def add_pattern_batch(self, category: str, words: list, model: str, limit: int = 10) -> int:
+        """Store up to `limit` new words as one batch; skips words already known anywhere."""
+        now = _iso(utcnow())
+        added = 0
+        with self.connect() as conn:
+            batch_id = (
+                conn.execute("SELECT MAX(batch_id) FROM pattern_words").fetchone()[0] or 0
+            ) + 1
+            for w in words:
+                if added >= limit:
+                    break
+                known = conn.execute(
+                    "SELECT 1 FROM pattern_words WHERE lemma = ? UNION ALL "
+                    "SELECT 1 FROM vocabulary WHERE lemma = ? LIMIT 1",
+                    (w.lemma, w.lemma),
+                ).fetchone()
+                if known:
+                    continue
+                conn.execute(
+                    "INSERT INTO pattern_words (batch_id, category, english, german, article, "
+                    "meaning, example, kind, lemma, model, created_at) "
+                    "VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                    (
+                        batch_id,
+                        category,
+                        w.english,
+                        w.german,
+                        w.article,
+                        w.meaning,
+                        w.example,
+                        w.kind,
+                        w.lemma,
+                        model,
+                        now,
+                    ),
+                )
+                added += 1
+        return added
+
+    def pending_pattern_batches(self) -> int:
+        with self.connect() as conn:
+            return conn.execute(
+                "SELECT COUNT(DISTINCT batch_id) FROM pattern_words WHERE status = 'pending'"
+            ).fetchone()[0]
+
+    def next_pattern_pack(self, limit: int) -> tuple[str, list[dict]] | None:
+        """(category, words) of the oldest pending batch."""
+        with self.connect() as conn:
+            row = conn.execute(
+                "SELECT batch_id, category FROM pattern_words WHERE status = 'pending' "
+                "ORDER BY batch_id LIMIT 1"
+            ).fetchone()
+            if row is None:
+                return None
+            words = conn.execute(
+                "SELECT * FROM pattern_words WHERE batch_id = ? AND status = 'pending' "
+                "ORDER BY id LIMIT ?",
+                (row["batch_id"], limit),
+            ).fetchall()
+            return row["category"], [dict(w) for w in words]
+
+    def set_pattern_status(
+        self,
+        ids: list[int],
+        status: str,
+        when: datetime | None = None,
+        message_id: int | None = None,
+    ) -> None:
+        with self.connect() as conn:
+            conn.executemany(
+                "UPDATE pattern_words SET status = ?, sent_ts = COALESCE(?, sent_ts), "
+                "telegram_message_id = COALESCE(?, telegram_message_id) WHERE id = ?",
+                [(status, _iso(when), message_id, i) for i in ids],
+            )
+
+    def release_pattern_claim(self, ids: list[int]) -> None:
+        with self.connect() as conn:
+            conn.executemany(
+                "UPDATE pattern_words SET status = 'pending', sent_ts = NULL WHERE id = ?",
+                [(i,) for i in ids],
+            )
+
+    def recover_pattern_sends(self) -> int:
+        with self.connect() as conn:
+            return conn.execute(
+                "UPDATE pattern_words SET status = 'uncertain' WHERE status = 'sending'"
+            ).rowcount
+
+    def last_pattern_pack_time(self) -> datetime | None:
+        with self.connect() as conn:
+            row = conn.execute(
+                "SELECT MAX(sent_ts) FROM pattern_words WHERE status IN ('sent', 'uncertain')"
+            ).fetchone()
+            return _parse(row[0]) if row else None
+
+    def pattern_sent_count(self) -> int:
+        with self.connect() as conn:
+            return conn.execute(
+                "SELECT COUNT(*) FROM pattern_words WHERE status IN ('sent', 'uncertain')"
+            ).fetchone()[0]
+
+    def recent_pattern_words(self, limit: int = 10) -> list[dict]:
+        with self.connect() as conn:
+            rows = conn.execute(
+                "SELECT * FROM pattern_words WHERE status = 'sent' "
+                "ORDER BY sent_ts DESC, id LIMIT ?",
+                (limit,),
+            ).fetchall()
+            return [dict(r) for r in rows]
 
     # ---- reviews (repetition of delivered words) ------------------------------
     def pick_review_word(self, day: date, tz: ZoneInfo) -> VocabularyRecord | None:

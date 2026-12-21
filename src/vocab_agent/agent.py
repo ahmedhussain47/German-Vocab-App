@@ -13,8 +13,17 @@ from pathlib import Path
 
 from vocab_agent.config import Config
 from vocab_agent.database import Database, utcnow
-from vocab_agent.llm import LLMClient, LLMError
+from vocab_agent.llm import GenerationJob, LLMClient, LLMError
 from vocab_agent.models import DeliveryStatus, VocabularyItem, VocabularyRecord
+from vocab_agent.patterns import (
+    BY_KEY,
+    CATEGORIES,
+    PATTERN_JSON_SCHEMA,
+    Category,
+    build_pattern_messages,
+    format_pack,
+    parse_pattern_items,
+)
 from vocab_agent.pronunciation import Pronouncer
 from vocab_agent.scheduler import SchedulerManager, SingleInstanceLock, compute_next_slot
 from vocab_agent.telegram_sender import SendOutcome, SendResult, TelegramSender
@@ -30,6 +39,8 @@ TICK_MAX_REFILL_REQUESTS = 2  # keep each scheduled run short
 REVIEW_GAP_SLACK = timedelta(minutes=5)  # review gap = REVIEW_INTERVAL_MINUTES minus this
 REVIEW_HEADER = "🔁 <b>Wiederholung</b>"
 SPECIAL_HEADER = "⭐ <b>Dein Prüfungswort</b>"
+PATTERN_SLACK = timedelta(minutes=10)  # pack interval tolerance (rounds are 15 min apart)
+PATTERN_MIN_NEW = 4  # a batch with fewer new words means the pattern is used up
 SPECIAL_MIN_GAP = timedelta(minutes=7)  # rounds are 15 min apart; tolerates an off-grid start
 
 
@@ -320,6 +331,113 @@ class VocabularyAgent:
         )
         return added
 
+    # ---- English -> German pattern packs ----------------------------------------
+    def _pattern_progress(self) -> dict:
+        raw = self.db.get_state("pattern_progress")
+        try:
+            data = json.loads(raw) if raw else {}
+        except ValueError:
+            data = {}
+        return {
+            "cursor": int(data.get("cursor", 0)),
+            "rounds": dict(data.get("rounds", {})),
+            "done": list(data.get("done", [])),
+        }
+
+    def _next_pattern_category(self, progress: dict) -> Category | None:
+        n = len(CATEGORIES)
+        for step in range(n):
+            index = (progress["cursor"] + step) % n
+            cat = CATEGORIES[index]
+            if cat.key in progress["done"] or progress["rounds"].get(cat.key, 0) >= cat.rounds:
+                continue
+            progress["cursor"] = index + 1
+            return cat
+        return None
+
+    def generate_pattern_batch(self) -> int:
+        """Generate one pack for the next pattern (round-robin). Never raises; returns words added."""
+        size = self.config.pattern_pack_size
+        progress = self._pattern_progress()
+        category = self._next_pattern_category(progress)
+        if category is None:
+            return 0  # every pattern is used up
+        avoid = self.db.known_pattern_lemmas(category.key)
+        job = GenerationJob(
+            build=lambda json_only: build_pattern_messages(category, size, avoid, json_only),
+            schema=PATTERN_JSON_SCHEMA,
+            parse=lambda data: parse_pattern_items(category, data),
+            max_tokens=4000,
+        )
+        added = 0
+        try:
+            result = self.llm.run_job(job)
+            for word, reason in result.rejected:
+                logger.info("Pattern %s: discarded %r (%s)", category.key, word, reason)
+            added = self.db.add_pattern_batch(category.key, result.items, result.model, size)
+            progress["rounds"][category.key] = progress["rounds"].get(category.key, 0) + 1
+            if added < PATTERN_MIN_NEW:
+                progress["done"].append(category.key)
+            logger.info(
+                "Pattern %s: %d new words from %s (%d rejected)",
+                category.key,
+                added,
+                result.model,
+                len(result.rejected),
+            )
+        except LLMError as e:
+            logger.warning("Pattern %s: generation failed: %s", category.key, e)
+        except Exception:
+            logger.exception("Pattern %s: unexpected error", category.key)
+        self.db.set_state("pattern_progress", json.dumps(progress, sort_keys=True))
+        return added
+
+    def pattern_tick(self, before_send: Callable[[], bool] | None = None) -> TickResult:
+        """At most one pattern pack per PATTERN_PACK_INTERVAL_MINUTES inside the word window."""
+        size = self.config.pattern_pack_size
+        if size <= 0:
+            return TickResult("skipped", "pattern packs are off")
+        if self.preflight():
+            return TickResult("skipped", "not configured (see the main tick)")
+        now = self.now()
+        if not self.in_window(now):
+            return TickResult("skipped", f"pattern packs: outside window ({now:%H:%M %Z})")
+        if self.db.recover_pattern_sends():
+            logger.warning("Marked an interrupted pattern pack as uncertain (never resent)")
+        last = self.db.last_pattern_pack_time()
+        interval = timedelta(minutes=self.config.pattern_pack_interval_minutes)
+        due = last is None or now - last >= interval - PATTERN_SLACK
+        pending = self.db.pending_pattern_batches()
+        if pending == 0 or (not due and pending < 2):
+            self.generate_pattern_batch()  # keep one pack ready ahead
+        if not due:
+            minutes = (interval - (now - last)).total_seconds() / 60
+            return TickResult("skipped", f"next pattern pack in about {minutes:.0f} min")
+        pack = self.db.next_pattern_pack(size)
+        if pack is None:
+            return TickResult("skipped", "no pattern words available yet")
+        key, words = pack
+        category = BY_KEY.get(key) or Category(key, key, "")
+        ids = [w["id"] for w in words]
+        sent_before = self.db.pattern_sent_count()
+        self.db.set_pattern_status(ids, "sending", self.clock())
+        if before_send is not None and not before_send():
+            self.db.release_pattern_claim(ids)
+            return TickResult("error", "pattern pack: pre-send checkpoint failed", 1)
+        result = self.telegram.send_html(format_pack(category, words, sent_before))
+        if result.outcome == SendOutcome.OK:
+            self.db.set_pattern_status(ids, "sent", self.clock(), result.message_id)
+            return TickResult(
+                "sent",
+                f"pattern pack '{category.title}': {len(words)} words "
+                f"(Telegram message {result.message_id})",
+            )
+        if result.outcome in (SendOutcome.RETRY, SendOutcome.CONFIG):
+            self.db.release_pattern_claim(ids)
+        else:  # uncertain or rejected: never resend this pack
+            self.db.set_pattern_status(ids, str(result.outcome))
+        return TickResult("error", f"pattern pack not sent ({result.outcome}): {result.error}", 1)
+
     # ---- phone widget feed ------------------------------------------------------
     def widget_feed(self, limit: int = 40) -> dict:
         """Small, stable JSON of the latest delivered words for a phone widget.
@@ -359,11 +477,22 @@ class VocabularyAgent:
             )
         done, _pending, total = self.db.special_progress()
         today = self.now().date().isoformat()
+        patterns = [
+            {
+                "word": f"{p['article']} {p['german']}" if p["article"] else p["german"],
+                "english": p["english"],
+                "meaning": p["meaning"],
+                "example": p["example"],
+                "pattern": BY_KEY[p["category"]].title if p["category"] in BY_KEY else "",
+            }
+            for p in self.db.recent_pattern_words(10)
+        ]
         return {
             "timezone": self.config.timezone,
             "today": sum(1 for w in words if w["date"] == today),
             "exam_list": {"done": done, "total": total},
             "words": words,
+            "patterns": patterns,
         }
 
     def write_widget_feed(self, path: Path) -> bool:

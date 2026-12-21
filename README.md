@@ -204,6 +204,25 @@ The list takes about three days. Afterwards it is back to normal: 20 AI words a 
 30 minutes. To add words, append entries to the file and push; the next run imports only new
 words (a word already delivered is not queued again).
 
+### English → German vocabulary hacks (hourly packs)
+
+Next to the words above, the bot sends one **pack of 10 words every hour** inside the
+word window (08:07 … 17:07, 10 packs = 100 words a day, about 3,000 words in a month). Each
+pack follows one English → German pattern, for example `-ity → -ität`, `-tion → -tion`,
+`-ic → -isch`, `th → d`, prefixes like `ver-`/`ent-`, suffixes like `-ung`/`-keit`, and false
+friends. Each word has its article, English meaning and one German sentence.
+
+- The patterns and their rounds are in [patterns.py](src/vocab_agent/patterns.py) (62
+  patterns, room for about 3,000 words). They rotate, so every hour brings a different one.
+- Words come from the free model chain with strict rules (no invented words, standard German,
+  B1–B2, articles). Where a pattern has a reliable spelling rule, words that break it are
+  rejected in code (e.g. *security → Sicherheit* never appears under `-ity → -ität`).
+- No word repeats across packs or with your other vocabulary. A pattern that runs out of new
+  words is skipped from then on.
+- The next pack is prepared in the background, so a slow free model does not delay the hour.
+- `PATTERN_PACK_SIZE=0` turns packs off; `PATTERN_PACK_INTERVAL_MINUTES` changes the rhythm.
+- The latest 10 pack words are also in `data/widget.json` under `"patterns"`.
+
 ### Pronunciation
 
 After every word (and every repeat) the bot sends a short **voice note** as a reply: the word,
