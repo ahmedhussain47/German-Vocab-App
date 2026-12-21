@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 20,
+ "today": 22,
  "exam_list": {
-  "done": 59,
+  "done": 61,
   "total": 109
  },
  "words": [
+  {
+   "word": "der Kommilitone / die Kommilitonin",
+   "meaning": "fellow university student",
+   "example": "Mit meinen Kommilitonen bereite ich mich auf die Prüfung vor.",
+   "translation": "I am preparing for the exam with my fellow students.",
+   "hint": "Pl. die Kommilitonen",
+   "date": "2026-12-21",
+   "time": "10:37",
+   "exam": true
+  },
+  {
+   "word": "der Hersteller",
+   "meaning": "manufacturer",
+   "example": "Bei Problemen sollten Sie sich direkt an den Hersteller wenden.",
+   "translation": "If there are problems, you should contact the manufacturer directly.",
+   "hint": "Pl. die Hersteller",
+   "date": "2026-12-21",
+   "time": "10:37",
+   "exam": true
+  },
   {
    "word": "der Schutz",
    "meaning": "protection",
@@ -384,26 +404,6 @@
    "hint": "+ Akkusativ",
    "date": "2026-12-20",
    "time": "14:52",
-   "exam": true
-  },
-  {
-   "word": "veröffentlichen",
-   "meaning": "to publish",
-   "example": "Die Studie wurde letzte Woche veröffentlicht.",
-   "translation": "The study was published last week.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-20",
-   "time": "14:52",
-   "exam": true
-  },
-  {
-   "word": "feststellen",
-   "meaning": "to establish / to determine / to notice",
-   "example": "Der Arzt hat keine Verletzung festgestellt.",
-   "translation": "The doctor did not find any injury.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-20",
-   "time": "14:37",
    "exam": true
   }
  ]
