@@ -413,6 +413,7 @@
    "english": "university",
    "meaning": "institution for higher education",
    "example": "Ich studiere an der Universität.",
+   "translation": "",
    "pattern": "-ity → -ität"
   },
   {
@@ -420,6 +421,7 @@
    "english": "authority",
    "meaning": "power or right to give orders",
    "example": "Er hat große Autorität im Team.",
+   "translation": "",
    "pattern": "-ity → -ität"
   },
   {
@@ -427,6 +429,7 @@
    "english": "activity",
    "meaning": "the state of being active",
    "example": "Sport ist eine gesunde Aktivität.",
+   "translation": "",
    "pattern": "-ity → -ität"
   },
   {
@@ -434,6 +437,7 @@
    "english": "quality",
    "meaning": "standard of something",
    "example": "Diese Schuhe haben eine gute Qualität.",
+   "translation": "",
    "pattern": "-ity → -ität"
   },
   {
@@ -441,6 +445,7 @@
    "english": "nationality",
    "meaning": "legal belonging to a country",
    "example": "Was ist deine Nationalität?",
+   "translation": "",
    "pattern": "-ity → -ität"
   },
   {
@@ -448,6 +453,7 @@
    "english": "stability",
    "meaning": "state of being stable",
    "example": "Wir brauchen mehr Stabilität.",
+   "translation": "",
    "pattern": "-ity → -ität"
   },
   {
@@ -455,6 +461,7 @@
    "english": "mobility",
    "meaning": "ability to move easily",
    "example": "Das Auto sorgt für Mobilität.",
+   "translation": "",
    "pattern": "-ity → -ität"
   },
   {
@@ -462,6 +469,7 @@
    "english": "identity",
    "meaning": "who a person is",
    "example": "Ich kenne deine Identität nicht.",
+   "translation": "",
    "pattern": "-ity → -ität"
   },
   {
@@ -469,6 +477,7 @@
    "english": "productivity",
    "meaning": "rate of producing results",
    "example": "Im Büro steigt die Produktivität.",
+   "translation": "",
    "pattern": "-ity → -ität"
   }
  ]
