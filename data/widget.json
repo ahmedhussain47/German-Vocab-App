@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "die Diskussion",
-   "english": "discussion",
-   "meaning": "discussion",
-   "example": "Wir führen eine lange Diskussion über das Thema.",
-   "translation": "We are holding a long discussion about the topic.",
-   "pattern": "-sion → -sion"
+   "word": "der Kapitalismus",
+   "english": "capitalism",
+   "meaning": "an economic system based on private ownership",
+   "example": "Der Kapitalismus prägt viele moderne Gesellschaften.",
+   "translation": "Capitalism shapes many modern societies.",
+   "pattern": "-ism → -ismus"
   },
   {
-   "word": "die Version",
-   "english": "version",
-   "meaning": "version",
-   "example": "Das ist die neueste Version der Software.",
-   "translation": "This is the latest version of the software.",
-   "pattern": "-sion → -sion"
+   "word": "der Tourismus",
+   "english": "tourism",
+   "meaning": "the business of travel and holidays",
+   "example": "Der Tourismus ist für diese Region wichtig.",
+   "translation": "Tourism is important for this region.",
+   "pattern": "-ism → -ismus"
   },
   {
-   "word": "die Session",
-   "english": "session",
-   "meaning": "session",
-   "example": "Die Session beginnt um zehn Uhr morgens.",
-   "translation": "The session starts at ten o'clock in the morning.",
-   "pattern": "-sion → -sion"
+   "word": "der Journalismus",
+   "english": "journalism",
+   "meaning": "the activity of gathering and reporting news",
+   "example": "Sie studiert Journalismus an der Universität.",
+   "translation": "She studies journalism at the university.",
+   "pattern": "-ism → -ismus"
   },
   {
-   "word": "die Emission",
-   "english": "emission",
-   "meaning": "emission",
-   "example": "Die Emission von Autos schadet der Umwelt.",
-   "translation": "Car emissions harm the environment.",
-   "pattern": "-sion → -sion"
+   "word": "der Optimismus",
+   "english": "optimism",
+   "meaning": "a hopeful and confident attitude",
+   "example": "Sein Optimismus hilft ihm im Alltag.",
+   "translation": "His optimism helps him in everyday life.",
+   "pattern": "-ism → -ismus"
   },
   {
-   "word": "die Dimension",
-   "english": "dimension",
-   "meaning": "dimension",
-   "example": "Das Problem hat eine völlig neue Dimension.",
-   "translation": "The problem has a completely new dimension.",
-   "pattern": "-sion → -sion"
+   "word": "der Pessimismus",
+   "english": "pessimism",
+   "meaning": "a tendency to see the worst in things",
+   "example": "Der Pessimismus lähmt oft das Handeln.",
+   "translation": "Pessimism often paralyzes action.",
+   "pattern": "-ism → -ismus"
   },
   {
-   "word": "die Aggression",
-   "english": "aggression",
-   "meaning": "aggression",
-   "example": "Diese Aggression ist am Arbeitsplatz nicht akzeptabel.",
-   "translation": "This aggression is not acceptable in the workplace.",
-   "pattern": "-sion → -sion"
+   "word": "der Rassismus",
+   "english": "racism",
+   "meaning": "prejudice or discrimination based on race",
+   "example": "Rassismus hat in unserer Gesellschaft keinen Platz.",
+   "translation": "Racism has no place in our society.",
+   "pattern": "-ism → -ismus"
   },
   {
-   "word": "die Depression",
-   "english": "depression",
-   "meaning": "depression",
-   "example": "Sie leidet seit Monaten unter einer Depression.",
-   "translation": "She has been suffering from depression for months.",
-   "pattern": "-sion → -sion"
+   "word": "der Feminismus",
+   "english": "feminism",
+   "meaning": "the advocacy of women's rights and equality",
+   "example": "Der Feminismus setzt sich für Gleichheit ein.",
+   "translation": "Feminism campaigns for equality.",
+   "pattern": "-ism → -ismus"
   },
   {
-   "word": "die Information",
-   "english": "information",
-   "meaning": "information",
-   "example": "Die Information kommt morgen per E-Mail.",
-   "translation": "The information will arrive by email tomorrow.",
-   "pattern": "-tion → -tion"
+   "word": "der Sozialismus",
+   "english": "socialism",
+   "meaning": "a political system aiming for social equality",
+   "example": "Der Sozialismus will soziale Gerechtigkeit schaffen.",
+   "translation": "Socialism wants to create social justice.",
+   "pattern": "-ism → -ismus"
   },
   {
-   "word": "die Kommunikation",
-   "english": "communication",
-   "meaning": "communication",
-   "example": "Gute Kommunikation ist im Beruf wichtig.",
-   "translation": "Good communication is important at work.",
-   "pattern": "-tion → -tion"
+   "word": "der Individualismus",
+   "english": "individualism",
+   "meaning": "the principle of being independent and self-reliant",
+   "example": "Individualismus bedeutet, eigenständig zu entscheiden.",
+   "translation": "Individualism means deciding independently.",
+   "pattern": "-ism → -ismus"
   },
   {
-   "word": "die Organisation",
-   "english": "organization",
-   "meaning": "organization",
-   "example": "Die Organisation der Party macht Spaß.",
-   "translation": "Organizing the party is fun.",
-   "pattern": "-tion → -tion"
+   "word": "der Extremismus",
+   "english": "extremism",
+   "meaning": "the holding of extreme political or religious views",
+   "example": "Extremismus gefährdet die demokratische Ordnung.",
+   "translation": "Extremism endangers the democratic order.",
+   "pattern": "-ism → -ismus"
   }
  ]
 }
