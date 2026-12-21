@@ -409,76 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "die Universität",
-   "english": "university",
-   "meaning": "institution for higher education",
-   "example": "Ich studiere an der Universität.",
-   "translation": "",
-   "pattern": "-ity → -ität"
+   "word": "die Information",
+   "english": "information",
+   "meaning": "information",
+   "example": "Die Information kommt morgen per E-Mail.",
+   "translation": "The information will arrive by email tomorrow.",
+   "pattern": "-tion → -tion"
   },
   {
-   "word": "die Autorität",
-   "english": "authority",
-   "meaning": "power or right to give orders",
-   "example": "Er hat große Autorität im Team.",
-   "translation": "",
-   "pattern": "-ity → -ität"
+   "word": "die Kommunikation",
+   "english": "communication",
+   "meaning": "communication",
+   "example": "Gute Kommunikation ist im Beruf wichtig.",
+   "translation": "Good communication is important at work.",
+   "pattern": "-tion → -tion"
   },
   {
-   "word": "die Aktivität",
-   "english": "activity",
-   "meaning": "the state of being active",
-   "example": "Sport ist eine gesunde Aktivität.",
-   "translation": "",
-   "pattern": "-ity → -ität"
+   "word": "die Organisation",
+   "english": "organization",
+   "meaning": "organization",
+   "example": "Die Organisation der Party macht Spaß.",
+   "translation": "Organizing the party is fun.",
+   "pattern": "-tion → -tion"
   },
   {
-   "word": "die Qualität",
-   "english": "quality",
-   "meaning": "standard of something",
-   "example": "Diese Schuhe haben eine gute Qualität.",
-   "translation": "",
-   "pattern": "-ity → -ität"
+   "word": "die Station",
+   "english": "station",
+   "meaning": "station",
+   "example": "Die U-Bahn-Station ist gleich um die Ecke.",
+   "translation": "The subway station is right around the corner.",
+   "pattern": "-tion → -tion"
   },
   {
-   "word": "die Nationalität",
-   "english": "nationality",
-   "meaning": "legal belonging to a country",
-   "example": "Was ist deine Nationalität?",
-   "translation": "",
-   "pattern": "-ity → -ität"
+   "word": "die Nation",
+   "english": "nation",
+   "meaning": "nation",
+   "example": "Deutschland ist eine industrielle Nation.",
+   "translation": "Germany is an industrial nation.",
+   "pattern": "-tion → -tion"
   },
   {
-   "word": "die Stabilität",
-   "english": "stability",
-   "meaning": "state of being stable",
-   "example": "Wir brauchen mehr Stabilität.",
-   "translation": "",
-   "pattern": "-ity → -ität"
+   "word": "die Tradition",
+   "english": "tradition",
+   "meaning": "tradition",
+   "example": "Weihnachten ist eine schöne Tradition in Deutschland.",
+   "translation": "Christmas is a lovely tradition in Germany.",
+   "pattern": "-tion → -tion"
   },
   {
-   "word": "die Mobilität",
-   "english": "mobility",
-   "meaning": "ability to move easily",
-   "example": "Das Auto sorgt für Mobilität.",
-   "translation": "",
-   "pattern": "-ity → -ität"
+   "word": "die Situation",
+   "english": "situation",
+   "meaning": "situation",
+   "example": "Die Situation am Arbeitsplatz ist sehr angespannt.",
+   "translation": "The situation at the workplace is very tense.",
+   "pattern": "-tion → -tion"
   },
   {
-   "word": "die Identität",
-   "english": "identity",
-   "meaning": "who a person is",
-   "example": "Ich kenne deine Identität nicht.",
-   "translation": "",
-   "pattern": "-ity → -ität"
+   "word": "die Emotion",
+   "english": "emotion",
+   "meaning": "emotion",
+   "example": "Er zeigte keine Emotion bei der Nachricht.",
+   "translation": "He showed no emotion upon hearing the news.",
+   "pattern": "-tion → -tion"
   },
   {
-   "word": "die Produktivität",
-   "english": "productivity",
-   "meaning": "rate of producing results",
-   "example": "Im Büro steigt die Produktivität.",
-   "translation": "",
-   "pattern": "-ity → -ität"
+   "word": "die Motivation",
+   "english": "motivation",
+   "meaning": "motivation",
+   "example": "Meine Motivation für das Lernen ist hoch.",
+   "translation": "My motivation for learning is high.",
+   "pattern": "-tion → -tion"
+  },
+  {
+   "word": "die Kombination",
+   "english": "combination",
+   "meaning": "combination",
+   "example": "Diese Kombination aus Kaffee und Kuchen ist lecker.",
+   "translation": "This combination of coffee and cake is delicious.",
+   "pattern": "-tion → -tion"
   }
  ]
 }
