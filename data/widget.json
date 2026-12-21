@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 10,
+ "today": 12,
  "exam_list": {
-  "done": 49,
+  "done": 51,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Entscheidung",
+   "meaning": "decision",
+   "example": "Diese Entscheidung ist mir nicht leicht gefallen.",
+   "translation": "This decision was not easy for me.",
+   "hint": "Pl. die Entscheidungen",
+   "date": "2026-12-21",
+   "time": "09:22",
+   "exam": true
+  },
+  {
+   "word": "die Erfahrung",
+   "meaning": "experience",
+   "example": "Sie hat schon viel Erfahrung im Projektmanagement gesammelt.",
+   "translation": "She has already gained a lot of experience in project management.",
+   "hint": "Pl. die Erfahrungen",
+   "date": "2026-12-21",
+   "time": "09:22",
+   "exam": true
+  },
   {
    "word": "die Voraussetzung",
    "meaning": "prerequisite / requirement",
@@ -384,26 +404,6 @@
    "hint": "+ Dativ + Akkusativ",
    "date": "2026-12-20",
    "time": "13:37",
-   "exam": true
-  },
-  {
-   "word": "die Maßnahme",
-   "meaning": "measure / step",
-   "example": "Die Stadt ergreift weitere Maßnahmen gegen die Luftverschmutzung.",
-   "translation": "The city is taking further measures against air pollution.",
-   "hint": "Pl. die Maßnahmen",
-   "date": "2026-12-20",
-   "time": "13:37",
-   "exam": true
-  },
-  {
-   "word": "beitragen zu",
-   "meaning": "to contribute to",
-   "example": "Jeder kann etwas zum Umweltschutz beitragen.",
-   "translation": "Everyone can contribute something to environmental protection.",
-   "hint": "zu + Dativ",
-   "date": "2026-12-20",
-   "time": "13:22",
    "exam": true
   }
  ]
