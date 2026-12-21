@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 32,
+ "today": 34,
  "exam_list": {
-  "done": 71,
+  "done": 73,
   "total": 109
  },
  "words": [
+  {
+   "word": "nebenbei",
+   "meaning": "on the side / in passing",
+   "example": "Während des Studiums arbeitet sie nebenbei in einem Café.",
+   "translation": "During her studies she works in a café on the side.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "12:22",
+   "exam": true
+  },
+  {
+   "word": "häufiger",
+   "meaning": "more often",
+   "example": "Seit dem Umzug fahre ich häufiger mit dem Fahrrad.",
+   "translation": "Since the move I cycle more often.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "12:22",
+   "exam": true
+  },
   {
    "word": "verantwortlich für",
    "meaning": "responsible for",
@@ -384,26 +404,6 @@
    "hint": "auf + Akkusativ",
    "date": "2026-12-20",
    "time": "16:22",
-   "exam": true
-  },
-  {
-   "word": "sich beschäftigen mit",
-   "meaning": "to deal with / to occupy oneself with",
-   "example": "In meiner Masterarbeit beschäftige ich mich mit künstlicher Intelligenz.",
-   "translation": "In my master's thesis I deal with artificial intelligence.",
-   "hint": "mit + Dativ",
-   "date": "2026-12-20",
-   "time": "16:22",
-   "exam": true
-  },
-  {
-   "word": "teilnehmen an",
-   "meaning": "to participate in / to take part in",
-   "example": "Nächste Woche nehme ich an einem Deutschkurs teil.",
-   "translation": "Next week I am taking part in a German course.",
-   "hint": "an + Dativ",
-   "date": "2026-12-20",
-   "time": "16:07",
    "exam": true
   }
  ]
