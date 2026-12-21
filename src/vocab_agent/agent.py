@@ -400,7 +400,7 @@ class VocabularyAgent:
         if self.preflight():
             return TickResult("skipped", "not configured (see the main tick)")
         now = self.now()
-        if not self.in_window(now):
+        if not self.config.in_pattern_hours(now.astimezone(self.config.tz).time()):
             return TickResult("skipped", f"pattern packs: outside window ({now:%H:%M %Z})")
         if self.db.recover_pattern_sends():
             logger.warning("Marked an interrupted pattern pack as uncertain (never resent)")

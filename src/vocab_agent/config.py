@@ -54,6 +54,8 @@ class Config(BaseModel):
     # English -> German pattern packs: N words per message, one message per interval. 0 = off.
     pattern_pack_size: int = Field(default=10, ge=0, le=20)
     pattern_pack_interval_minutes: int = Field(default=60, ge=15)
+    # Packs run from DAILY_START_TIME until this time. "00:00" = midnight; empty = DAILY_END_TIME.
+    pattern_end_time: str = "00:00"
 
     vocabulary_level: str = "B2"
     database_path: str = "data/vocabulary.db"
@@ -66,7 +68,7 @@ class Config(BaseModel):
             raise ValueError(msg)
         return v.strip()
 
-    @field_validator("review_end_time")
+    @field_validator("review_end_time", "pattern_end_time")
     @classmethod
     def _validate_review_end(cls, v: str) -> str:
         v = v.strip()
@@ -124,6 +126,17 @@ class Config(BaseModel):
             return None
         h, m = self.review_end_time.split(":")
         return time(int(h), int(m))
+
+    def in_pattern_hours(self, t: time) -> bool:
+        """True between DAILY_START_TIME and PATTERN_END_TIME (midnight by default)."""
+        if t < self.start_time:
+            return False
+        if not self.pattern_end_time:
+            return t <= self.end_time
+        if self.pattern_end_time in ("00:00", "0:00"):
+            return True
+        h, m = self.pattern_end_time.split(":")
+        return t <= time(int(h), int(m))
 
     def in_review_hours(self, t: time) -> bool:
         """True between DAILY_START_TIME and REVIEW_END_TIME when reviews are enabled."""
@@ -264,6 +277,7 @@ def load_config(env_path: str | None = None) -> Config:
         pronunciation_voice=_str(env, "PRONUNCIATION_VOICE", ""),
         pattern_pack_size=int(_str(env, "PATTERN_PACK_SIZE", "10")),
         pattern_pack_interval_minutes=int(_str(env, "PATTERN_PACK_INTERVAL_MINUTES", "60")),
+        pattern_end_time=(env.get("PATTERN_END_TIME") or "00:00").strip(),
         vocabulary_level=_str(env, "VOCABULARY_LEVEL", "B2"),
         database_path=_str(env, "DATABASE_PATH", "data/vocabulary.db"),
     )

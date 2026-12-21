@@ -211,17 +211,17 @@ def test_ten_packs_per_day_hourly_inside_window(config, db, monkeypatch):
     agent, clock, _ = make_agent(cfg, db, llm_responses=responses)
     sent = []
     t = datetime(2026, 3, 10, 6, 7, tzinfo=BERLIN)
-    while t.hour < 23:
+    while t.day == 10:
         clock.set(t)
         if agent.pattern_tick().action == "sent":
             sent.append(t.strftime("%H:%M"))
         t += timedelta(minutes=15)
-    assert sent == [f"{h:02d}:07" for h in range(8, 18)]  # 10 packs = 100 words a day
+    assert sent == [f"{h:02d}:07" for h in range(8, 24)]  # 16 packs, 08:07 ... 23:07
 
 
 def test_outside_window_does_nothing(config, db):
     agent, clock, fake = make_agent(config, db)
-    for h, m in [(7, 52), (18, 7), (23, 7)]:
+    for h, m in [(7, 52), (0, 7), (3, 7)]:
         r = at(agent, clock, h, m)
         assert r.action == "skipped" and "outside window" in r.reason
     assert fake.calls == []
@@ -317,3 +317,9 @@ def test_disabled_with_size_zero(config, db):
     agent, clock, fake = make_agent(cfg, db)
     assert at(agent, clock, 9, 7).reason == "pattern packs are off"
     assert fake.calls == []
+
+
+def test_pattern_end_time_can_be_earlier(config, db):
+    cfg = config.model_copy(update={"pattern_end_time": "17:40"})
+    agent, clock, _ = make_agent(cfg, db)
+    assert "outside window" in at(agent, clock, 18, 7).reason

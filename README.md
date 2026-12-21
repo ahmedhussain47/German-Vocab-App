@@ -206,8 +206,9 @@ words (a word already delivered is not queued again).
 
 ### English → German vocabulary hacks (hourly packs)
 
-Next to the words above, the bot sends one **pack of 10 words every hour** inside the
-word window (08:07 … 17:07, 10 packs = 100 words a day, about 3,000 words in a month). Each
+Next to the words above, the bot sends one **pack of 10 words every hour** from 08:07
+until midnight (`PATTERN_END_TIME=00:00`; last pack 23:07): 16 packs = 160 words a day,
+about 3,000 words in under three weeks. Each
 pack follows one English → German pattern, for example `-ity → -ität`, `-tion → -tion`,
 `-ic → -isch`, `th → d`, prefixes like `ver-`/`ent-`, suffixes like `-ung`/`-keit`, and false
 friends. Each word has its article, English meaning and one German sentence.
