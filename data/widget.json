@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "der Kapitalismus",
-   "english": "capitalism",
-   "meaning": "an economic system based on private ownership",
-   "example": "Der Kapitalismus prägt viele moderne Gesellschaften.",
-   "translation": "Capitalism shapes many modern societies.",
-   "pattern": "-ism → -ismus"
+   "word": "der Journalist",
+   "english": "journalist",
+   "meaning": "journalist",
+   "example": "Der Journalist schreibt einen Artikel.",
+   "translation": "The journalist writes an article.",
+   "pattern": "-ist → -ist (people)"
   },
   {
-   "word": "der Tourismus",
-   "english": "tourism",
-   "meaning": "the business of travel and holidays",
-   "example": "Der Tourismus ist für diese Region wichtig.",
-   "translation": "Tourism is important for this region.",
-   "pattern": "-ism → -ismus"
+   "word": "der Tourist",
+   "english": "tourist",
+   "meaning": "tourist",
+   "example": "Der Tourist besucht das Museum.",
+   "translation": "The tourist visits the museum.",
+   "pattern": "-ist → -ist (people)"
   },
   {
-   "word": "der Journalismus",
-   "english": "journalism",
-   "meaning": "the activity of gathering and reporting news",
-   "example": "Sie studiert Journalismus an der Universität.",
-   "translation": "She studies journalism at the university.",
-   "pattern": "-ism → -ismus"
+   "word": "der Spezialist",
+   "english": "specialist",
+   "meaning": "specialist",
+   "example": "Der Spezialist erklärt das Problem.",
+   "translation": "The specialist explains the problem.",
+   "pattern": "-ist → -ist (people)"
   },
   {
-   "word": "der Optimismus",
-   "english": "optimism",
-   "meaning": "a hopeful and confident attitude",
-   "example": "Sein Optimismus hilft ihm im Alltag.",
-   "translation": "His optimism helps him in everyday life.",
-   "pattern": "-ism → -ismus"
+   "word": "der Optimist",
+   "english": "optimist",
+   "meaning": "optimist",
+   "example": "Der Optimist sieht immer das Gute.",
+   "translation": "The optimist always sees the good.",
+   "pattern": "-ist → -ist (people)"
   },
   {
-   "word": "der Pessimismus",
-   "english": "pessimism",
-   "meaning": "a tendency to see the worst in things",
-   "example": "Der Pessimismus lähmt oft das Handeln.",
-   "translation": "Pessimism often paralyzes action.",
-   "pattern": "-ism → -ismus"
+   "word": "der Pessimist",
+   "english": "pessimist",
+   "meaning": "pessimist",
+   "example": "Der Pessimist erwartet oft das Schlimmste.",
+   "translation": "The pessimist often expects the worst.",
+   "pattern": "-ist → -ist (people)"
   },
   {
-   "word": "der Rassismus",
-   "english": "racism",
-   "meaning": "prejudice or discrimination based on race",
-   "example": "Rassismus hat in unserer Gesellschaft keinen Platz.",
-   "translation": "Racism has no place in our society.",
-   "pattern": "-ism → -ismus"
+   "word": "der Realist",
+   "english": "realist",
+   "meaning": "realist",
+   "example": "Der Realist akzeptiert die Tatsachen.",
+   "translation": "The realist accepts the facts.",
+   "pattern": "-ist → -ist (people)"
   },
   {
-   "word": "der Feminismus",
-   "english": "feminism",
-   "meaning": "the advocacy of women's rights and equality",
-   "example": "Der Feminismus setzt sich für Gleichheit ein.",
-   "translation": "Feminism campaigns for equality.",
-   "pattern": "-ism → -ismus"
+   "word": "der Idealist",
+   "english": "idealist",
+   "meaning": "idealist",
+   "example": "Der Idealist träumt von einer besseren Welt.",
+   "translation": "The idealist dreams of a better world.",
+   "pattern": "-ist → -ist (people)"
   },
   {
-   "word": "der Sozialismus",
-   "english": "socialism",
-   "meaning": "a political system aiming for social equality",
-   "example": "Der Sozialismus will soziale Gerechtigkeit schaffen.",
-   "translation": "Socialism wants to create social justice.",
-   "pattern": "-ism → -ismus"
+   "word": "der Feminist",
+   "english": "feminist",
+   "meaning": "feminist",
+   "example": "Der Feminist kämpft für Gleichberechtigung.",
+   "translation": "The feminist fights for equality.",
+   "pattern": "-ist → -ist (people)"
   },
   {
-   "word": "der Individualismus",
-   "english": "individualism",
-   "meaning": "the principle of being independent and self-reliant",
-   "example": "Individualismus bedeutet, eigenständig zu entscheiden.",
-   "translation": "Individualism means deciding independently.",
-   "pattern": "-ism → -ismus"
+   "word": "der Florist",
+   "english": "florist",
+   "meaning": "florist",
+   "example": "Der Florist verkauft schöne Blumensträuße.",
+   "translation": "The florist sells beautiful bouquets.",
+   "pattern": "-ist → -ist (people)"
   },
   {
-   "word": "der Extremismus",
-   "english": "extremism",
-   "meaning": "the holding of extreme political or religious views",
-   "example": "Extremismus gefährdet die demokratische Ordnung.",
-   "translation": "Extremism endangers the democratic order.",
-   "pattern": "-ism → -ismus"
+   "word": "der Violinist",
+   "english": "violinist",
+   "meaning": "violinist",
+   "example": "Der Violinist spielt im Orchester.",
+   "translation": "The violinist plays in the orchestra.",
+   "pattern": "-ist → -ist (people)"
   }
  ]
 }
