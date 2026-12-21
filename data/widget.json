@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 24,
+ "today": 26,
  "exam_list": {
-  "done": 63,
+  "done": 65,
   "total": 109
  },
  "words": [
+  {
+   "word": "die sozialen Medien",
+   "meaning": "social media",
+   "example": "Viele junge Leute informieren sich hauptsächlich über soziale Medien.",
+   "translation": "Many young people get their information mainly through social media.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "11:22",
+   "exam": true
+  },
+  {
+   "word": "die Rolle",
+   "meaning": "role",
+   "example": "Sprachkenntnisse spielen bei der Jobsuche eine wichtige Rolle.",
+   "translation": "Language skills play an important role in the job search.",
+   "hint": "Pl. die Rollen",
+   "date": "2026-12-21",
+   "time": "11:22",
+   "exam": true
+  },
   {
    "word": "die Nutzung",
    "meaning": "use / usage",
@@ -384,26 +404,6 @@
    "hint": "",
    "date": "2026-12-20",
    "time": "15:22",
-   "exam": true
-  },
-  {
-   "word": "zunehmen",
-   "meaning": "to increase; to gain weight",
-   "example": "Die Zahl der Online-Bestellungen hat stark zugenommen.",
-   "translation": "The number of online orders has risen sharply.",
-   "hint": "",
-   "date": "2026-12-20",
-   "time": "15:22",
-   "exam": true
-  },
-  {
-   "word": "stammen",
-   "meaning": "to come from / to originate",
-   "example": "Meine Großeltern stammen aus einem kleinen Dorf in Bayern.",
-   "translation": "My grandparents come from a small village in Bavaria.",
-   "hint": "aus + Dativ",
-   "date": "2026-12-20",
-   "time": "15:07",
    "exam": true
   }
  ]
