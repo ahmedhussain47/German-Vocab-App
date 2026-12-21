@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 2,
+ "today": 4,
  "exam_list": {
-  "done": 41,
+  "done": 43,
   "total": 109
  },
  "words": [
+  {
+   "word": "das Gesetz",
+   "meaning": "law",
+   "example": "Das neue Gesetz tritt im Januar in Kraft.",
+   "translation": "The new law comes into force in January.",
+   "hint": "Pl. die Gesetze",
+   "date": "2026-12-21",
+   "time": "08:22",
+   "exam": true
+  },
+  {
+   "word": "das Sprachgebiet",
+   "meaning": "language area / language region",
+   "example": "In der Schweiz gibt es vier Sprachgebiete.",
+   "translation": "There are four language regions in Switzerland.",
+   "hint": "Pl. die Sprachgebiete",
+   "date": "2026-12-21",
+   "time": "08:22",
+   "exam": true
+  },
   {
    "word": "die Vielfalt",
    "meaning": "diversity / variety",
@@ -384,26 +404,6 @@
    "hint": "+ Akkusativ",
    "date": "2026-12-20",
    "time": "12:37",
-   "exam": true
-  },
-  {
-   "word": "voraussetzen",
-   "meaning": "to require / to assume",
-   "example": "Die Stelle setzt sehr gute Deutschkenntnisse voraus.",
-   "translation": "The position requires very good German skills.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-20",
-   "time": "12:37",
-   "exam": true
-  },
-  {
-   "word": "zurechtkommen",
-   "meaning": "to cope / to manage",
-   "example": "Nach ein paar Wochen kam sie mit dem neuen System gut zurecht.",
-   "translation": "After a few weeks she coped well with the new system.",
-   "hint": "mit + Dativ",
-   "date": "2026-12-20",
-   "time": "12:12",
    "exam": true
   }
  ]
