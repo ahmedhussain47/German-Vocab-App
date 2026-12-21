@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 30,
+ "today": 32,
  "exam_list": {
-  "done": 69,
+  "done": 71,
   "total": 109
  },
  "words": [
+  {
+   "word": "verantwortlich für",
+   "meaning": "responsible for",
+   "example": "Im Team bin ich für die Datenanalyse verantwortlich.",
+   "translation": "In the team I am responsible for data analysis.",
+   "hint": "für + Akkusativ",
+   "date": "2026-12-21",
+   "time": "12:07",
+   "exam": true
+  },
+  {
+   "word": "abhängig von",
+   "meaning": "dependent on",
+   "example": "Ob wir fahren, ist vom Wetter abhängig.",
+   "translation": "Whether we go depends on the weather.",
+   "hint": "von + Dativ",
+   "date": "2026-12-21",
+   "time": "12:07",
+   "exam": true
+  },
   {
    "word": "zerrissen",
    "meaning": "torn / ripped",
@@ -384,26 +404,6 @@
    "hint": "an + Dativ",
    "date": "2026-12-20",
    "time": "16:07",
-   "exam": true
-  },
-  {
-   "word": "sich bewerben um",
-   "meaning": "to apply for",
-   "example": "Ich bewerbe mich um eine Stelle als Datenanalyst.",
-   "translation": "I am applying for a position as a data analyst.",
-   "hint": "um (+ Akk.), bei (+ Dat.) + Akkusativ",
-   "date": "2026-12-20",
-   "time": "16:07",
-   "exam": true
-  },
-  {
-   "word": "sich wohlfühlen",
-   "meaning": "to feel comfortable / at ease",
-   "example": "In meiner neuen Wohnung fühle ich mich sehr wohl.",
-   "translation": "I feel very comfortable in my new flat.",
-   "hint": "",
-   "date": "2026-12-20",
-   "time": "15:52",
    "exam": true
   }
  ]
