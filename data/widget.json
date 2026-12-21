@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 38,
+ "today": 40,
  "exam_list": {
-  "done": 77,
+  "done": 79,
   "total": 109
  },
  "words": [
+  {
+   "word": "stabil",
+   "meaning": "stable",
+   "example": "Die Internetverbindung ist heute leider nicht stabil.",
+   "translation": "Unfortunately the internet connection is not stable today.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "13:07",
+   "exam": true
+  },
+  {
+   "word": "unterschätzt",
+   "meaning": "underestimated",
+   "example": "Die Bedeutung von gutem Schlaf wird oft unterschätzt.",
+   "translation": "The importance of good sleep is often underestimated.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "13:07",
+   "exam": true
+  },
   {
    "word": "überfordert",
    "meaning": "overwhelmed / overtaxed",
@@ -384,26 +404,6 @@
    "hint": "Pl. die Gebiete",
    "date": "2026-12-21",
    "time": "08:07",
-   "exam": true
-  },
-  {
-   "word": "das Gefühl",
-   "meaning": "feeling / emotion",
-   "example": "Ich habe das Gefühl, dass wir etwas vergessen haben.",
-   "translation": "I have the feeling that we have forgotten something.",
-   "hint": "Pl. die Gefühle",
-   "date": "2026-12-20",
-   "time": "17:07",
-   "exam": true
-  },
-  {
-   "word": "der Zusammenschluss",
-   "meaning": "union / merger / alliance",
-   "example": "Der Zusammenschluss der beiden Firmen wurde im März bekannt gegeben.",
-   "translation": "The merger of the two companies was announced in March.",
-   "hint": "Pl. die Zusammenschlüsse",
-   "date": "2026-12-20",
-   "time": "16:52",
    "exam": true
   }
  ]
