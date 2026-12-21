@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 36,
+ "today": 38,
  "exam_list": {
-  "done": 75,
+  "done": 77,
   "total": 109
  },
  "words": [
+  {
+   "word": "überfordert",
+   "meaning": "overwhelmed / overtaxed",
+   "example": "In der ersten Woche war ich mit den vielen neuen Aufgaben völlig überfordert.",
+   "translation": "In the first week I was completely overwhelmed by all the new tasks.",
+   "hint": "mit + Dativ",
+   "date": "2026-12-21",
+   "time": "12:52",
+   "exam": true
+  },
+  {
+   "word": "allerdings",
+   "meaning": "however / admittedly",
+   "example": "Die Wohnung ist schön, allerdings ist sie ziemlich teuer.",
+   "translation": "The flat is nice; however, it is rather expensive.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "12:52",
+   "exam": true
+  },
   {
    "word": "insgesamt",
    "meaning": "overall / in total",
@@ -384,26 +404,6 @@
    "hint": "Pl. die Zusammenschlüsse",
    "date": "2026-12-20",
    "time": "16:52",
-   "exam": true
-  },
-  {
-   "word": "die Eidgenossenschaft",
-   "meaning": "confederation (especially Switzerland)",
-   "example": "Die Schweizerische Eidgenossenschaft ist der offizielle Name der Schweiz.",
-   "translation": "The Swiss Confederation is the official name of Switzerland.",
-   "hint": "Pl. die Eidgenossenschaften",
-   "date": "2026-12-20",
-   "time": "16:52",
-   "exam": true
-  },
-  {
-   "word": "hinweisen auf",
-   "meaning": "to point out / to draw attention to",
-   "example": "Der Lehrer wies uns auf einen wichtigen Fehler hin.",
-   "translation": "The teacher pointed out an important mistake to us.",
-   "hint": "auf + Akkusativ",
-   "date": "2026-12-20",
-   "time": "16:37",
    "exam": true
   }
  ]
