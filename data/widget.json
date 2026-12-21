@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 22,
+ "today": 24,
  "exam_list": {
-  "done": 61,
+  "done": 63,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Nutzung",
+   "meaning": "use / usage",
+   "example": "Die Nutzung des WLANs ist für Gäste kostenlos.",
+   "translation": "The use of the Wi-Fi is free for guests.",
+   "hint": "Pl. die Nutzungen",
+   "date": "2026-12-21",
+   "time": "10:52",
+   "exam": true
+  },
+  {
+   "word": "das Feuerholz",
+   "meaning": "firewood",
+   "example": "Im Herbst kaufen wir Feuerholz für den Kamin.",
+   "translation": "In autumn we buy firewood for the fireplace.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "10:52",
+   "exam": true
+  },
   {
    "word": "der Kommilitone / die Kommilitonin",
    "meaning": "fellow university student",
@@ -384,26 +404,6 @@
    "hint": "aus + Dativ",
    "date": "2026-12-20",
    "time": "15:07",
-   "exam": true
-  },
-  {
-   "word": "beherrschen",
-   "meaning": "to master / to have a command of; to control",
-   "example": "Sie beherrscht drei Sprachen fließend.",
-   "translation": "She has a fluent command of three languages.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-20",
-   "time": "15:07",
-   "exam": true
-  },
-  {
-   "word": "beschriften",
-   "meaning": "to label / to write on",
-   "example": "Bitte beschriften Sie jeden Karton mit Ihrem Namen.",
-   "translation": "Please label every box with your name.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-20",
-   "time": "14:52",
    "exam": true
   }
  ]
