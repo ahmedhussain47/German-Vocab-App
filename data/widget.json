@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 18,
+ "today": 20,
  "exam_list": {
-  "done": 57,
+  "done": 59,
   "total": 109
  },
  "words": [
+  {
+   "word": "der Schutz",
+   "meaning": "protection",
+   "example": "Diese Creme bietet Schutz vor der Sonne.",
+   "translation": "This cream offers protection from the sun.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "10:22",
+   "exam": true
+  },
+  {
+   "word": "das Geheimnis",
+   "meaning": "secret / mystery",
+   "example": "Kannst du ein Geheimnis für dich behalten?",
+   "translation": "Can you keep a secret?",
+   "hint": "Pl. die Geheimnisse",
+   "date": "2026-12-21",
+   "time": "10:22",
+   "exam": true
+  },
   {
    "word": "die Herkunft",
    "meaning": "origin / background",
@@ -384,26 +404,6 @@
    "hint": "+ Akkusativ",
    "date": "2026-12-20",
    "time": "14:37",
-   "exam": true
-  },
-  {
-   "word": "ermöglichen",
-   "meaning": "to make possible / to enable",
-   "example": "Das Stipendium ermöglicht ihr ein Studium in Deutschland.",
-   "translation": "The scholarship makes it possible for her to study in Germany.",
-   "hint": "+ Dativ + Akkusativ",
-   "date": "2026-12-20",
-   "time": "14:37",
-   "exam": true
-  },
-  {
-   "word": "beobachten",
-   "meaning": "to observe / to watch",
-   "example": "Wir haben beobachtet, dass die Preise im Winter steigen.",
-   "translation": "We have observed that prices rise in winter.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-20",
-   "time": "14:22",
    "exam": true
   }
  ]
