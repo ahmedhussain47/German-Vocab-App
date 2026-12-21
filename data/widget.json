@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 6,
+ "today": 8,
  "exam_list": {
-  "done": 45,
+  "done": 47,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Ergänzung",
+   "meaning": "addition / supplement",
+   "example": "Als Ergänzung zum Kurs gibt es Übungen im Internet.",
+   "translation": "As a supplement to the course there are exercises online.",
+   "hint": "Pl. die Ergänzungen",
+   "date": "2026-12-21",
+   "time": "08:52",
+   "exam": true
+  },
+  {
+   "word": "die Angabe",
+   "meaning": "information / detail / statement",
+   "example": "Bitte überprüfen Sie Ihre Angaben vor dem Absenden.",
+   "translation": "Please check your details before sending.",
+   "hint": "Pl. die Angaben",
+   "date": "2026-12-21",
+   "time": "08:52",
+   "exam": true
+  },
   {
    "word": "die Geschäftsverhandlungen",
    "meaning": "business negotiations",
@@ -384,26 +404,6 @@
    "hint": "+ Akkusativ",
    "date": "2026-12-20",
    "time": "13:07",
-   "exam": true
-  },
-  {
-   "word": "berücksichtigen",
-   "meaning": "to take into account / to consider",
-   "example": "Bei der Planung müssen wir auch die Kosten berücksichtigen.",
-   "translation": "When planning, we also have to take the costs into account.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-20",
-   "time": "13:07",
-   "exam": true
-  },
-  {
-   "word": "sämtliche",
-   "meaning": "all / every single one",
-   "example": "Bitte bringen Sie sämtliche Unterlagen zum Termin mit.",
-   "translation": "Please bring all your documents to the appointment.",
-   "hint": "",
-   "date": "2026-12-20",
-   "time": "12:52",
    "exam": true
   }
  ]
