@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 4,
+ "today": 6,
  "exam_list": {
-  "done": 43,
+  "done": 45,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Geschäftsverhandlungen",
+   "meaning": "business negotiations",
+   "example": "Die Geschäftsverhandlungen mit dem neuen Partner dauerten drei Tage.",
+   "translation": "The business negotiations with the new partner lasted three days.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "08:37",
+   "exam": true
+  },
+  {
+   "word": "der Bericht",
+   "meaning": "report",
+   "example": "Bis Freitag muss ich einen Bericht über das Projekt schreiben.",
+   "translation": "I have to write a report on the project by Friday.",
+   "hint": "Pl. die Berichte",
+   "date": "2026-12-21",
+   "time": "08:37",
+   "exam": true
+  },
   {
    "word": "das Gesetz",
    "meaning": "law",
@@ -384,26 +404,6 @@
    "hint": "",
    "date": "2026-12-20",
    "time": "12:52",
-   "exam": true
-  },
-  {
-   "word": "der Sachverhalt",
-   "meaning": "the facts of a situation / circumstances",
-   "example": "Bevor wir entscheiden, müssen wir den Sachverhalt genau prüfen.",
-   "translation": "Before we decide, we have to examine the facts carefully.",
-   "hint": "Pl. die Sachverhalte",
-   "date": "2026-12-20",
-   "time": "12:52",
-   "exam": true
-  },
-  {
-   "word": "betreffen",
-   "meaning": "to concern / to affect",
-   "example": "Die neue Regelung betrifft alle Mitarbeitenden im Außendienst.",
-   "translation": "The new rule affects all field staff.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-20",
-   "time": "12:37",
    "exam": true
   }
  ]
