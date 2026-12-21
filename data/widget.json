@@ -409,6 +409,62 @@
  ],
  "patterns": [
   {
+   "word": "die Diskussion",
+   "english": "discussion",
+   "meaning": "discussion",
+   "example": "Wir führen eine lange Diskussion über das Thema.",
+   "translation": "We are holding a long discussion about the topic.",
+   "pattern": "-sion → -sion"
+  },
+  {
+   "word": "die Version",
+   "english": "version",
+   "meaning": "version",
+   "example": "Das ist die neueste Version der Software.",
+   "translation": "This is the latest version of the software.",
+   "pattern": "-sion → -sion"
+  },
+  {
+   "word": "die Session",
+   "english": "session",
+   "meaning": "session",
+   "example": "Die Session beginnt um zehn Uhr morgens.",
+   "translation": "The session starts at ten o'clock in the morning.",
+   "pattern": "-sion → -sion"
+  },
+  {
+   "word": "die Emission",
+   "english": "emission",
+   "meaning": "emission",
+   "example": "Die Emission von Autos schadet der Umwelt.",
+   "translation": "Car emissions harm the environment.",
+   "pattern": "-sion → -sion"
+  },
+  {
+   "word": "die Dimension",
+   "english": "dimension",
+   "meaning": "dimension",
+   "example": "Das Problem hat eine völlig neue Dimension.",
+   "translation": "The problem has a completely new dimension.",
+   "pattern": "-sion → -sion"
+  },
+  {
+   "word": "die Aggression",
+   "english": "aggression",
+   "meaning": "aggression",
+   "example": "Diese Aggression ist am Arbeitsplatz nicht akzeptabel.",
+   "translation": "This aggression is not acceptable in the workplace.",
+   "pattern": "-sion → -sion"
+  },
+  {
+   "word": "die Depression",
+   "english": "depression",
+   "meaning": "depression",
+   "example": "Sie leidet seit Monaten unter einer Depression.",
+   "translation": "She has been suffering from depression for months.",
+   "pattern": "-sion → -sion"
+  },
+  {
    "word": "die Information",
    "english": "information",
    "meaning": "information",
@@ -430,62 +486,6 @@
    "meaning": "organization",
    "example": "Die Organisation der Party macht Spaß.",
    "translation": "Organizing the party is fun.",
-   "pattern": "-tion → -tion"
-  },
-  {
-   "word": "die Station",
-   "english": "station",
-   "meaning": "station",
-   "example": "Die U-Bahn-Station ist gleich um die Ecke.",
-   "translation": "The subway station is right around the corner.",
-   "pattern": "-tion → -tion"
-  },
-  {
-   "word": "die Nation",
-   "english": "nation",
-   "meaning": "nation",
-   "example": "Deutschland ist eine industrielle Nation.",
-   "translation": "Germany is an industrial nation.",
-   "pattern": "-tion → -tion"
-  },
-  {
-   "word": "die Tradition",
-   "english": "tradition",
-   "meaning": "tradition",
-   "example": "Weihnachten ist eine schöne Tradition in Deutschland.",
-   "translation": "Christmas is a lovely tradition in Germany.",
-   "pattern": "-tion → -tion"
-  },
-  {
-   "word": "die Situation",
-   "english": "situation",
-   "meaning": "situation",
-   "example": "Die Situation am Arbeitsplatz ist sehr angespannt.",
-   "translation": "The situation at the workplace is very tense.",
-   "pattern": "-tion → -tion"
-  },
-  {
-   "word": "die Emotion",
-   "english": "emotion",
-   "meaning": "emotion",
-   "example": "Er zeigte keine Emotion bei der Nachricht.",
-   "translation": "He showed no emotion upon hearing the news.",
-   "pattern": "-tion → -tion"
-  },
-  {
-   "word": "die Motivation",
-   "english": "motivation",
-   "meaning": "motivation",
-   "example": "Meine Motivation für das Lernen ist hoch.",
-   "translation": "My motivation for learning is high.",
-   "pattern": "-tion → -tion"
-  },
-  {
-   "word": "die Kombination",
-   "english": "combination",
-   "meaning": "combination",
-   "example": "Diese Kombination aus Kaffee und Kuchen ist lecker.",
-   "translation": "This combination of coffee and cake is delicious.",
    "pattern": "-tion → -tion"
   }
  ]
