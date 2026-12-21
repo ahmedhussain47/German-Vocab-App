@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 28,
+ "today": 30,
  "exam_list": {
-  "done": 67,
+  "done": 69,
   "total": 109
  },
  "words": [
+  {
+   "word": "zerrissen",
+   "meaning": "torn / ripped",
+   "example": "Nach der Wanderung war meine Jacke am Ärmel zerrissen.",
+   "translation": "After the hike my jacket was torn at the sleeve.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "11:52",
+   "exam": true
+  },
+  {
+   "word": "schwanger",
+   "meaning": "pregnant",
+   "example": "Meine Schwester ist im fünften Monat schwanger.",
+   "translation": "My sister is five months pregnant.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "11:52",
+   "exam": true
+  },
   {
    "word": "farbenfroh",
    "meaning": "colourful",
@@ -384,26 +404,6 @@
    "hint": "",
    "date": "2026-12-20",
    "time": "15:52",
-   "exam": true
-  },
-  {
-   "word": "sorgen für",
-   "meaning": "to take care of / to ensure",
-   "example": "Die Eltern sorgen dafür, dass die Kinder pünktlich schlafen gehen.",
-   "translation": "The parents make sure that the children go to bed on time.",
-   "hint": "für + Akkusativ",
-   "date": "2026-12-20",
-   "time": "15:52",
-   "exam": true
-  },
-  {
-   "word": "leuchten",
-   "meaning": "to shine / to glow",
-   "example": "Nachts leuchten die Lichter der Stadt bis zum Fluss.",
-   "translation": "At night the city lights shine all the way to the river.",
-   "hint": "",
-   "date": "2026-12-20",
-   "time": "15:37",
    "exam": true
   }
  ]
