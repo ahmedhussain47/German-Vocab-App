@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 26,
+ "today": 28,
  "exam_list": {
-  "done": 65,
+  "done": 67,
   "total": 109
  },
  "words": [
+  {
+   "word": "farbenfroh",
+   "meaning": "colourful",
+   "example": "Auf dem Markt gab es farbenfrohe Stoffe aus aller Welt.",
+   "translation": "At the market there were colourful fabrics from all over the world.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "11:37",
+   "exam": true
+  },
+  {
+   "word": "einzeln",
+   "meaning": "individual / separate / one by one",
+   "example": "Die Lehrerin sprach mit jedem Schüler einzeln.",
+   "translation": "The teacher spoke with each pupil individually.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "11:37",
+   "exam": true
+  },
   {
    "word": "die sozialen Medien",
    "meaning": "social media",
@@ -384,26 +404,6 @@
    "hint": "",
    "date": "2026-12-20",
    "time": "15:37",
-   "exam": true
-  },
-  {
-   "word": "gründen",
-   "meaning": "to found / to establish",
-   "example": "Ihr Großvater gründete die Firma im Jahr 1952.",
-   "translation": "Her grandfather founded the company in 1952.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-20",
-   "time": "15:37",
-   "exam": true
-  },
-  {
-   "word": "abnehmen",
-   "meaning": "to decrease; to lose weight; to take off",
-   "example": "Im Herbst nimmt die Zahl der Touristen deutlich ab.",
-   "translation": "In autumn the number of tourists drops significantly.",
-   "hint": "",
-   "date": "2026-12-20",
-   "time": "15:22",
    "exam": true
   }
  ]
