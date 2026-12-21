@@ -313,6 +313,7 @@ environment, everyday life. Avoid rare academic words.
 - "kind": "cognate" if the German word is a direct counterpart of the English word, \
 "equivalent" if it uses a different root, "false_friend" for false friends.
 - The example is ONE short, natural German sentence (at most 12 words) that uses the word.
+- "translation" is a natural English translation of that example sentence.
 - Answer with JSON only."""
 
 
@@ -337,7 +338,7 @@ def build_pattern_messages(
     lines = [
         task,
         'Fields per item: english, german (without article), article ("der"/"die"/"das" or '
-        "null), meaning, example, kind.",
+        "null), meaning, example, translation (English translation of the example), kind.",
     ]
     if avoid:
         lines.append("Do not use any of these German words: " + ", ".join(avoid[-150:]) + ".")
@@ -366,13 +367,22 @@ PATTERN_JSON_SCHEMA = {
                 "items": {
                     "type": "object",
                     "additionalProperties": False,
-                    "required": ["english", "german", "article", "meaning", "example", "kind"],
+                    "required": [
+                        "english",
+                        "german",
+                        "article",
+                        "meaning",
+                        "example",
+                        "translation",
+                        "kind",
+                    ],
                     "properties": {
                         "english": _str(60),
                         "german": _str(60),
                         "article": {"type": ["string", "null"], "enum": [*ARTICLES, None]},
                         "meaning": _str(120),
                         "example": _str(200),
+                        "translation": _str(220),
                         "kind": {"type": "string", "enum": list(KINDS)},
                     },
                 },
@@ -389,9 +399,10 @@ class PatternWord(BaseModel):
     article: str | None = None
     meaning: str = Field(min_length=1, max_length=120)
     example: str = Field(min_length=8, max_length=200)
+    translation: str = Field(min_length=5, max_length=220)
     kind: str = "cognate"
 
-    @field_validator("english", "german", "meaning", "example", mode="before")
+    @field_validator("english", "german", "meaning", "example", "translation", mode="before")
     @classmethod
     def _strip(cls, v: object) -> object:
         return v.strip() if isinstance(v, str) else v
@@ -417,6 +428,9 @@ class PatternWord(BaseModel):
             raise ValueError(msg)
         if self.example[-1] not in '.!?…"“”»«':
             msg = "example is not a complete sentence"
+            raise ValueError(msg)
+        if self.translation.strip().lower() == self.example.strip().lower():
+            msg = "translation identical to example"
             raise ValueError(msg)
         return self
 
@@ -475,15 +489,17 @@ PACK_HEADER = "🧩 <b>English → Deutsch</b>"
 
 
 def format_pack(category: Category, words: list[dict], total_sent: int) -> str:
-    """Telegram HTML: pattern title and rule, then each word, meaning and one sentence."""
+    """Telegram HTML: pattern and rule, then per word: English → German, sentence, translation."""
     e = html.escape
-    lines = [f"{PACK_HEADER} · {e(category.title)}", f"<i>{e(category.note)}</i>", ""]
+    lines = [f"{PACK_HEADER} · {e(category.title)}", f"<i>{e(category.note)}</i>"]
     for i, w in enumerate(words, 1):
-        head = f"{w['article']} {w['german']}" if w.get("article") else w["german"]
-        meaning = e(w["meaning"])
+        german = f"{w['article']} {w['german']}" if w.get("article") else w["german"]
         if w.get("kind") == "false_friend":
-            meaning += f" (⚠️ not “{e(w['english'])}”)"
-        lines.append(f"{i}. <b>{e(head)}</b> — {meaning}")
-        lines.append(f"    <i>{e(w['example'])}</i>")
+            head = f"{e(w['english'])} ≠ {e(german)} = {e(w['meaning'])}"
+        else:
+            head = f"{e(w['english'])} → {e(german)}"
+        lines += ["", f"{i}. <b>{head}</b>", f"    <i>{e(w['example'])}</i>"]
+        if w.get("translation"):
+            lines.append(f"    {e(w['translation'])}")
     lines += ["", f"Words learned so far: {total_sent + len(words)}"]
     return "\n".join(lines)

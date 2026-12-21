@@ -483,6 +483,7 @@ class VocabularyAgent:
                 "english": p["english"],
                 "meaning": p["meaning"],
                 "example": p["example"],
+                "translation": p.get("translation") or "",
                 "pattern": BY_KEY[p["category"]].title if p["category"] in BY_KEY else "",
             }
             for p in self.db.recent_pattern_words(10)

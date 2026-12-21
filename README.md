@@ -211,7 +211,8 @@ until midnight (`PATTERN_END_TIME=00:00`; last pack 23:07): 16 packs = 160 words
 about 3,000 words in under three weeks. Each
 pack follows one English → German pattern, for example `-ity → -ität`, `-tion → -tion`,
 `-ic → -isch`, `th → d`, prefixes like `ver-`/`ent-`, suffixes like `-ung`/`-keit`, and false
-friends. Each word has its article, English meaning and one German sentence.
+friends. Each entry reads `English → die German`, then one German sentence and its English
+translation underneath.
 
 - The patterns and their rounds are in [patterns.py](src/vocab_agent/patterns.py) (62
   patterns, room for about 3,000 words). They rotate, so every hour brings a different one.

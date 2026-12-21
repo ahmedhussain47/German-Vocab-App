@@ -7,6 +7,7 @@ from datetime import datetime, timedelta
 import pytest
 
 from tests.conftest import BERLIN, FakeTelegram, make_agent, make_item
+from vocab_agent.database import Database
 from vocab_agent.models import VocabularyItem
 from vocab_agent.patterns import (
     BY_KEY,
@@ -46,6 +47,7 @@ def ity_batch(pairs=ITY):
                     "article": "die",
                     "meaning": en,
                     "example": f"Die {de} ist wichtig.",
+                    "translation": "This is the English translation.",
                     "kind": "cognate",
                 }
                 for en, de in pairs
@@ -78,6 +80,7 @@ def y_batch():
                     "article": "die",
                     "meaning": en,
                     "example": f"Die {de} ist interessant.",
+                    "translation": "This is the English translation.",
                     "kind": "cognate",
                 }
                 for en, de in Y_IE
@@ -97,6 +100,7 @@ def generic_batch(prefix, n=10):
                     "article": "das",
                     "meaning": "m",
                     "example": "Das ist ein Beispiel.",
+                    "translation": "This is the English translation.",
                     "kind": "cognate",
                 }
                 for i in range(n)
@@ -135,6 +139,7 @@ def test_article_split_and_headword():
             "article": None,
             "meaning": "quality",
             "example": "Gute Qualität.",
+            "translation": "This is the English translation.",
             "kind": "cognate",
         }
     )
@@ -161,6 +166,7 @@ def test_pattern_checks(key, english, german, ok):
             "article": None,
             "meaning": "x",
             "example": "Ein Satz.",
+            "translation": "This is the English translation.",
             "kind": "cognate",
         }
     )
@@ -181,13 +187,14 @@ def test_pack_message_is_short_and_escaped():
             "meaning": "poison <b>",
             "english": "gift",
             "example": "Das ist Gift.",
+            "translation": "This is the English translation.",
             "kind": "false_friend",
         }
     ]
     text = format_pack(BY_KEY["false_friends"], words, 0)
     assert text.startswith(PACK_HEADER)
-    assert "<b>das Gift</b> — poison &lt;b&gt;" in text
-    assert "not “gift”" in text
+    assert "<b>gift ≠ das Gift = poison &lt;b&gt;</b>" in text
+    assert "\n    <i>Das ist Gift.</i>\n    This is the English translation." in text
 
 
 # ---- hourly schedule ---------------------------------------------------------------
@@ -196,8 +203,10 @@ def test_first_pack_generated_and_sent_at_first_round(config, db):
     r = at(agent, clock, 8, 7)
     assert r.action == "sent" and "10 words" in r.reason
     msg = agent.telegram.sent[0]
-    assert "-ity → -ität" in msg and "die Qualität" in msg and "Sicherheit" not in msg
+    assert "-ity → -ität" in msg and "Sicherheit" not in msg
+    assert "<b>quality → die Qualität</b>" in msg
     assert msg.count("\n    <i>") == 10  # one sentence per word
+    assert msg.count("This is the English translation.") == 10  # and its translation
 
 
 def test_ten_packs_per_day_hourly_inside_window(config, db, monkeypatch):
@@ -310,6 +319,22 @@ def test_widget_feed_includes_latest_pattern_words(config, db):
     feed = agent.widget_feed()
     assert feed["patterns"][0]["pattern"] == "-ity → -ität"
     assert len(feed["patterns"]) == 10
+    assert feed["patterns"][0]["translation"] == "This is the English translation."
+
+
+def test_translation_must_differ_from_example():
+    with pytest.raises(ValueError):
+        PatternWord.model_validate(
+            {
+                "english": "quality",
+                "german": "Qualität",
+                "article": "die",
+                "meaning": "quality",
+                "example": "Gute Qualität.",
+                "translation": "Gute Qualität.",
+                "kind": "cognate",
+            }
+        )
 
 
 def test_disabled_with_size_zero(config, db):
@@ -323,3 +348,15 @@ def test_pattern_end_time_can_be_earlier(config, db):
     cfg = config.model_copy(update={"pattern_end_time": "17:40"})
     agent, clock, _ = make_agent(cfg, db)
     assert "outside window" in at(agent, clock, 18, 7).reason
+
+
+def test_old_untranslated_pending_pack_is_dropped_on_upgrade(config, db):
+    agent, clock, _ = make_agent(config, db, llm_responses=[ity_batch(), y_batch()])
+    at(agent, clock, 8, 7)  # sends one pack
+    at(agent, clock, 8, 22)  # prefills the next
+    assert db.pending_pattern_batches() == 1
+    with db.connect() as conn:  # simulate a database from before translations existed
+        conn.execute("ALTER TABLE pattern_words DROP COLUMN translation")
+    upgraded = Database(db.db_path)
+    assert upgraded.pending_pattern_batches() == 0
+    assert upgraded.pattern_sent_count() == 10  # sent history is kept

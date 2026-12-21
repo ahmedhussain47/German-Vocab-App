@@ -145,6 +145,14 @@ class Database:
                 "sent_ts TIMESTAMP, telegram_message_id INTEGER, model TEXT, created_at TIMESTAMP)"
             )
             conn.execute("CREATE INDEX IF NOT EXISTS idx_pattern_lemma ON pattern_words(lemma)")
+            pattern_cols = {r["name"] for r in conn.execute("PRAGMA table_info(pattern_words)")}
+            if "translation" not in pattern_cols:
+                conn.execute("ALTER TABLE pattern_words ADD COLUMN translation TEXT")
+                # Packs prepared before sentence translations existed are made again.
+                conn.execute(
+                    "DELETE FROM pattern_words WHERE status = 'pending' "
+                    "AND (translation IS NULL OR translation = '')"
+                )
             # Only write when needed: a no-op run must leave the file byte-identical, so the
             # GitHub workflow does not commit an unchanged database.
             if conn.execute("PRAGMA user_version").fetchone()[0] != SCHEMA_VERSION:
@@ -382,8 +390,8 @@ class Database:
                     continue
                 conn.execute(
                     "INSERT INTO pattern_words (batch_id, category, english, german, article, "
-                    "meaning, example, kind, lemma, model, created_at) "
-                    "VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                    "meaning, example, translation, kind, lemma, model, created_at) "
+                    "VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
                     (
                         batch_id,
                         category,
@@ -392,6 +400,7 @@ class Database:
                         w.article,
                         w.meaning,
                         w.example,
+                        w.translation,
                         w.kind,
                         w.lemma,
                         model,
