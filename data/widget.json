@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 12,
+ "today": 14,
  "exam_list": {
-  "done": 51,
+  "done": 53,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Auswirkung",
+   "meaning": "effect / consequence / impact",
+   "example": "Der Klimawandel hat starke Auswirkungen auf die Landwirtschaft.",
+   "translation": "Climate change has strong effects on agriculture.",
+   "hint": "Pl. die Auswirkungen",
+   "date": "2026-12-21",
+   "time": "09:37",
+   "exam": true
+  },
+  {
+   "word": "die Entwicklung",
+   "meaning": "development",
+   "example": "Die Entwicklung der neuen App hat ein Jahr gedauert.",
+   "translation": "The development of the new app took a year.",
+   "hint": "Pl. die Entwicklungen",
+   "date": "2026-12-21",
+   "time": "09:37",
+   "exam": true
+  },
   {
    "word": "die Entscheidung",
    "meaning": "decision",
@@ -384,26 +404,6 @@
    "hint": "+ Akkusativ",
    "date": "2026-12-20",
    "time": "13:52",
-   "exam": true
-  },
-  {
-   "word": "ausbremsen",
-   "meaning": "to slow down / to hold back",
-   "example": "Die viele Bürokratie bremst kleine Unternehmen oft aus.",
-   "translation": "All the bureaucracy often holds small companies back.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-20",
-   "time": "13:52",
-   "exam": true
-  },
-  {
-   "word": "anfügen",
-   "meaning": "to attach / to add",
-   "example": "Bitte fügen Sie Ihrer Bewerbung ein aktuelles Zeugnis an.",
-   "translation": "Please attach a current certificate to your application.",
-   "hint": "+ Dativ + Akkusativ",
-   "date": "2026-12-20",
-   "time": "13:37",
    "exam": true
   }
  ]
