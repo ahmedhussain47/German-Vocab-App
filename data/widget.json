@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 14,
+ "today": 16,
  "exam_list": {
-  "done": 53,
+  "done": 55,
   "total": 109
  },
  "words": [
+  {
+   "word": "der Zusammenhang",
+   "meaning": "connection / context",
+   "example": "Gibt es einen Zusammenhang zwischen Schlaf und Konzentration?",
+   "translation": "Is there a connection between sleep and concentration?",
+   "hint": "Pl. die Zusammenhänge",
+   "date": "2026-12-21",
+   "time": "09:52",
+   "exam": true
+  },
+  {
+   "word": "die Möglichkeit",
+   "meaning": "possibility / opportunity",
+   "example": "Hier hast du die Möglichkeit, jeden Tag Deutsch zu sprechen.",
+   "translation": "Here you have the opportunity to speak German every day.",
+   "hint": "Pl. die Möglichkeiten",
+   "date": "2026-12-21",
+   "time": "09:52",
+   "exam": true
+  },
   {
    "word": "die Auswirkung",
    "meaning": "effect / consequence / impact",
@@ -384,26 +404,6 @@
    "hint": "an + Dativ",
    "date": "2026-12-20",
    "time": "14:07",
-   "exam": true
-  },
-  {
-   "word": "bewältigen",
-   "meaning": "to cope with / to overcome / to manage",
-   "example": "Mit guter Planung lässt sich auch viel Arbeit bewältigen.",
-   "translation": "With good planning, even a lot of work can be managed.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-20",
-   "time": "14:07",
-   "exam": true
-  },
-  {
-   "word": "verbergen",
-   "meaning": "to hide / to conceal",
-   "example": "Er konnte seine Enttäuschung kaum verbergen.",
-   "translation": "He could hardly hide his disappointment.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-20",
-   "time": "13:52",
    "exam": true
   }
  ]
