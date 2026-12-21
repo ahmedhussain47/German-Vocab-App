@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 34,
+ "today": 36,
  "exam_list": {
-  "done": 73,
+  "done": 75,
   "total": 109
  },
  "words": [
+  {
+   "word": "insgesamt",
+   "meaning": "overall / in total",
+   "example": "Insgesamt haben 120 Personen an der Umfrage teilgenommen.",
+   "translation": "In total, 120 people took part in the survey.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "12:37",
+   "exam": true
+  },
+  {
+   "word": "ferner",
+   "meaning": "furthermore / in addition",
+   "example": "Ferner möchte ich darauf hinweisen, dass die Frist am Montag endet.",
+   "translation": "Furthermore, I would like to point out that the deadline ends on Monday.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "12:37",
+   "exam": true
+  },
   {
    "word": "nebenbei",
    "meaning": "on the side / in passing",
@@ -384,26 +404,6 @@
    "hint": "auf + Akkusativ",
    "date": "2026-12-20",
    "time": "16:37",
-   "exam": true
-  },
-  {
-   "word": "bestehen aus",
-   "meaning": "to consist of",
-   "example": "Das Team besteht aus fünf Personen aus vier Ländern.",
-   "translation": "The team consists of five people from four countries.",
-   "hint": "aus + Dativ",
-   "date": "2026-12-20",
-   "time": "16:37",
-   "exam": true
-  },
-  {
-   "word": "verzichten auf",
-   "meaning": "to do without / to give up",
-   "example": "Aus gesundheitlichen Gründen verzichtet er auf Zucker.",
-   "translation": "For health reasons he does without sugar.",
-   "hint": "auf + Akkusativ",
-   "date": "2026-12-20",
-   "time": "16:22",
    "exam": true
   }
  ]
