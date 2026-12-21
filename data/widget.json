@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 8,
+ "today": 10,
  "exam_list": {
-  "done": 47,
+  "done": 49,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Voraussetzung",
+   "meaning": "prerequisite / requirement",
+   "example": "Eine Voraussetzung für die Stelle ist ein abgeschlossenes Studium.",
+   "translation": "A prerequisite for the position is a completed degree.",
+   "hint": "Pl. die Voraussetzungen",
+   "date": "2026-12-21",
+   "time": "09:07",
+   "exam": true
+  },
+  {
+   "word": "die Herausforderung",
+   "meaning": "challenge",
+   "example": "Der Umzug in ein neues Land war eine große Herausforderung für mich.",
+   "translation": "Moving to a new country was a big challenge for me.",
+   "hint": "Pl. die Herausforderungen",
+   "date": "2026-12-21",
+   "time": "09:07",
+   "exam": true
+  },
   {
    "word": "die Ergänzung",
    "meaning": "addition / supplement",
@@ -384,26 +404,6 @@
    "hint": "zu + Dativ",
    "date": "2026-12-20",
    "time": "13:22",
-   "exam": true
-  },
-  {
-   "word": "sich auseinandersetzen mit",
-   "meaning": "to examine / to engage critically with",
-   "example": "Im Studium setzen wir uns intensiv mit dem Klimawandel auseinander.",
-   "translation": "In our studies we engage intensively with climate change.",
-   "hint": "mit + Dativ",
-   "date": "2026-12-20",
-   "time": "13:22",
-   "exam": true
-  },
-  {
-   "word": "gewährleisten",
-   "meaning": "to ensure / to guarantee",
-   "example": "Die Firma muss die Sicherheit der Kundendaten gewährleisten.",
-   "translation": "The company must ensure the security of customer data.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-20",
-   "time": "13:07",
    "exam": true
   }
  ]
