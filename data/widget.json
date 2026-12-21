@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 16,
+ "today": 18,
  "exam_list": {
-  "done": 55,
+  "done": 57,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Herkunft",
+   "meaning": "origin / background",
+   "example": "Die Herkunft der Produkte steht auf der Verpackung.",
+   "translation": "The origin of the products is stated on the packaging.",
+   "hint": "",
+   "date": "2026-12-21",
+   "time": "10:07",
+   "exam": true
+  },
+  {
+   "word": "die Umgebung",
+   "meaning": "surroundings / vicinity / environment",
+   "example": "In der Umgebung unserer Stadt kann man schön wandern.",
+   "translation": "You can go on lovely hikes in the area around our town.",
+   "hint": "Pl. die Umgebungen",
+   "date": "2026-12-21",
+   "time": "10:07",
+   "exam": true
+  },
   {
    "word": "der Zusammenhang",
    "meaning": "connection / context",
@@ -384,26 +404,6 @@
    "hint": "+ Akkusativ",
    "date": "2026-12-20",
    "time": "14:22",
-   "exam": true
-  },
-  {
-   "word": "vermeiden",
-   "meaning": "to avoid",
-   "example": "Um Fehler zu vermeiden, lese ich den Text zweimal.",
-   "translation": "To avoid mistakes, I read the text twice.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-20",
-   "time": "14:22",
-   "exam": true
-  },
-  {
-   "word": "scheitern",
-   "meaning": "to fail",
-   "example": "Das Projekt ist an fehlendem Geld gescheitert.",
-   "translation": "The project failed because of a lack of money.",
-   "hint": "an + Dativ",
-   "date": "2026-12-20",
-   "time": "14:07",
    "exam": true
   }
  ]
