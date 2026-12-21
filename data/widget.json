@@ -406,5 +406,70 @@
    "time": "08:07",
    "exam": true
   }
+ ],
+ "patterns": [
+  {
+   "word": "die Universität",
+   "english": "university",
+   "meaning": "institution for higher education",
+   "example": "Ich studiere an der Universität.",
+   "pattern": "-ity → -ität"
+  },
+  {
+   "word": "die Autorität",
+   "english": "authority",
+   "meaning": "power or right to give orders",
+   "example": "Er hat große Autorität im Team.",
+   "pattern": "-ity → -ität"
+  },
+  {
+   "word": "die Aktivität",
+   "english": "activity",
+   "meaning": "the state of being active",
+   "example": "Sport ist eine gesunde Aktivität.",
+   "pattern": "-ity → -ität"
+  },
+  {
+   "word": "die Qualität",
+   "english": "quality",
+   "meaning": "standard of something",
+   "example": "Diese Schuhe haben eine gute Qualität.",
+   "pattern": "-ity → -ität"
+  },
+  {
+   "word": "die Nationalität",
+   "english": "nationality",
+   "meaning": "legal belonging to a country",
+   "example": "Was ist deine Nationalität?",
+   "pattern": "-ity → -ität"
+  },
+  {
+   "word": "die Stabilität",
+   "english": "stability",
+   "meaning": "state of being stable",
+   "example": "Wir brauchen mehr Stabilität.",
+   "pattern": "-ity → -ität"
+  },
+  {
+   "word": "die Mobilität",
+   "english": "mobility",
+   "meaning": "ability to move easily",
+   "example": "Das Auto sorgt für Mobilität.",
+   "pattern": "-ity → -ität"
+  },
+  {
+   "word": "die Identität",
+   "english": "identity",
+   "meaning": "who a person is",
+   "example": "Ich kenne deine Identität nicht.",
+   "pattern": "-ity → -ität"
+  },
+  {
+   "word": "die Produktivität",
+   "english": "productivity",
+   "meaning": "rate of producing results",
+   "example": "Im Büro steigt die Produktivität.",
+   "pattern": "-ity → -ität"
+  }
  ]
 }
