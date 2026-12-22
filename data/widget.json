@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 0,
+ "today": 2,
  "exam_list": {
-  "done": 79,
+  "done": 81,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Meinung vertreten",
+   "meaning": "to hold / to express the opinion",
+   "example": "Ich vertrete die Meinung, dass Bildung kostenlos sein sollte.",
+   "translation": "I hold the opinion that education should be free.",
+   "hint": "",
+   "date": "2026-12-22",
+   "time": "08:07",
+   "exam": true
+  },
+  {
+   "word": "überregional",
+   "meaning": "supraregional / beyond one region",
+   "example": "Die Zeitung wird auch überregional gelesen.",
+   "translation": "The newspaper is also read beyond the region.",
+   "hint": "",
+   "date": "2026-12-22",
+   "time": "08:07",
+   "exam": true
+  },
   {
    "word": "stabil",
    "meaning": "stable",
@@ -385,107 +405,87 @@
    "date": "2026-12-21",
    "time": "08:22",
    "exam": true
-  },
-  {
-   "word": "die Vielfalt",
-   "meaning": "diversity / variety",
-   "example": "Die kulturelle Vielfalt der Stadt gefällt mir besonders.",
-   "translation": "I particularly like the cultural diversity of the city.",
-   "hint": "",
-   "date": "2026-12-21",
-   "time": "08:07",
-   "exam": true
-  },
-  {
-   "word": "das Gebiet",
-   "meaning": "area / region; field",
-   "example": "In diesem Gebiet gibt es viele seltene Vögel.",
-   "translation": "There are many rare birds in this area.",
-   "hint": "Pl. die Gebiete",
-   "date": "2026-12-21",
-   "time": "08:07",
-   "exam": true
   }
  ],
  "patterns": [
+  {
+   "word": "die Distanz",
+   "english": "distance",
+   "meaning": "distance",
+   "example": "Die Distanz ist groß.",
+   "translation": "The distance is great.",
+   "pattern": "-ance → -anz"
+  },
+  {
+   "word": "die Toleranz",
+   "english": "tolerance",
+   "meaning": "tolerance",
+   "example": "Toleranz ist wichtig.",
+   "translation": "Tolerance is important.",
+   "pattern": "-ance → -anz"
+  },
+  {
+   "word": "die Relevanz",
+   "english": "relevance",
+   "meaning": "relevance",
+   "example": "Die Relevanz ist unklar.",
+   "translation": "The relevance is unclear.",
+   "pattern": "-ance → -anz"
+  },
+  {
+   "word": "die Eleganz",
+   "english": "elegance",
+   "meaning": "elegance",
+   "example": "Sie hat Eleganz.",
+   "translation": "She has elegance.",
+   "pattern": "-ance → -anz"
+  },
+  {
+   "word": "die Substanz",
+   "english": "substance",
+   "meaning": "substance",
+   "example": "Die Substanz ist rein.",
+   "translation": "The substance is pure.",
+   "pattern": "-ance → -anz"
+  },
+  {
+   "word": "die Dominanz",
+   "english": "dominance",
+   "meaning": "dominance",
+   "example": "Die Dominanz wächst.",
+   "translation": "The dominance grows.",
+   "pattern": "-ance → -anz"
+  },
+  {
+   "word": "die Instanz",
+   "english": "instance",
+   "meaning": "instance, level of authority",
+   "example": "Die Instanz entscheidet.",
+   "translation": "The instance decides.",
+   "pattern": "-ance → -anz"
+  },
+  {
+   "word": "die Arroganz",
+   "english": "arrogance",
+   "meaning": "arrogance",
+   "example": "Arroganz nervt mich.",
+   "translation": "Arrogance annoys me.",
+   "pattern": "-ance → -anz"
+  },
+  {
+   "word": "die Ignoranz",
+   "english": "ignorance",
+   "meaning": "ignorance",
+   "example": "Ignoranz schadet allen.",
+   "translation": "Ignorance harms everyone.",
+   "pattern": "-ance → -anz"
+  },
   {
    "word": "der Journalist",
    "english": "journalist",
    "meaning": "journalist",
    "example": "Der Journalist schreibt einen Artikel.",
    "translation": "The journalist writes an article.",
-   "pattern": "-ist → -ist (people)"
-  },
-  {
-   "word": "der Tourist",
-   "english": "tourist",
-   "meaning": "tourist",
-   "example": "Der Tourist besucht das Museum.",
-   "translation": "The tourist visits the museum.",
-   "pattern": "-ist → -ist (people)"
-  },
-  {
-   "word": "der Spezialist",
-   "english": "specialist",
-   "meaning": "specialist",
-   "example": "Der Spezialist erklärt das Problem.",
-   "translation": "The specialist explains the problem.",
-   "pattern": "-ist → -ist (people)"
-  },
-  {
-   "word": "der Optimist",
-   "english": "optimist",
-   "meaning": "optimist",
-   "example": "Der Optimist sieht immer das Gute.",
-   "translation": "The optimist always sees the good.",
-   "pattern": "-ist → -ist (people)"
-  },
-  {
-   "word": "der Pessimist",
-   "english": "pessimist",
-   "meaning": "pessimist",
-   "example": "Der Pessimist erwartet oft das Schlimmste.",
-   "translation": "The pessimist often expects the worst.",
-   "pattern": "-ist → -ist (people)"
-  },
-  {
-   "word": "der Realist",
-   "english": "realist",
-   "meaning": "realist",
-   "example": "Der Realist akzeptiert die Tatsachen.",
-   "translation": "The realist accepts the facts.",
-   "pattern": "-ist → -ist (people)"
-  },
-  {
-   "word": "der Idealist",
-   "english": "idealist",
-   "meaning": "idealist",
-   "example": "Der Idealist träumt von einer besseren Welt.",
-   "translation": "The idealist dreams of a better world.",
-   "pattern": "-ist → -ist (people)"
-  },
-  {
-   "word": "der Feminist",
-   "english": "feminist",
-   "meaning": "feminist",
-   "example": "Der Feminist kämpft für Gleichberechtigung.",
-   "translation": "The feminist fights for equality.",
-   "pattern": "-ist → -ist (people)"
-  },
-  {
-   "word": "der Florist",
-   "english": "florist",
-   "meaning": "florist",
-   "example": "Der Florist verkauft schöne Blumensträuße.",
-   "translation": "The florist sells beautiful bouquets.",
-   "pattern": "-ist → -ist (people)"
-  },
-  {
-   "word": "der Violinist",
-   "english": "violinist",
-   "meaning": "violinist",
-   "example": "Der Violinist spielt im Orchester.",
-   "translation": "The violinist plays in the orchestra.",
    "pattern": "-ist → -ist (people)"
   }
  ]
