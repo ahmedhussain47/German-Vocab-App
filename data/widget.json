@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 26,
+ "today": 28,
  "exam_list": {
-  "done": 105,
+  "done": 107,
   "total": 109
  },
  "words": [
+  {
+   "word": "geführt",
+   "meaning": "led / managed / guided",
+   "example": "Wir haben an einer geführten Tour durch das Museum teilgenommen.",
+   "translation": "We took part in a guided tour of the museum.",
+   "hint": "",
+   "date": "2026-12-22",
+   "time": "11:22",
+   "exam": true
+  },
+  {
+   "word": "anerkennen",
+   "meaning": "to recognise / to acknowledge",
+   "example": "Mein ausländischer Abschluss wurde in Deutschland anerkannt.",
+   "translation": "My foreign degree was recognised in Germany.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-22",
+   "time": "11:22",
+   "exam": true
+  },
   {
    "word": "vergrößern",
    "meaning": "to enlarge / to increase",
@@ -384,26 +404,6 @@
    "hint": "",
    "date": "2026-12-21",
    "time": "11:52",
-   "exam": true
-  },
-  {
-   "word": "farbenfroh",
-   "meaning": "colourful",
-   "example": "Auf dem Markt gab es farbenfrohe Stoffe aus aller Welt.",
-   "translation": "At the market there were colourful fabrics from all over the world.",
-   "hint": "",
-   "date": "2026-12-21",
-   "time": "11:37",
-   "exam": true
-  },
-  {
-   "word": "einzeln",
-   "meaning": "individual / separate / one by one",
-   "example": "Die Lehrerin sprach mit jedem Schüler einzeln.",
-   "translation": "The teacher spoke with each pupil individually.",
-   "hint": "",
-   "date": "2026-12-21",
-   "time": "11:37",
    "exam": true
   }
  ],
