@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 16,
+ "today": 18,
  "exam_list": {
-  "done": 95,
+  "done": 97,
   "total": 109
  },
  "words": [
+  {
+   "word": "gelungen",
+   "meaning": "successful / well done",
+   "example": "Das war ein rundum gelungener Abend.",
+   "translation": "That was a thoroughly successful evening.",
+   "hint": "",
+   "date": "2026-12-22",
+   "time": "10:09",
+   "exam": true
+  },
+  {
+   "word": "gelingen",
+   "meaning": "to succeed / to turn out well",
+   "example": "Der Kuchen ist mir heute besonders gut gelungen.",
+   "translation": "The cake turned out especially well today.",
+   "hint": "+ Dativ",
+   "date": "2026-12-22",
+   "time": "10:09",
+   "exam": true
+  },
   {
    "word": "das Unternehmen",
    "meaning": "company / business; undertaking",
@@ -385,108 +405,88 @@
    "date": "2026-12-21",
    "time": "10:22",
    "exam": true
-  },
-  {
-   "word": "die Herkunft",
-   "meaning": "origin / background",
-   "example": "Die Herkunft der Produkte steht auf der Verpackung.",
-   "translation": "The origin of the products is stated on the packaging.",
-   "hint": "",
-   "date": "2026-12-21",
-   "time": "10:07",
-   "exam": true
-  },
-  {
-   "word": "die Umgebung",
-   "meaning": "surroundings / vicinity / environment",
-   "example": "In der Umgebung unserer Stadt kann man schön wandern.",
-   "translation": "You can go on lovely hikes in the area around our town.",
-   "hint": "Pl. die Umgebungen",
-   "date": "2026-12-21",
-   "time": "10:07",
-   "exam": true
   }
  ],
  "patterns": [
   {
-   "word": "die Konferenz",
-   "english": "conference",
-   "meaning": "conference",
-   "example": "Die Konferenz beginnt um neun Uhr.",
-   "translation": "The conference starts at nine o'clock.",
-   "pattern": "-ence → -enz"
+   "word": "das Dokument",
+   "english": "document",
+   "meaning": "document",
+   "example": "Das Dokument ist wichtig.",
+   "translation": "The document is important.",
+   "pattern": "-ment → -ment"
   },
   {
-   "word": "die Intelligenz",
-   "english": "intelligence",
-   "meaning": "intelligence",
-   "example": "Sie hat eine große Intelligenz.",
-   "translation": "She has great intelligence.",
-   "pattern": "-ence → -enz"
+   "word": "das Instrument",
+   "english": "instrument",
+   "meaning": "instrument",
+   "example": "Er spielt ein Instrument.",
+   "translation": "He plays an instrument.",
+   "pattern": "-ment → -ment"
   },
   {
-   "word": "die Existenz",
-   "english": "existence",
-   "meaning": "existence",
-   "example": "Die Existenz des Lebens ist faszinierend.",
-   "translation": "The existence of life is fascinating.",
-   "pattern": "-ence → -enz"
+   "word": "das Argument",
+   "english": "argument",
+   "meaning": "argument",
+   "example": "Das ist ein gutes Argument.",
+   "translation": "That is a good argument.",
+   "pattern": "-ment → -ment"
   },
   {
-   "word": "die Referenz",
-   "english": "reference",
-   "meaning": "reference",
-   "example": "Das ist eine wichtige Referenz.",
-   "translation": "That is an important reference.",
-   "pattern": "-ence → -enz"
+   "word": "das Experiment",
+   "english": "experiment",
+   "meaning": "experiment",
+   "example": "Wir machen ein Experiment.",
+   "translation": "We are doing an experiment.",
+   "pattern": "-ment → -ment"
   },
   {
-   "word": "die Präsenz",
-   "english": "presence",
-   "meaning": "presence",
-   "example": "Seine Präsenz im Büro ist wichtig.",
-   "translation": "His presence in the office is important.",
-   "pattern": "-ence → -enz"
+   "word": "das Kompliment",
+   "english": "compliment",
+   "meaning": "compliment",
+   "example": "Sie macht ihm ein Kompliment.",
+   "translation": "She gives him a compliment.",
+   "pattern": "-ment → -ment"
   },
   {
-   "word": "die Differenz",
-   "english": "difference",
-   "meaning": "difference",
-   "example": "Die Differenz ist nur zehn Euro.",
-   "translation": "The difference is only ten euros.",
-   "pattern": "-ence → -enz"
+   "word": "das Parlament",
+   "english": "parliament",
+   "meaning": "parliament",
+   "example": "Das Parlament tagt heute.",
+   "translation": "Parliament is meeting today.",
+   "pattern": "-ment → -ment"
   },
   {
-   "word": "die Evidenz",
-   "english": "evidence",
-   "meaning": "evidence",
-   "example": "Es gibt keine Evidenz für diese Behauptung.",
-   "translation": "There is no evidence for this claim.",
-   "pattern": "-ence → -enz"
+   "word": "das Management",
+   "english": "management",
+   "meaning": "management",
+   "example": "Das Management entscheidet morgen.",
+   "translation": "Management decides tomorrow.",
+   "pattern": "-ment → -ment"
   },
   {
-   "word": "die Distanz",
-   "english": "distance",
-   "meaning": "distance",
-   "example": "Die Distanz ist groß.",
-   "translation": "The distance is great.",
-   "pattern": "-ance → -anz"
+   "word": "das Monument",
+   "english": "monument",
+   "meaning": "monument",
+   "example": "Das Monument ist sehr alt.",
+   "translation": "The monument is very old.",
+   "pattern": "-ment → -ment"
   },
   {
-   "word": "die Toleranz",
-   "english": "tolerance",
-   "meaning": "tolerance",
-   "example": "Toleranz ist wichtig.",
-   "translation": "Tolerance is important.",
-   "pattern": "-ance → -anz"
+   "word": "das Segment",
+   "english": "segment",
+   "meaning": "segment",
+   "example": "Das Segment ist klein.",
+   "translation": "The segment is small.",
+   "pattern": "-ment → -ment"
   },
   {
-   "word": "die Relevanz",
-   "english": "relevance",
-   "meaning": "relevance",
-   "example": "Die Relevanz ist unklar.",
-   "translation": "The relevance is unclear.",
-   "pattern": "-ance → -anz"
+   "word": "das Fragment",
+   "english": "fragment",
+   "meaning": "fragment",
+   "example": "Das Fragment fehlt.",
+   "translation": "The fragment is missing.",
+   "pattern": "-ment → -ment"
   }
  ]
 }
