@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 22,
+ "today": 24,
  "exam_list": {
-  "done": 101,
+  "done": 103,
   "total": 109
  },
  "words": [
+  {
+   "word": "trösten",
+   "meaning": "to comfort / to console",
+   "example": "Sie tröstete ihren Freund nach der schlechten Nachricht.",
+   "translation": "She comforted her friend after the bad news.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-22",
+   "time": "10:54",
+   "exam": true
+  },
+  {
+   "word": "ausdrücken",
+   "meaning": "to express",
+   "example": "Es fällt mir schwer, meine Gefühle auf Deutsch auszudrücken.",
+   "translation": "I find it hard to express my feelings in German.",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-22",
+   "time": "10:54",
+   "exam": true
+  },
   {
    "word": "samt",
    "meaning": "together with / including",
@@ -384,26 +404,6 @@
    "hint": "Pl. die Rollen",
    "date": "2026-12-21",
    "time": "11:22",
-   "exam": true
-  },
-  {
-   "word": "die Nutzung",
-   "meaning": "use / usage",
-   "example": "Die Nutzung des WLANs ist für Gäste kostenlos.",
-   "translation": "The use of the Wi-Fi is free for guests.",
-   "hint": "Pl. die Nutzungen",
-   "date": "2026-12-21",
-   "time": "10:52",
-   "exam": true
-  },
-  {
-   "word": "das Feuerholz",
-   "meaning": "firewood",
-   "example": "Im Herbst kaufen wir Feuerholz für den Kamin.",
-   "translation": "In autumn we buy firewood for the fireplace.",
-   "hint": "",
-   "date": "2026-12-21",
-   "time": "10:52",
    "exam": true
   }
  ],
