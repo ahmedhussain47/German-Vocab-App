@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 24,
+ "today": 26,
  "exam_list": {
-  "done": 103,
+  "done": 105,
   "total": 109
  },
  "words": [
+  {
+   "word": "vergrößern",
+   "meaning": "to enlarge / to increase",
+   "example": "Können Sie das Foto für mich vergrößern?",
+   "translation": "Can you enlarge the photo for me?",
+   "hint": "+ Akkusativ",
+   "date": "2026-12-22",
+   "time": "11:07",
+   "exam": true
+  },
+  {
+   "word": "singen",
+   "meaning": "to sing",
+   "example": "Im Chor singen wir jeden Donnerstag deutsche Volkslieder.",
+   "translation": "In the choir we sing German folk songs every Thursday.",
+   "hint": "",
+   "date": "2026-12-22",
+   "time": "11:07",
+   "exam": true
+  },
   {
    "word": "trösten",
    "meaning": "to comfort / to console",
@@ -385,108 +405,88 @@
    "date": "2026-12-21",
    "time": "11:37",
    "exam": true
-  },
-  {
-   "word": "die sozialen Medien",
-   "meaning": "social media",
-   "example": "Viele junge Leute informieren sich hauptsächlich über soziale Medien.",
-   "translation": "Many young people get their information mainly through social media.",
-   "hint": "",
-   "date": "2026-12-21",
-   "time": "11:22",
-   "exam": true
-  },
-  {
-   "word": "die Rolle",
-   "meaning": "role",
-   "example": "Sprachkenntnisse spielen bei der Jobsuche eine wichtige Rolle.",
-   "translation": "Language skills play an important role in the job search.",
-   "hint": "Pl. die Rollen",
-   "date": "2026-12-21",
-   "time": "11:22",
-   "exam": true
   }
  ],
  "patterns": [
   {
-   "word": "das Dokument",
-   "english": "document",
-   "meaning": "document",
-   "example": "Das Dokument ist wichtig.",
-   "translation": "The document is important.",
-   "pattern": "-ment → -ment"
+   "word": "die Kultur",
+   "english": "culture",
+   "meaning": "culture",
+   "example": "Die Kultur in diesem Land ist sehr vielfältig.",
+   "translation": "The culture in this country is very diverse.",
+   "pattern": "-ure → -ur"
   },
   {
-   "word": "das Instrument",
-   "english": "instrument",
-   "meaning": "instrument",
-   "example": "Er spielt ein Instrument.",
-   "translation": "He plays an instrument.",
-   "pattern": "-ment → -ment"
+   "word": "die Natur",
+   "english": "nature",
+   "meaning": "nature",
+   "example": "Die Natur im Wald ist sehr schön.",
+   "translation": "Nature in the forest is very beautiful.",
+   "pattern": "-ure → -ur"
   },
   {
-   "word": "das Argument",
-   "english": "argument",
-   "meaning": "argument",
-   "example": "Das ist ein gutes Argument.",
-   "translation": "That is a good argument.",
-   "pattern": "-ment → -ment"
+   "word": "die Temperatur",
+   "english": "temperature",
+   "meaning": "temperature",
+   "example": "Die Temperatur sinkt im Winter schnell.",
+   "translation": "The temperature drops quickly in winter.",
+   "pattern": "-ure → -ur"
   },
   {
-   "word": "das Experiment",
-   "english": "experiment",
-   "meaning": "experiment",
-   "example": "Wir machen ein Experiment.",
-   "translation": "We are doing an experiment.",
-   "pattern": "-ment → -ment"
+   "word": "die Literatur",
+   "english": "literature",
+   "meaning": "literature",
+   "example": "Sie liest gerne moderne Literatur.",
+   "translation": "She likes reading modern literature.",
+   "pattern": "-ure → -ur"
   },
   {
-   "word": "das Kompliment",
-   "english": "compliment",
-   "meaning": "compliment",
-   "example": "Sie macht ihm ein Kompliment.",
-   "translation": "She gives him a compliment.",
-   "pattern": "-ment → -ment"
+   "word": "die Skulptur",
+   "english": "sculpture",
+   "meaning": "sculpture",
+   "example": "Das Museum zeigt eine alte Skulptur.",
+   "translation": "The museum shows an old sculpture.",
+   "pattern": "-ure → -ur"
   },
   {
-   "word": "das Parlament",
-   "english": "parliament",
-   "meaning": "parliament",
-   "example": "Das Parlament tagt heute.",
-   "translation": "Parliament is meeting today.",
-   "pattern": "-ment → -ment"
+   "word": "die Kreatur",
+   "english": "creature",
+   "meaning": "creature",
+   "example": "Die Kreatur im See ist unbekannt.",
+   "translation": "The creature in the lake is unknown.",
+   "pattern": "-ure → -ur"
   },
   {
-   "word": "das Management",
-   "english": "management",
-   "meaning": "management",
-   "example": "Das Management entscheidet morgen.",
-   "translation": "Management decides tomorrow.",
-   "pattern": "-ment → -ment"
+   "word": "die Textur",
+   "english": "texture",
+   "meaning": "texture",
+   "example": "Die Textur des Stoffes ist weich.",
+   "translation": "The texture of the fabric is soft.",
+   "pattern": "-ure → -ur"
   },
   {
-   "word": "das Monument",
-   "english": "monument",
-   "meaning": "monument",
-   "example": "Das Monument ist sehr alt.",
-   "translation": "The monument is very old.",
-   "pattern": "-ment → -ment"
+   "word": "die Struktur",
+   "english": "structure",
+   "meaning": "structure",
+   "example": "Die Struktur des Textes ist klar.",
+   "translation": "The structure of the text is clear.",
+   "pattern": "-ure → -ur"
   },
   {
-   "word": "das Segment",
-   "english": "segment",
-   "meaning": "segment",
-   "example": "Das Segment ist klein.",
-   "translation": "The segment is small.",
-   "pattern": "-ment → -ment"
+   "word": "die Signatur",
+   "english": "signature",
+   "meaning": "signature",
+   "example": "Die Signatur am Ende des Briefs fehlt.",
+   "translation": "The signature at the end of the letter is missing.",
+   "pattern": "-ure → -ur"
   },
   {
-   "word": "das Fragment",
-   "english": "fragment",
-   "meaning": "fragment",
-   "example": "Das Fragment fehlt.",
-   "translation": "The fragment is missing.",
-   "pattern": "-ment → -ment"
+   "word": "die Fraktur",
+   "english": "fracture",
+   "meaning": "fracture",
+   "example": "Er hat eine Fraktur im Arm.",
+   "translation": "He has a fracture in his arm.",
+   "pattern": "-ure → -ur"
   }
  ]
 }
