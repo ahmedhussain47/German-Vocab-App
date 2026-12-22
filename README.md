@@ -225,6 +225,12 @@ translation underneath.
   offline [wordfreq](https://pypi.org/project/wordfreq/) data must be at least
   `PATTERN_MIN_ZIPF=3.5` (about 3 uses per million words), which drops words like *Violinist*,
   *Fraktur* or *Evidenz*.
+- Words come first from the researched word bank
+  [data/pattern_bank.txt](data/pattern_bank.txt) (one line per word: `pattern | english |
+  german | meaning | sentence | translation`), so packs go out on time without waiting for the
+  free models. Bank words get the same checks as generated ones. Edit the file to add words;
+  the bot queues new lines on its next tick. When the bank runs out, the free models take
+  over, keeping 3 packs ready ahead.
 - Every pack has exactly 10 words (`PATTERN_PACK_SIZE`). When a pattern has fewer good
   everyday words left, the pack is filled up from the next pattern, each under its own
   heading. A pack is never sent short: it waits until 10 words are ready.

@@ -22,6 +22,7 @@ from vocab_agent.patterns import (
     Category,
     build_pattern_messages,
     format_pack_groups,
+    parse_bank,
     parse_pattern_items,
     zipf,
 )
@@ -43,6 +44,7 @@ SPECIAL_HEADER = "⭐ <b>Dein Prüfungswort</b>"
 PATTERN_SLACK = timedelta(minutes=10)  # pack interval tolerance (rounds are 15 min apart)
 PATTERN_MIN_NEW = 4
 PATTERN_EXTRA = 5  # extra words asked for, since some are rejected
+PATTERN_RESERVE_PACKS = 3  # packs kept ready ahead between sends
 PATTERN_MAX_GENERATIONS = 2  # LLM batches per tick at most (each can take minutes)  # a batch with fewer new words means the pattern is used up
 SPECIAL_MIN_GAP = timedelta(minutes=7)  # rounds are 15 min apart; tolerates an off-grid start
 
@@ -335,6 +337,43 @@ class VocabularyAgent:
         return added
 
     # ---- English -> German pattern packs ----------------------------------------
+    def sync_pattern_bank(self) -> int:
+        """Queue the researched word bank when it changed. Never raises; returns words added.
+
+        Bank words are sent before AI-generated ones, so packs never wait for the free models.
+        """
+        path = Path(self.config.pattern_bank_file)
+        try:
+            data = path.read_bytes()
+        except FileNotFoundError:
+            return 0
+        except OSError as e:
+            logger.warning("Cannot read %s: %s", path, e)
+            return 0
+        digest = hashlib.sha256(data).hexdigest()
+        if self.db.get_state("pattern_bank_sha256") == digest:
+            return 0  # unchanged: no DB write
+        accepted, rejected = parse_bank(data.decode("utf-8"), self.config.pattern_min_zipf)
+        for label, reason in rejected:
+            logger.info("Word bank: skipped %r (%s)", label, reason)
+        added = 0
+        start = 0
+        while start < len(accepted):  # one batch per run of same-pattern words, in file order
+            key = accepted[start][0]
+            end = start
+            while end < len(accepted) and accepted[end][0] == key:
+                end += 1
+            words = [w for _k, w in accepted[start:end]]
+            added += self.db.add_pattern_batch(key, words, "word-bank", limit=len(words))
+            start = end
+        self.db.set_state("pattern_bank_sha256", digest)
+        logger.info(
+            "Word bank: %d new words queued (%d skipped by checks, rest already known)",
+            added,
+            len(rejected),
+        )
+        return added
+
     def _pattern_progress(self) -> dict:
         raw = self.db.get_state("pattern_progress")
         try:
@@ -423,14 +462,18 @@ class VocabularyAgent:
             return TickResult("skipped", f"pattern packs: outside window ({now:%H:%M %Z})")
         if self.db.recover_pattern_sends():
             logger.warning("Marked an interrupted pattern pack as uncertain (never resent)")
+        self.sync_pattern_bank()
         last = self.db.last_pattern_pack_time()
         interval = timedelta(minutes=self.config.pattern_pack_interval_minutes)
         due = last is None or now - last >= interval - PATTERN_SLACK
         # A pack is only sent with `size` words. Keep that many queued ahead, filling up from
         # the next patterns when one runs short (a few generations per tick at most).
+        # When due, only what this pack needs; between packs, build a reserve so a failing
+        # free model never delays a pack.
         words = self._pending_pattern_words()
+        target = size if due else size * PATTERN_RESERVE_PACKS
         for _ in range(PATTERN_MAX_GENERATIONS):
-            if len(words) >= size or (self.generate_pattern_batch() == 0 and self._used_up()):
+            if len(words) >= target or (self.generate_pattern_batch() == 0 and self._used_up()):
                 break
             words = self._pending_pattern_words()
         if not due:

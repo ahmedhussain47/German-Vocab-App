@@ -3,6 +3,7 @@
 import json
 import re
 from datetime import datetime, timedelta
+from pathlib import Path
 
 import pytest
 
@@ -19,6 +20,7 @@ from vocab_agent.patterns import (
     build_pattern_messages,
     check_pattern,
     format_pack,
+    parse_bank,
     parse_pattern_items,
 )
 from vocab_agent.telegram_sender import SendOutcome, SendResult
@@ -505,3 +507,44 @@ def test_never_sends_fewer_than_ten(config, db):
     r = at(agent, clock, 8, 7)
     assert r.action == "skipped" and "waits for 10 words" in r.reason
     assert agent.telegram.sent == []
+
+
+# ---- researched word bank ------------------------------------------------------
+BANK = """# comment
+ity | quality | die Qualität | | Die Qualität ist gut. | The quality is good.
+ity | security | die Sicherheit | | Sicherheit geht vor. | Safety comes first.
+ity | identity | die Identität | | Zeig mir deine Identität. | Show me your identity.
+nope | x | das X | | Ein Satz. | A sentence.
+too | few | fields
+"""
+
+
+def test_parse_bank_checks_every_word():
+    accepted, rejected = parse_bank(BANK)
+    assert [(k, w.headword) for k, w in accepted] == [
+        ("ity", "die Qualität"),
+        ("ity", "die Identität"),
+    ]
+    assert len(rejected) == 3  # wrong pattern, unknown pattern, bad line
+
+
+def test_word_bank_is_sent_without_any_llm_call(config, db):
+    lines = [
+        f"tech | thing{i} | das Ding{i} | | Das ist Ding{i}. | That is thing {i}."
+        for i in range(25)
+    ]
+    Path(config.pattern_bank_file).write_text("\n".join(lines), encoding="utf-8")
+    agent, clock, fake = make_agent(config, db, llm_responses=[])
+    r = at(agent, clock, 8, 7)
+    assert r.action == "sent" and "10 words" in r.reason, r.reason
+    assert fake.calls == []  # straight from the bank
+    assert "thing0 → das Ding0" in agent.telegram.sent[0]
+    assert len(db.pending_pattern_words()) == 15
+    assert agent.sync_pattern_bank() == 0  # unchanged file: nothing re-imported
+
+
+def test_real_word_bank_parses_cleanly():
+    text = (Path(__file__).parent.parent / "data" / "pattern_bank.txt").read_text("utf-8")
+    accepted, _rejected = parse_bank(text)
+    assert len(accepted) > 500
+    assert len({w.lemma for _k, w in accepted}) > 450

@@ -57,6 +57,7 @@ class Config(BaseModel):
     # Packs run from DAILY_START_TIME until this time. "00:00" = midnight; empty = DAILY_END_TIME.
     pattern_end_time: str = "00:00"
     pattern_min_zipf: float = Field(default=3.5, ge=0, le=7)
+    pattern_bank_file: str = "data/pattern_bank.txt"
 
     vocabulary_level: str = "B2"
     database_path: str = "data/vocabulary.db"
@@ -280,6 +281,7 @@ def load_config(env_path: str | None = None) -> Config:
         pattern_pack_interval_minutes=int(_str(env, "PATTERN_PACK_INTERVAL_MINUTES", "60")),
         pattern_end_time=(env.get("PATTERN_END_TIME") or "00:00").strip(),
         pattern_min_zipf=float(_str(env, "PATTERN_MIN_ZIPF", "3.5")),
+        pattern_bank_file=_str(env, "PATTERN_BANK_FILE", "data/pattern_bank.txt"),
         vocabulary_level=_str(env, "VOCABULARY_LEVEL", "B2"),
         database_path=_str(env, "DATABASE_PATH", "data/vocabulary.db"),
     )

@@ -136,6 +136,7 @@ def config(tmp_path) -> Config:
         llm_model="test/model:free",
         database_path=str(tmp_path / "vocab.db"),
         special_words_file=str(tmp_path / "special_words.json"),
+        pattern_bank_file=str(tmp_path / "pattern_bank.txt"),
         llm_batch_size=5,
         daily_word_limit=20,
         pattern_min_zipf=0,  # frequency rule has its own tests (test_patterns.py)

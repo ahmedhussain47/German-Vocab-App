@@ -531,6 +531,52 @@ def parse_pattern_items(category: Category, data: dict, min_zipf: float = 0.0) -
     return result
 
 
+# ---- researched word bank -------------------------------------------------------
+def parse_bank(
+    text: str, min_zipf: float = 0.0
+) -> tuple[list[tuple[str, PatternWord]], list[tuple[str, str]]]:
+    """Read the word bank: `category | english | german | meaning | example | translation`.
+
+    Every word gets the same checks as AI-generated words (pattern rule, frequency).
+    Returns (accepted (category key, word) pairs in file order, rejected (label, reason)).
+    """
+    accepted: list[tuple[str, PatternWord]] = []
+    rejected: list[tuple[str, str]] = []
+    for line in text.splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = [p.strip() for p in line.split("|")]
+        if len(parts) != 6:
+            rejected.append((line[:40], "needs 6 fields"))
+            continue
+        key, english, german, meaning, example, translation = parts
+        category = BY_KEY.get(key)
+        if category is None:
+            rejected.append((german, f"unknown pattern {key!r}"))
+            continue
+        try:
+            word = PatternWord.model_validate(
+                {
+                    "english": english,
+                    "german": german,
+                    "meaning": meaning or english,
+                    "example": example,
+                    "translation": translation,
+                    "kind": "false_friend" if category.check == "false_friend" else "cognate",
+                }
+            )
+        except ValidationError as e:
+            rejected.append((german, e.errors()[0]["msg"]))
+            continue
+        problem = check_pattern(category, word) or check_common(word, min_zipf)
+        if problem:
+            rejected.append((german, problem))
+        else:
+            accepted.append((key, word))
+    return accepted, rejected
+
+
 # ---- Telegram message ---------------------------------------------------------
 PACK_HEADER = "🧩 <b>English → Deutsch</b>"
 

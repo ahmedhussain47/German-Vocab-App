@@ -1,0 +1,1254 @@
+# Pattern word bank: researched everyday words, sent before any AI-generated words.
+# One word per line: category | english | german (with article) | meaning | German sentence | English translation
+# meaning may be empty (= the English word). Lines starting with # are ignored.
+# Each word is checked on import (pattern rule, everyday frequency, no duplicates).
+
+ity | reality | die Realität | | Die Realität sieht oft anders aus. | Reality often looks different.
+ity | capacity | die Kapazität | | Das Hotel hat keine freie Kapazität mehr. | The hotel has no free capacity left.
+ity | priority | die Priorität | | Gesundheit hat für mich höchste Priorität. | Health has top priority for me.
+ity | creativity | die Kreativität | | Für diesen Job braucht man Kreativität. | You need creativity for this job.
+ity | flexibility | die Flexibilität | | Mein Chef erwartet viel Flexibilität. | My boss expects a lot of flexibility.
+ity | mentality | die Mentalität | | Die Mentalität im Süden ist entspannter. | The mentality in the south is more relaxed.
+ity | popularity | die Popularität | | Die Popularität des Sängers wächst schnell. | The singer's popularity is growing fast.
+ity | speciality | die Spezialität | | Diese Suppe ist eine Spezialität der Region. | This soup is a speciality of the region.
+ity | electricity | die Elektrizität | | Ohne Elektrizität funktioniert hier nichts. | Nothing works here without electricity.
+ity | criminality | die Kriminalität | | Die Kriminalität in der Stadt ist gesunken. | Crime in the city has fallen.
+ity | normality | die Normalität | | Nach dem Urlaub kehrt die Normalität zurück. | After the holiday, normality returns.
+ity | intensity | die Intensität | | Die Intensität des Trainings ist hoch. | The intensity of the training is high.
+ity | solidarity | die Solidarität | | In der Krise zeigen die Menschen Solidarität. | In the crisis, people show solidarity.
+ity | neutrality | die Neutralität | | Die Schweiz ist für ihre Neutralität bekannt. | Switzerland is known for its neutrality.
+ity | personality | die Persönlichkeit | | Sie hat eine starke Persönlichkeit. | She has a strong personality.
+ity | punctuality | die Pünktlichkeit | | In Deutschland ist Pünktlichkeit sehr wichtig. | Punctuality is very important in Germany.
+
+y_ie | energy | die Energie | | Nach dem Kaffee habe ich wieder Energie. | After the coffee I have energy again.
+y_ie | strategy | die Strategie | | Wir brauchen eine neue Strategie. | We need a new strategy.
+y_ie | industry | die Industrie | | Die Industrie braucht mehr Fachkräfte. | Industry needs more skilled workers.
+y_ie | theory | die Theorie | | In der Theorie klingt das einfach. | In theory that sounds easy.
+y_ie | category | die Kategorie | | Dieses Hotel gehört zur besten Kategorie. | This hotel belongs to the best category.
+y_ie | democracy | die Demokratie | | Freie Wahlen gehören zur Demokratie. | Free elections are part of democracy.
+y_ie | family | die Familie | | Am Wochenende besuche ich meine Familie. | At the weekend I visit my family.
+y_ie | copy | die Kopie | | Bitte machen Sie eine Kopie vom Pass. | Please make a copy of the passport.
+y_ie | therapy | die Therapie | | Die Therapie hat ihm sehr geholfen. | The therapy helped him a lot.
+y_ie | philosophy | die Philosophie | | Unsere Firma hat eine klare Philosophie. | Our company has a clear philosophy.
+y_ie | economy | die Ökonomie | the economy, economics | Sie studiert Ökonomie in Berlin. | She studies economics in Berlin.
+y_ie | fantasy | die Fantasie | imagination | Kinder haben viel Fantasie. | Children have a lot of imagination.
+y_ie | allergy | die Allergie | | Ich habe eine Allergie gegen Nüsse. | I have an allergy to nuts.
+y_ie | galaxy | die Galaxie | | Unsere Galaxie heißt Milchstraße. | Our galaxy is called the Milky Way.
+y_ie | melody | die Melodie | | Die Melodie bleibt sofort im Kopf. | The melody sticks in your head right away.
+y_ie | harmony | die Harmonie | | In unserem Team herrscht Harmonie. | There is harmony in our team.
+y_ie | biology | die Biologie | | Biologie war mein Lieblingsfach. | Biology was my favourite subject.
+
+tion | reaction | die Reaktion | | Seine Reaktion hat mich überrascht. | His reaction surprised me.
+tion | position | die Position | | Sie hat eine neue Position in der Firma. | She has a new position in the company.
+tion | function | die Funktion | | Diese Taste hat eine wichtige Funktion. | This button has an important function.
+tion | education | die Bildung | | Gute Bildung öffnet viele Türen. | A good education opens many doors.
+tion | production | die Produktion | | Die Produktion läuft rund um die Uhr. | Production runs around the clock.
+tion | generation | die Generation | | Die junge Generation lebt digital. | The young generation lives digitally.
+tion | integration | die Integration | | Sprache ist wichtig für die Integration. | Language is important for integration.
+tion | operation | die Operation | | Die Operation dauerte drei Stunden. | The operation took three hours.
+tion | revolution | die Revolution | | Das Smartphone war eine kleine Revolution. | The smartphone was a small revolution.
+tion | lotion | die Lotion | | Nach dem Duschen benutze ich eine Lotion. | After showering I use a lotion.
+tion | portion | die Portion | | Die Portion war sehr groß. | The portion was very big.
+tion | question | die Frage | | Darf ich eine Frage stellen? | May I ask a question?
+tion | competition | die Konkurrenz | | Die Konkurrenz auf dem Markt ist groß. | The competition in the market is big.
+tion | definition | die Definition | | Kannst du mir die Definition erklären? | Can you explain the definition to me?
+tion | inflation | die Inflation | | Die Inflation macht alles teurer. | Inflation makes everything more expensive.
+tion | administration | die Verwaltung | | Die Verwaltung ist im zweiten Stock. | The administration is on the second floor.
+tion | presentation | die Präsentation | | Morgen halte ich eine Präsentation. | Tomorrow I am giving a presentation.
+tion | conversation | die Unterhaltung | | Wir hatten eine nette Unterhaltung. | We had a nice conversation.
+tion | invitation | die Einladung | | Danke für die Einladung zur Party! | Thanks for the invitation to the party!
+tion | reservation | die Reservierung | | Ich habe eine Reservierung für zwei Personen. | I have a reservation for two people.
+tion | application | die Bewerbung | job application | Ich schicke meine Bewerbung per E-Mail. | I am sending my application by email.
+tion | qualification | die Qualifikation | | Für die Stelle fehlt mir eine Qualifikation. | I lack one qualification for the job.
+tion | concentration | die Konzentration | | Diese Arbeit braucht viel Konzentration. | This work needs a lot of concentration.
+tion | demonstration | die Demonstration | | Tausende kamen zur Demonstration. | Thousands came to the demonstration.
+tion | consultation | die Beratung | | Die Beratung in der Bank ist kostenlos. | The consultation at the bank is free.
+tion | election | die Wahl | | Die Wahl findet im September statt. | The election takes place in September.
+tion | solution | die Lösung | | Wir haben endlich eine Lösung gefunden. | We have finally found a solution.
+tion | direction | die Richtung | | Der Bahnhof ist in diese Richtung. | The station is in this direction.
+tion | regulation | die Regel | rule | Diese Regel gilt für alle Mitarbeiter. | This regulation applies to all employees.
+tion | relation | die Beziehung | relationship | Wir haben eine gute Beziehung zu den Nachbarn. | We have a good relationship with the neighbours.
+tion | nation | die Nation | | Die ganze Nation schaute das Spiel. | The whole nation watched the game.
+tion | action | die Aktion | campaign, special offer | Im Supermarkt gibt es diese Woche eine Aktion. | The supermarket has a special offer this week.
+tion | ration | die Ration | | Jeder bekam eine Ration Wasser. | Everyone got a ration of water.
+tion | caution | die Vorsicht | | Vorsicht, der Boden ist nass! | Caution, the floor is wet!
+tion | lesson | die Lektion | | Heute lernen wir Lektion fünf. | Today we are learning lesson five.
+
+sion | television | das Fernsehen | | Abends läuft bei uns oft Fernsehen. | In the evening the TV is often on at our place.
+sion | decision | die Entscheidung | | Das war eine schwierige Entscheidung. | That was a difficult decision.
+sion | pension | die Rente | retirement pension | Mein Vater bekommt seit Mai Rente. | My father has been getting a pension since May.
+sion | mission | die Mission | | Unsere Mission ist klar. | Our mission is clear.
+sion | passion | die Leidenschaft | | Fußball ist seine große Leidenschaft. | Football is his great passion.
+sion | profession | der Beruf | | Was ist dein Beruf? | What is your profession?
+sion | impression | der Eindruck | | Sie hat einen guten Eindruck gemacht. | She made a good impression.
+sion | commission | die Kommission | | Die Kommission prüft den Vorschlag. | The commission is examining the proposal.
+sion | permission | die Erlaubnis | | Du brauchst die Erlaubnis deiner Eltern. | You need your parents' permission.
+sion | expression | der Ausdruck | | Diesen Ausdruck kenne ich nicht. | I don't know this expression.
+sion | tension | die Spannung | | Die Spannung im Stadion war riesig. | The tension in the stadium was huge.
+sion | illusion | die Illusion | | Mach dir keine Illusionen. | Don't have any illusions.
+sion | vision | die Vision | | Die Firma hat eine klare Vision. | The company has a clear vision.
+sion | conclusion | der Schluss | | Am Ende kam er zu einem Schluss. | In the end he came to a conclusion.
+
+ism | journalism | der Journalismus | | Guter Journalismus braucht Zeit. | Good journalism takes time.
+ism | terrorism | der Terrorismus | | Die Regierung kämpft gegen den Terrorismus. | The government is fighting terrorism.
+ism | realism | der Realismus | | Etwas mehr Realismus wäre gut. | A bit more realism would be good.
+ism | egoism | der Egoismus | selfishness | Sein Egoismus nervt alle. | His selfishness annoys everyone.
+ism | mechanism | der Mechanismus | | Der Mechanismus ist ganz einfach. | The mechanism is quite simple.
+ism | organism | der Organismus | | Der Organismus braucht Wasser. | The body needs water.
+ism | nationalism | der Nationalismus | | Der Nationalismus wird stärker. | Nationalism is getting stronger.
+
+ist | artist | der Künstler | | Der Künstler malt jeden Tag. | The artist paints every day.
+ist | pianist | der Pianist | | Der Pianist spielt im Konzertsaal. | The pianist plays in the concert hall.
+ist | dentist | der Zahnarzt | | Morgen muss ich zum Zahnarzt. | Tomorrow I have to go to the dentist.
+ist | terrorist | der Terrorist | | Der Terrorist wurde verhaftet. | The terrorist was arrested.
+ist | activist | der Aktivist | | Die Aktivisten protestieren vor dem Rathaus. | The activists are protesting in front of the town hall.
+ist | list | die Liste | | Ich schreibe eine Liste für den Einkauf. | I am writing a shopping list.
+ist | cyclist | der Radfahrer | | Der Radfahrer fährt auf dem Radweg. | The cyclist rides on the cycle path.
+ist | scientist | der Wissenschaftler | | Der Wissenschaftler forscht an Krebs. | The scientist does research on cancer.
+ist | socialist | der Sozialist | | Er war sein Leben lang Sozialist. | He was a socialist all his life.
+ist | therapist | der Therapeut | | Ich habe heute einen Termin beim Therapeuten. | I have an appointment with the therapist today.
+
+ance | balance | die Balance | | Die Balance zwischen Arbeit und Freizeit ist wichtig. | The balance between work and free time is important.
+ance | chance | die Chance | | Das ist deine große Chance. | This is your big chance.
+ance | finance | die Finanzen | | Meine Frau kümmert sich um die Finanzen. | My wife takes care of the finances.
+ance | insurance | die Versicherung | | Die Versicherung zahlt den Schaden. | The insurance pays for the damage.
+ance | importance | die Bedeutung | | Das hat für mich große Bedeutung. | That is of great importance to me.
+ance | entrance | der Eingang | | Wir treffen uns am Eingang. | We'll meet at the entrance.
+ance | performance | die Leistung | | Seine Leistung im Job ist super. | His performance at work is great.
+ance | appearance | das Aussehen | | Das Aussehen ist nicht alles. | Appearance isn't everything.
+ance | ambulance | der Krankenwagen | | Ruf sofort einen Krankenwagen! | Call an ambulance right away!
+
+ence | experience | die Erfahrung | | Ich habe viel Erfahrung im Verkauf. | I have a lot of experience in sales.
+ence | science | die Wissenschaft | | Die Wissenschaft macht große Fortschritte. | Science is making great progress.
+ence | sentence | der Satz | | Schreib bitte einen ganzen Satz. | Please write a whole sentence.
+ence | audience | das Publikum | | Das Publikum hat laut geklatscht. | The audience clapped loudly.
+ence | patience | die Geduld | | Beim Deutschlernen braucht man Geduld. | Learning German takes patience.
+ence | independence | die Unabhängigkeit | | Finanzielle Unabhängigkeit ist mein Ziel. | Financial independence is my goal.
+ence | competence | die Kompetenz | | Sie hat viel Kompetenz in Marketing. | She has a lot of competence in marketing.
+ence | consequence | die Konsequenz | | Das hat Konsequenzen für alle. | That has consequences for everyone.
+ence | licence | der Führerschein | driving licence | Ich mache gerade den Führerschein. | I am taking my driving licence right now.
+ence | violence | die Gewalt | | Gewalt ist keine Lösung. | Violence is no solution.
+ence | silence | die Ruhe | | Ich brauche jetzt etwas Ruhe. | I need some silence now.
+
+ment | apartment | das Apartment | | Das Apartment hat zwei Zimmer. | The apartment has two rooms.
+ment | moment | der Moment | | Einen Moment, bitte! | One moment, please!
+ment | element | das Element | | Wasser ist ein wichtiges Element. | Water is an important element.
+ment | department | die Abteilung | | Sie arbeitet in der Abteilung Marketing. | She works in the marketing department.
+ment | government | die Regierung | | Die Regierung plant neue Gesetze. | The government is planning new laws.
+ment | payment | die Zahlung | | Die Zahlung ist schon angekommen. | The payment has already arrived.
+ment | appointment | der Termin | | Ich habe um zehn einen Termin. | I have an appointment at ten.
+ment | environment | die Umwelt | | Wir müssen die Umwelt schützen. | We must protect the environment.
+ment | development | die Entwicklung | | Die Entwicklung der Firma ist positiv. | The company's development is positive.
+ment | agreement | die Vereinbarung | | Wir haben eine Vereinbarung getroffen. | We have made an agreement.
+ment | treatment | die Behandlung | | Die Behandlung beim Arzt war gut. | The treatment at the doctor's was good.
+ment | equipment | die Ausrüstung | | Für die Wanderung brauchst du gute Ausrüstung. | You need good equipment for the hike.
+ment | medicament | das Medikament | medicine | Nimm das Medikament zweimal am Tag. | Take the medicine twice a day.
+ment | comment | der Kommentar | | Sie schrieb einen Kommentar unter das Video. | She wrote a comment under the video.
+ment | movement | die Bewegung | | Bewegung ist gut für die Gesundheit. | Movement is good for your health.
+ment | statement | die Aussage | | Seine Aussage war nicht klar. | His statement was not clear.
+ment | basement | der Keller | | Die Fahrräder stehen im Keller. | The bikes are in the basement.
+ment | improvement | die Verbesserung | | Das ist eine große Verbesserung. | That is a big improvement.
+
+ure | figure | die Figur | | Sie hat eine sportliche Figur. | She has an athletic figure.
+ure | furniture | die Möbel | | Wir kaufen neue Möbel fürs Wohnzimmer. | We are buying new furniture for the living room.
+ure | adventure | das Abenteuer | | Die Reise war ein echtes Abenteuer. | The trip was a real adventure.
+ure | picture | das Bild | | Das Bild hängt im Flur. | The picture hangs in the hallway.
+ure | future | die Zukunft | | Was planst du für die Zukunft? | What are you planning for the future?
+ure | procedure | das Verfahren | | Das Verfahren dauert drei Monate. | The procedure takes three months.
+ure | miniature | die Miniatur | | Im Museum gibt es Miniaturen von Schiffen. | The museum has miniatures of ships.
+ure | manufacture | die Manufaktur | | Die Schokolade kommt aus einer kleinen Manufaktur. | The chocolate comes from a small manufacture.
+ure | caricature | die Karikatur | | Die Zeitung druckt jeden Tag eine Karikatur. | The newspaper prints a caricature every day.
+ure | agriculture | die Landwirtschaft | | Viele Menschen arbeiten in der Landwirtschaft. | Many people work in agriculture.
+
+logy | technology | die Technologie | | Die Technologie entwickelt sich schnell. | Technology is developing quickly.
+logy | psychology | die Psychologie | | Sie studiert Psychologie in Wien. | She studies psychology in Vienna.
+logy | ideology | die Ideologie | | Diese Partei hat eine extreme Ideologie. | This party has an extreme ideology.
+logy | methodology | die Methode | method | Diese Methode funktioniert gut. | This method works well.
+
+graphy | photography | die Fotografie | | Fotografie ist mein Hobby. | Photography is my hobby.
+graphy | biography | die Biografie | | Ich lese die Biografie eines Sportlers. | I am reading the biography of an athlete.
+graphy | geography | die Geografie | | In Geografie lernen wir die Hauptstädte. | In geography we learn the capitals.
+
+cracy | democracy | die Demokratie | | Wir leben in einer Demokratie. | We live in a democracy.
+cracy | bureaucracy | die Bürokratie | | Die Bürokratie in Deutschland ist kompliziert. | Bureaucracy in Germany is complicated.
+cracy | aristocracy | die Aristokratie | | Früher hatte die Aristokratie viel Macht. | In the past the aristocracy had a lot of power.
+
+ics | music | die Musik | | Ich höre beim Kochen gern Musik. | I like listening to music while cooking.
+ics | politics | die Politik | | Interessierst du dich für Politik? | Are you interested in politics?
+ics | physics | die Physik | | Physik war in der Schule schwer. | Physics was hard at school.
+ics | mathematics | die Mathematik | | Mathematik ist ihr Lieblingsfach. | Mathematics is her favourite subject.
+ics | logic | die Logik | | Das folgt keiner Logik. | That follows no logic.
+ics | panic | die Panik | | Keine Panik, wir schaffen das! | Don't panic, we'll manage!
+ics | statistics | die Statistik | | Die Statistik zeigt einen klaren Trend. | The statistics show a clear trend.
+ics | clinic | die Klinik | | Sie arbeitet als Ärztin in einer Klinik. | She works as a doctor in a clinic.
+ics | republic | die Republik | | Deutschland ist eine Bundesrepublik. | Germany is a federal republic.
+ics | economics | die Wirtschaft | the economy | Die Wirtschaft wächst langsam. | The economy is growing slowly.
+ics | graphic | die Grafik | | Die Grafik zeigt die Ergebnisse. | The graphic shows the results.
+ics | electronics | die Elektronik | | Die Elektronik im Handy ist kaputt. | The electronics in the phone are broken.
+ics | tactic | die Taktik | | Der Trainer ändert die Taktik. | The coach changes the tactics.
+ics | gymnastics | die Gymnastik | | Jeden Morgen mache ich zehn Minuten Gymnastik. | Every morning I do ten minutes of exercises.
+ics | rhetoric | die Rhetorik | | Gute Rhetorik hilft im Beruf. | Good rhetoric helps at work.
+
+or | motor | der Motor | engine | Der Motor macht komische Geräusche. | The engine is making strange noises.
+or | doctor | der Doktor | | Der Doktor kommt gleich. | The doctor is coming soon.
+or | professor | der Professor | | Der Professor hält eine Vorlesung. | The professor is giving a lecture.
+or | director | der Direktor | | Der Direktor begrüßt die neuen Schüler. | The director welcomes the new pupils.
+or | author | der Autor | | Der Autor liest aus seinem neuen Buch. | The author reads from his new book.
+or | actor | der Schauspieler | | Der Schauspieler ist sehr bekannt. | The actor is very well known.
+or | factor | der Faktor | | Zeit ist ein wichtiger Faktor. | Time is an important factor.
+or | sector | der Sektor | | Er arbeitet im öffentlichen Sektor. | He works in the public sector.
+or | monitor | der Monitor | | Mein Monitor ist zu klein. | My monitor is too small.
+or | tractor | der Traktor | | Der Bauer fährt mit dem Traktor aufs Feld. | The farmer drives the tractor to the field.
+or | sensor | der Sensor | | Der Sensor misst die Temperatur. | The sensor measures the temperature.
+or | humor | der Humor | | Ohne Humor ist das Leben langweilig. | Life is boring without humour.
+or | terror | der Terror | | Die Menschen leben in Angst vor Terror. | People live in fear of terror.
+or | horror | der Horror | | Die Fahrt im Stau war der Horror. | The drive in the traffic jam was a horror.
+or | operator | der Operator | | Der Operator kontrolliert die Maschine. | The operator controls the machine.
+or | editor | der Redakteur | | Die Redakteurin prüft den Artikel. | The editor checks the article.
+or | indicator | der Indikator | | Die Zahl ist ein guter Indikator. | The number is a good indicator.
+
+age | garage | die Garage | | Das Auto steht in der Garage. | The car is in the garage.
+age | massage | die Massage | | Nach dem Sport tut eine Massage gut. | A massage feels good after sports.
+age | page | die Seite | | Öffnet das Buch auf Seite zwanzig. | Open the book at page twenty.
+age | message | die Nachricht | | Ich habe deine Nachricht bekommen. | I got your message.
+age | language | die Sprache | | Deutsch ist eine schöne Sprache. | German is a beautiful language.
+age | village | das Dorf | | Meine Oma lebt in einem kleinen Dorf. | My grandma lives in a small village.
+age | luggage | das Gepäck | | Wo kann ich mein Gepäck abgeben? | Where can I leave my luggage?
+age | courage | der Mut | | Dafür braucht man viel Mut. | That takes a lot of courage.
+age | passage | die Passage | | Diese Passage im Text ist schwer. | This passage in the text is difficult.
+age | sabotage | die Sabotage | | Die Polizei vermutet Sabotage. | The police suspect sabotage.
+age | bandage | die Bandage | | Ich trage eine Bandage am Knie. | I wear a bandage on my knee.
+age | collage | die Collage | | Die Kinder machen eine Collage aus Fotos. | The children make a collage of photos.
+age | marriage | die Ehe | | Ihre Ehe hält schon dreißig Jahre. | Their marriage has lasted thirty years.
+age | wage | der Lohn | | Der Lohn kommt am Monatsende. | The wage comes at the end of the month.
+
+er | computer | der Computer | | Mein Computer ist sehr langsam. | My computer is very slow.
+er | teacher | der Lehrer | | Unser Lehrer erklärt alles gut. | Our teacher explains everything well.
+er | player | der Spieler | | Der Spieler schießt ein Tor. | The player scores a goal.
+er | driver | der Fahrer | | Der Fahrer wartet vor dem Hotel. | The driver is waiting in front of the hotel.
+er | baker | der Bäcker | | Ich kaufe Brötchen beim Bäcker. | I buy rolls at the baker's.
+er | worker | der Arbeiter | | Die Arbeiter machen um zwölf Pause. | The workers take a break at twelve.
+er | leader | der Leiter | head, manager | Der Leiter der Abteilung ist im Urlaub. | The head of the department is on holiday.
+er | singer | der Sänger | | Der Sänger hat eine tolle Stimme. | The singer has a great voice.
+er | painter | der Maler | | Der Maler streicht die Wände weiß. | The painter paints the walls white.
+er | owner | der Besitzer | | Der Besitzer des Hauses wohnt in München. | The owner of the house lives in Munich.
+er | printer | der Drucker | | Der Drucker hat kein Papier mehr. | The printer is out of paper.
+er | finger | der Finger | | Ich habe mir in den Finger geschnitten. | I cut my finger.
+er | partner | der Partner | | Mein Partner kocht heute Abend. | My partner is cooking tonight.
+er | manager | der Manager | | Der Manager hat viele Termine. | The manager has a lot of appointments.
+er | container | der Container | | Das Glas kommt in den Container. | The glass goes into the container.
+er | hammer | der Hammer | | Gib mir bitte den Hammer. | Please give me the hammer.
+er | winter | der Winter | | Im Winter ist es hier sehr kalt. | It is very cold here in winter.
+er | summer | der Sommer | | Im Sommer fahren wir ans Meer. | In summer we go to the sea.
+er | user | der Nutzer | | Die App hat Millionen Nutzer. | The app has millions of users.
+er | beginner | der Anfänger | | Der Kurs ist für Anfänger. | The course is for beginners.
+
+ic_isch | fantastic | fantastisch | | Das Essen war fantastisch. | The food was fantastic.
+ic_isch | electric | elektrisch | | Wir fahren jetzt ein elektrisches Auto. | We now drive an electric car.
+ic_isch | romantic | romantisch | | Das Restaurant ist sehr romantisch. | The restaurant is very romantic.
+ic_isch | dramatic | dramatisch | | Die Situation ist dramatisch. | The situation is dramatic.
+ic_isch | realistic | realistisch | | Dein Plan ist nicht realistisch. | Your plan is not realistic.
+ic_isch | optimistic | optimistisch | | Ich bin optimistisch für morgen. | I am optimistic about tomorrow.
+ic_isch | automatic | automatisch | | Die Tür öffnet sich automatisch. | The door opens automatically.
+ic_isch | democratic | demokratisch | | Die Wahl war frei und demokratisch. | The election was free and democratic.
+ic_isch | scientific | wissenschaftlich | | Das ist wissenschaftlich bewiesen. | That is scientifically proven.
+ic_isch | basic | grundlegend | | Das ist ein grundlegendes Problem. | That is a basic problem.
+ic_isch | public | öffentlich | | Das Konzert ist öffentlich. | The concert is public.
+ic_isch | specific | spezifisch | | Haben Sie eine spezifische Frage? | Do you have a specific question?
+ic_isch | energetic | energisch | | Sie hat energisch protestiert. | She protested energetically.
+ic_isch | academic | akademisch | | Er hat einen akademischen Abschluss. | He has an academic degree.
+ic_isch | strategic | strategisch | | Das war eine strategische Entscheidung. | That was a strategic decision.
+ic_isch | catholic | katholisch | | Die Kirche im Dorf ist katholisch. | The church in the village is Catholic.
+ic_isch | arctic | arktisch | | Heute ist es arktisch kalt. | Today it is arctic cold.
+
+ical | political | politisch | | Das ist eine politische Frage. | That is a political question.
+ical | historical | historisch | | Die Altstadt ist historisch. | The old town is historical.
+ical | practical | praktisch | | Diese Tasche ist sehr praktisch. | This bag is very practical.
+ical | technical | technisch | | Wir haben ein technisches Problem. | We have a technical problem.
+ical | logical | logisch | | Das ist doch logisch! | That's logical!
+ical | critical | kritisch | | Die Lage ist kritisch. | The situation is critical.
+ical | typical | typisch | | Regen ist typisch für den April. | Rain is typical for April.
+ical | medical | medizinisch | | Er braucht medizinische Hilfe. | He needs medical help.
+ical | physical | körperlich | | Die Arbeit ist körperlich anstrengend. | The work is physically demanding.
+ical | musical | musikalisch | | Ihre Kinder sind sehr musikalisch. | Her children are very musical.
+ical | ethical | ethisch | | Das ist eine ethische Frage. | That is an ethical question.
+ical | classical | klassisch | | Sie hört gern klassische Musik. | She likes listening to classical music.
+ical | chemical | chemisch | | Das ist ein chemischer Prozess. | That is a chemical process.
+ical | economical | wirtschaftlich | | Das Auto fährt sehr wirtschaftlich. | The car runs very economically.
+ical | psychological | psychologisch | | Das Problem ist psychologisch. | The problem is psychological.
+ical | ecological | ökologisch | | Wir kaufen ökologische Produkte. | We buy ecological products.
+ical | identical | identisch | | Die Zwillinge sehen identisch aus. | The twins look identical.
+ical | tropical | tropisch | | Heute ist es tropisch warm. | Today it is tropically warm.
+
+al | normal | normal | | Das ist ganz normal. | That's completely normal.
+al | national | national | | Heute ist ein nationaler Feiertag. | Today is a national holiday.
+al | international | international | | Wir arbeiten in einem internationalen Team. | We work in an international team.
+al | ideal | ideal | | Das Wetter ist ideal zum Wandern. | The weather is ideal for hiking.
+al | total | total | | Ich bin total müde. | I am totally tired.
+al | digital | digital | | Die Schule wird immer digitaler. | The school is becoming more and more digital.
+al | social | sozial | | Sie arbeitet in einem sozialen Beruf. | She works in a social profession.
+al | central | zentral | | Die Wohnung liegt sehr zentral. | The apartment is very central.
+al | local | lokal | | Wir kaufen gern lokale Produkte. | We like buying local products.
+al | legal | legal | | Ist das überhaupt legal? | Is that even legal?
+al | brutal | brutal | | Der Film ist sehr brutal. | The film is very brutal.
+al | global | global | | Klimawandel ist ein globales Problem. | Climate change is a global problem.
+al | regional | regional | | Der Markt verkauft regionales Gemüse. | The market sells regional vegetables.
+al | original | original | | Das ist ein originales Rezept aus Italien. | That is an original recipe from Italy.
+al | optimal | optimal | | Der Zeitpunkt ist optimal. | The timing is optimal.
+al | radical | radikal | | Er hat radikale Ideen. | He has radical ideas.
+al | liberal | liberal | | Meine Eltern sind sehr liberal. | My parents are very liberal.
+al | neutral | neutral | | Bleib bitte neutral. | Please stay neutral.
+al | formal | formal | | Der Brief ist sehr formal. | The letter is very formal.
+al | individual | individuell | | Jeder Kunde bekommt eine individuelle Beratung. | Every customer gets an individual consultation.
+al | personal | persönlich | | Das ist eine persönliche Frage. | That is a personal question.
+al | final | final | | Das ist meine finale Antwort. | That is my final answer.
+al | mental | mental | | Der Sport ist auch mental anstrengend. | The sport is also mentally demanding.
+al | moral | moralisch | | Das ist eine moralische Frage. | That is a moral question.
+al | real | real | | Die Gefahr ist real. | The danger is real.
+al | capital | das Kapital | | Für die Firma braucht er Kapital. | He needs capital for the company.
+
+able | acceptable | akzeptabel | | Der Preis ist akzeptabel. | The price is acceptable.
+able | comfortable | bequem | | Das Sofa ist sehr bequem. | The sofa is very comfortable.
+able | stable | stabil | | Die Leiter ist stabil. | The ladder is stable.
+able | variable | variabel | | Die Arbeitszeiten sind variabel. | The working hours are variable.
+able | profitable | profitabel | | Das Geschäft ist sehr profitabel. | The business is very profitable.
+able | portable | tragbar | | Das ist ein tragbares Radio. | That is a portable radio.
+able | drinkable | trinkbar | | Das Wasser ist trinkbar. | The water is drinkable.
+able | readable | lesbar | | Deine Schrift ist kaum lesbar. | Your handwriting is hardly readable.
+able | washable | waschbar | | Die Jacke ist waschbar. | The jacket is washable.
+able | available | verfügbar | | Das Produkt ist sofort verfügbar. | The product is available immediately.
+able | reachable | erreichbar | | Ich bin ab acht Uhr erreichbar. | I am reachable from eight o'clock.
+able | payable | zahlbar | | Die Rechnung ist in zwei Wochen zahlbar. | The bill is payable within two weeks.
+able | usable | brauchbar | | Der alte Laptop ist noch brauchbar. | The old laptop is still usable.
+able | doable | machbar | | Das Projekt ist machbar. | The project is doable.
+able | visible | sichtbar | | Der Fehler ist kaum sichtbar. | The mistake is hardly visible.
+able | sustainable | nachhaltig | | Wir wollen nachhaltig leben. | We want to live sustainably.
+able | edible | essbar | | Ist dieser Pilz essbar? | Is this mushroom edible?
+able | respectable | respektabel | | Das ist ein respektables Ergebnis. | That is a respectable result.
+
+ible | flexible | flexibel | | Meine Arbeitszeit ist flexibel. | My working time is flexible.
+ible | sensible | vernünftig | | Das ist eine vernünftige Idee. | That is a sensible idea.
+ible | horrible | schrecklich | | Das Wetter war schrecklich. | The weather was horrible.
+ible | terrible | furchtbar | | Ich habe furchtbare Kopfschmerzen. | I have a terrible headache.
+ible | possible | möglich | | Ist das möglich? | Is that possible?
+ible | responsible | verantwortlich | | Wer ist dafür verantwortlich? | Who is responsible for this?
+ible | compatible | kompatibel | | Das Kabel ist nicht kompatibel. | The cable is not compatible.
+ible | plausible | plausibel | | Die Erklärung klingt plausibel. | The explanation sounds plausible.
+
+ive | active | aktiv | | Mein Opa ist noch sehr aktiv. | My grandpa is still very active.
+ive | productive | produktiv | | Heute war ein produktiver Tag. | Today was a productive day.
+ive | creative | kreativ | | Unsere Tochter ist sehr kreativ. | Our daughter is very creative.
+ive | positive | positiv | | Der Test ist positiv. | The test is positive.
+ive | negative | negativ | | Denk nicht so negativ! | Don't think so negatively!
+ive | attractive | attraktiv | | Das Angebot ist sehr attraktiv. | The offer is very attractive.
+ive | effective | effektiv | | Die Methode ist sehr effektiv. | The method is very effective.
+ive | intensive | intensiv | | Ich mache einen intensiven Deutschkurs. | I am doing an intensive German course.
+ive | exclusive | exklusiv | | Das Hotel ist sehr exklusiv. | The hotel is very exclusive.
+ive | massive | massiv | | Es gibt massive Probleme. | There are massive problems.
+ive | naive | naiv | | Sei nicht so naiv! | Don't be so naive!
+ive | objective | objektiv | | Bleib bitte objektiv. | Please stay objective.
+ive | subjective | subjektiv | | Das ist nur meine subjektive Meinung. | That is just my subjective opinion.
+ive | aggressive | aggressiv | | Der Hund ist nicht aggressiv. | The dog is not aggressive.
+ive | relative | relativ | | Der Test war relativ einfach. | The test was relatively easy.
+ive | interactive | interaktiv | | Der Unterricht ist sehr interaktiv. | The lessons are very interactive.
+ive | expensive | teuer | | München ist sehr teuer. | Munich is very expensive.
+ive | alternative | alternativ | | Gibt es einen alternativen Weg? | Is there an alternative route?
+ive | defensive | defensiv | | Die Mannschaft spielt sehr defensiv. | The team plays very defensively.
+ive | sportive | sportlich | sporty, athletic | Mein Bruder ist sehr sportlich. | My brother is very sporty.
+ive | intuitive | intuitiv | | Die App ist ganz intuitiv. | The app is completely intuitive.
+ive | primitive | primitiv | | Das war ein primitiver Witz. | That was a primitive joke.
+
+ous | nervous | nervös | | Vor der Prüfung bin ich nervös. | I am nervous before the exam.
+ous | religious | religiös | | Meine Großeltern sind sehr religiös. | My grandparents are very religious.
+ous | generous | großzügig | | Unser Chef ist sehr großzügig. | Our boss is very generous.
+ous | dangerous | gefährlich | | Die Straße ist im Winter gefährlich. | The road is dangerous in winter.
+ous | famous | berühmt | | Der Schauspieler ist sehr berühmt. | The actor is very famous.
+ous | delicious | lecker | | Der Kuchen ist richtig lecker. | The cake is really delicious.
+ous | curious | neugierig | | Kinder sind von Natur aus neugierig. | Children are naturally curious.
+ous | jealous | eifersüchtig | | Er ist schnell eifersüchtig. | He gets jealous quickly.
+ous | luxurious | luxuriös | | Das Hotelzimmer ist luxuriös. | The hotel room is luxurious.
+ous | mysterious | mysteriös | | Die Geschichte ist sehr mysteriös. | The story is very mysterious.
+ous | ambitious | ehrgeizig | | Sie ist sehr ehrgeizig im Job. | She is very ambitious at work.
+ous | anxious | ängstlich | | Der Hund ist ängstlich. | The dog is anxious.
+ous | various | verschieden | | Es gibt verschiedene Möglichkeiten. | There are various possibilities.
+
+ent_ant | intelligent | intelligent | | Delfine sind sehr intelligent. | Dolphins are very intelligent.
+ent_ant | elegant | elegant | | Sie trägt ein elegantes Kleid. | She is wearing an elegant dress.
+ent_ant | interesting | interessant | | Das Buch ist sehr interessant. | The book is very interesting.
+ent_ant | important | wichtig | | Das ist mir sehr wichtig. | That is very important to me.
+ent_ant | relevant | relevant | | Diese Information ist nicht relevant. | This information is not relevant.
+ent_ant | tolerant | tolerant | | Meine Eltern sind sehr tolerant. | My parents are very tolerant.
+ent_ant | arrogant | arrogant | | Der neue Kollege ist etwas arrogant. | The new colleague is a bit arrogant.
+ent_ant | transparent | transparent | | Die Preise sind transparent. | The prices are transparent.
+ent_ant | competent | kompetent | | Die Ärztin ist sehr kompetent. | The doctor is very competent.
+ent_ant | consistent | konsequent | | Bei der Erziehung muss man konsequent sein. | You have to be consistent in raising children.
+ent_ant | different | anders | | Heute ist alles anders. | Today everything is different.
+ent_ant | excellent | exzellent | | Das Essen war exzellent. | The food was excellent.
+ent_ant | efficient | effizient | | Die neue Maschine arbeitet effizient. | The new machine works efficiently.
+ent_ant | patient | geduldig | | Sei bitte geduldig mit mir. | Please be patient with me.
+ent_ant | present | anwesend | | Alle Schüler sind heute anwesend. | All pupils are present today.
+ent_ant | permanent | permanent | | Das Handy klingelt permanent. | The phone rings permanently.
+ent_ant | independent | unabhängig | | Sie ist finanziell unabhängig. | She is financially independent.
+ent_ant | constant | konstant | | Die Temperatur bleibt konstant. | The temperature stays constant.
+ent_ant | dominant | dominant | | Er ist im Team sehr dominant. | He is very dominant in the team.
+ent_ant | brilliant | brillant | | Das war eine brillante Idee. | That was a brilliant idea.
+ent_ant | pleasant | angenehm | | Das Wetter ist heute angenehm. | The weather is pleasant today.
+ent_ant | urgent | dringend | | Ich brauche dringend Hilfe. | I urgently need help.
+
+ary | necessary | notwendig | | Ist das wirklich notwendig? | Is that really necessary?
+ary | military | militärisch | | Das Gebiet ist militärisch gesperrt. | The area is closed by the military.
+ary | secondary | sekundär | | Das ist nur ein sekundäres Problem. | That is only a secondary problem.
+ary | primary | primär | | Unser primäres Ziel ist Sicherheit. | Our primary goal is safety.
+ary | ordinary | gewöhnlich | | Es war ein ganz gewöhnlicher Tag. | It was a completely ordinary day.
+ary | temporary | vorübergehend | | Das Geschäft ist vorübergehend geschlossen. | The shop is temporarily closed.
+ary | elementary | elementar | | Wasser ist elementar für das Leben. | Water is elementary for life.
+ary | voluntary | freiwillig | | Die Teilnahme ist freiwillig. | Participation is voluntary.
+ary | legendary | legendär | | Das Konzert war legendär. | The concert was legendary.
+ary | sanitary | sanitär | | Die sanitären Anlagen sind sauber. | The sanitary facilities are clean.
+ary | humanitarian | humanitär | | Die Region braucht humanitäre Hilfe. | The region needs humanitarian aid.
+ary | complementary | komplementär | | Die zwei Farben sind komplementär. | The two colours are complementary.
+
+th_d | think | denken | | Ich denke oft an dich. | I often think of you.
+th_d | thank | danken | | Ich danke dir für deine Hilfe. | I thank you for your help.
+th_d | thing | das Ding | | Was ist das für ein Ding? | What kind of thing is that?
+th_d | thick | dick | | Das Buch ist sehr dick. | The book is very thick.
+th_d | thin | dünn | | Die Wände sind sehr dünn. | The walls are very thin.
+th_d | thousand | tausend | | Das Auto kostet zehntausend Euro. | The car costs ten thousand euros.
+th_d | three | drei | | Ich habe drei Geschwister. | I have three siblings.
+th_d | thirst | der Durst | | Nach dem Sport habe ich großen Durst. | After sports I am very thirsty.
+th_d | through | durch | | Wir fahren durch den Tunnel. | We drive through the tunnel.
+th_d | thunder | der Donner | | Nach dem Blitz kommt der Donner. | After the lightning comes the thunder.
+th_d | thorn | der Dorn | | Die Rose hat viele Dornen. | The rose has many thorns.
+th_d | that | dass | | Ich weiß, dass du recht hast. | I know that you are right.
+th_d | bath | das Bad | | Das Bad ist gleich links. | The bathroom is right on the left.
+th_d | earth | die Erde | | Die Erde dreht sich um die Sonne. | The Earth turns around the sun.
+th_d | feather | die Feder | | Das Kissen ist voller Federn. | The pillow is full of feathers.
+th_d | brother | der Bruder | | Mein Bruder wohnt in Hamburg. | My brother lives in Hamburg.
+th_d | there | da | | Da drüben ist der Bahnhof. | The station is over there.
+th_d | thief | der Dieb | | Der Dieb hat mein Fahrrad gestohlen. | The thief stole my bike.
+th_d | threaten | drohen | | Der Chef droht mit Kündigung. | The boss threatens to fire him.
+th_d | path | der Pfad | | Der Pfad führt durch den Wald. | The path leads through the forest.
+
+p_f | ship | das Schiff | | Das Schiff fährt nach Norwegen. | The ship is going to Norway.
+p_f | help | helfen | | Kannst du mir bitte helfen? | Can you please help me?
+p_f | apple | der Apfel | | Jeden Tag esse ich einen Apfel. | I eat an apple every day.
+p_f | pepper | der Pfeffer | | Gib mir bitte Salz und Pfeffer. | Please pass me the salt and pepper.
+p_f | pipe | die Pfeife | | Mein Opa raucht Pfeife. | My grandpa smokes a pipe.
+p_f | plant | die Pflanze | | Die Pflanze braucht mehr Wasser. | The plant needs more water.
+p_f | pound | das Pfund | | Ein Pfund Tomaten, bitte. | A pound of tomatoes, please.
+p_f | path | der Pfad | | Wir folgen dem Pfad zum See. | We follow the path to the lake.
+p_f | sleep | schlafen | | Ich schlafe am Wochenende lange. | I sleep in at the weekend.
+p_f | deep | tief | | Der See ist sehr tief. | The lake is very deep.
+p_f | open | offen | | Der Laden ist bis acht offen. | The shop is open until eight.
+p_f | hope | hoffen | | Ich hoffe, du kommst morgen. | I hope you're coming tomorrow.
+p_f | ape | der Affe | | Im Zoo sehen wir einen Affen. | We see an ape at the zoo.
+p_f | pan | die Pfanne | | Das Ei brät in der Pfanne. | The egg is frying in the pan.
+p_f | penny | der Pfennig | | Früher kostete das ein paar Pfennig. | That used to cost a few pennies.
+p_f | sharp | scharf | | Das Messer ist sehr scharf. | The knife is very sharp.
+p_f | grip | greifen | | Er greift nach der Tasse. | He grips the cup.
+p_f | ripe | reif | | Die Bananen sind noch nicht reif. | The bananas aren't ripe yet.
+p_f | carp | der Karpfen | | An Weihnachten gibt es Karpfen. | At Christmas we have carp.
+p_f | copper | das Kupfer | | Das Kabel ist aus Kupfer. | The cable is made of copper.
+p_f | plum | die Pflaume | | Die Pflaumen sind süß. | The plums are sweet.
+p_f | paw | die Pfote | | Der Hund gibt mir die Pfote. | The dog gives me its paw.
+p_f | weapon | die Waffe | | Die Polizei fand eine Waffe. | The police found a weapon.
+
+t_z | ten | zehn | | Der Zug kommt in zehn Minuten. | The train is coming in ten minutes.
+t_z | two | zwei | | Ich hätte gern zwei Kaffee. | I'd like two coffees.
+t_z | water | das Wasser | | Ein Glas Wasser, bitte. | A glass of water, please.
+t_z | time | die Zeit | | Hast du heute Zeit? | Do you have time today?
+t_z | tongue | die Zunge | | Ich habe mir auf die Zunge gebissen. | I bit my tongue.
+t_z | to | zu | | Ich gehe zu meiner Freundin. | I am going to my friend's.
+t_z | tooth | der Zahn | | Mein Zahn tut weh. | My tooth hurts.
+t_z | heart | das Herz | | Sie hat ein großes Herz. | She has a big heart.
+t_z | salt | das Salz | | Die Suppe braucht mehr Salz. | The soup needs more salt.
+t_z | cat | die Katze | | Unsere Katze schläft den ganzen Tag. | Our cat sleeps all day.
+t_z | better | besser | | Heute geht es mir besser. | I am feeling better today.
+t_z | eat | essen | | Was essen wir heute Abend? | What are we eating tonight?
+t_z | street | die Straße | | Wir wohnen in einer ruhigen Straße. | We live on a quiet street.
+t_z | white | weiß | | Die Wände sind weiß. | The walls are white.
+t_z | foot | der Fuß | | Mein Fuß tut weh. | My foot hurts.
+t_z | sit | sitzen | | Wir sitzen im Garten. | We are sitting in the garden.
+t_z | net | das Netz | | Im Zug habe ich kein Netz. | I have no network on the train.
+t_z | let | lassen | | Lass mich in Ruhe! | Leave me alone!
+t_z | that | das | | Das ist mein Auto. | That is my car.
+t_z | what | was | | Was machst du am Wochenende? | What are you doing at the weekend?
+t_z | tin | das Zinn | | Der alte Teller ist aus Zinn. | The old plate is made of tin.
+t_z | tide | die Gezeiten | | Die Gezeiten ändern den Wasserstand. | The tides change the water level.
+t_z | out | aus | | Er geht aus dem Haus. | He goes out of the house.
+t_z | tame | zahm | | Das Pferd ist ganz zahm. | The horse is completely tame.
+
+d_t | day | der Tag | | Einen schönen Tag noch! | Have a nice day!
+d_t | drink | trinken | | Ich trinke morgens Tee. | I drink tea in the morning.
+d_t | bed | das Bett | | Ich gehe früh ins Bett. | I go to bed early.
+d_t | door | die Tür | | Die Tür ist offen. | The door is open.
+d_t | dream | träumen | | Ich träume von einem Haus am Meer. | I dream of a house by the sea.
+d_t | dead | tot | | Die Pflanze ist leider tot. | Sadly the plant is dead.
+d_t | daughter | die Tochter | | Meine Tochter geht in die Schule. | My daughter goes to school.
+d_t | dance | tanzen | | Wollen wir tanzen? | Shall we dance?
+d_t | deep | tief | | Atme tief ein. | Breathe in deeply.
+d_t | dear | teuer | expensive (dear) | Das Essen hier ist sehr teuer. | The food here is very expensive.
+d_t | dove | die Taube | | Auf dem Platz sind viele Tauben. | There are lots of doves on the square.
+d_t | deed | die Tat | | Das war eine gute Tat. | That was a good deed.
+d_t | drop | der Tropfen | | Noch ein Tropfen Milch, bitte. | One more drop of milk, please.
+d_t | middle | die Mitte | | Der Tisch steht in der Mitte. | The table is in the middle.
+d_t | word | das Wort | | Wie heißt das Wort auf Deutsch? | What is the word in German?
+d_t | bread | das Brot | | Wir kaufen frisches Brot. | We buy fresh bread.
+d_t | blood | das Blut | | Er spendet Blut. | He donates blood.
+d_t | good | gut | | Das Essen ist gut. | The food is good.
+d_t | red | rot | | Die Ampel ist rot. | The traffic light is red.
+d_t | God | der Gott | | Gott sei Dank! | Thank God!
+d_t | wide | weit | far | Der Weg ist sehr weit. | The way is very far.
+d_t | ride | reiten | ride (a horse) | Meine Schwester reitet gern. | My sister likes riding.
+d_t | under | unter | | Die Katze liegt unter dem Tisch. | The cat is lying under the table.
+d_t | dough | der Teig | | Der Teig muss eine Stunde ruhen. | The dough has to rest for an hour.
+
+gh_ch | night | die Nacht | | Gute Nacht und schlaf gut! | Good night and sleep well!
+gh_ch | light | das Licht | | Mach bitte das Licht aus. | Please turn off the light.
+gh_ch | laugh | lachen | | Wir haben viel gelacht. | We laughed a lot.
+gh_ch | eight | acht | | Der Unterricht beginnt um acht. | The lesson starts at eight.
+gh_ch | right | recht | right (correct) | Du hast recht. | You are right.
+gh_ch | high | hoch | | Der Berg ist sehr hoch. | The mountain is very high.
+gh_ch | through | durch | | Ich gehe durch den Park. | I walk through the park.
+gh_ch | daughter | die Tochter | | Ihre Tochter studiert Medizin. | Her daughter studies medicine.
+gh_ch | brought | gebracht | | Er hat Blumen gebracht. | He brought flowers.
+gh_ch | thought | gedacht | | Das habe ich mir gedacht. | That's what I thought.
+gh_ch | might | die Macht | power | Geld bedeutet oft Macht. | Money often means power.
+gh_ch | weight | das Gewicht | | Mein Gewicht ist stabil. | My weight is stable.
+gh_ch | sight | die Sicht | view | Heute ist die Sicht sehr gut. | The view is very good today.
+gh_ch | fright | die Furcht | fear | Er hat keine Furcht. | He has no fear.
+gh_ch | slaughter | schlachten | | Der Bauer schlachtet ein Schwein. | The farmer slaughters a pig.
+gh_ch | bright | hell | | Das Zimmer ist sehr hell. | The room is very bright.
+
+v_b | have | haben | | Wir haben einen Hund. | We have a dog.
+v_b | give | geben | | Kannst du mir das Salz geben? | Can you give me the salt?
+v_b | seven | sieben | | Ich stehe um sieben auf. | I get up at seven.
+v_b | live | leben | | Wir leben seit zwei Jahren hier. | We have been living here for two years.
+v_b | love | lieben | | Ich liebe meine Familie. | I love my family.
+v_b | over | über | | Das Flugzeug fliegt über die Stadt. | The plane flies over the city.
+v_b | dove | die Taube | | Eine weiße Taube sitzt auf dem Dach. | A white dove sits on the roof.
+v_b | even | eben | flat, just | Der Weg ist ganz eben. | The path is completely even.
+v_b | sieve | das Sieb | | Gieß die Nudeln durch das Sieb. | Pour the pasta through the sieve.
+v_b | shove | schieben | push | Wir schieben das Auto an. | We push-start the car.
+v_b | starve | sterben | die | Die Pflanzen sterben ohne Wasser. | The plants die without water.
+v_b | grave | das Grab | | Wir besuchen das Grab der Oma. | We visit grandma's grave.
+v_b | silver | das Silber | | Die Kette ist aus Silber. | The necklace is made of silver.
+v_b | navel | der Nabel | | Das Baby hat einen kleinen Nabel. | The baby has a small navel.
+v_b | raven | der Rabe | | Ein schwarzer Rabe sitzt im Baum. | A black raven sits in the tree.
+
+same | hotel | das Hotel | | Unser Hotel liegt direkt am Strand. | Our hotel is right on the beach.
+same | problem | das Problem | | Kein Problem, ich helfe dir. | No problem, I'll help you.
+same | name | der Name | | Wie ist Ihr Name? | What is your name?
+same | hand | die Hand | | Gib mir deine Hand. | Give me your hand.
+same | arm | der Arm | | Mein Arm tut weh. | My arm hurts.
+same | finger | der Finger | | Ich habe mir den Finger verletzt. | I hurt my finger.
+same | warm | warm | | Heute ist es schön warm. | It's nicely warm today.
+same | park | der Park | | Wir gehen im Park spazieren. | We go for a walk in the park.
+same | bus | der Bus | | Der Bus hat Verspätung. | The bus is late.
+same | taxi | das Taxi | | Wir nehmen ein Taxi zum Flughafen. | We'll take a taxi to the airport.
+same | radio | das Radio | | Im Auto höre ich Radio. | I listen to the radio in the car.
+same | film | der Film | | Der Film war spannend. | The film was exciting.
+same | team | das Team | | Unser Team ist sehr gut. | Our team is very good.
+same | job | der Job | | Ich suche einen neuen Job. | I am looking for a new job.
+same | test | der Test | | Morgen schreiben wir einen Test. | Tomorrow we're writing a test.
+same | sport | der Sport | | Sport macht mir Spaß. | I enjoy sport.
+same | wind | der Wind | | Heute ist starker Wind. | There is a strong wind today.
+same | gold | das Gold | | Der Ring ist aus Gold. | The ring is made of gold.
+same | butter | die Butter | | Ich esse Brot mit Butter. | I eat bread with butter.
+same | ball | der Ball | | Die Kinder spielen mit dem Ball. | The children are playing with the ball.
+same | bank | die Bank | | Ich muss zur Bank gehen. | I have to go to the bank.
+same | idea | die Idee | | Das ist eine gute Idee. | That's a good idea.
+same | internet | das Internet | | Das Internet ist heute langsam. | The internet is slow today.
+same | stress | der Stress | | Im Job habe ich viel Stress. | I have a lot of stress at work.
+same | baby | das Baby | | Das Baby schläft. | The baby is sleeping.
+same | pizza | die Pizza | | Wir bestellen eine Pizza. | We're ordering a pizza.
+same | tunnel | der Tunnel | | Der Zug fährt durch einen Tunnel. | The train goes through a tunnel.
+same | alarm | der Alarm | | Der Alarm ging um sechs los. | The alarm went off at six.
+same | museum | das Museum | | Am Sonntag besuchen wir ein Museum. | On Sunday we visit a museum.
+same | lift | der Lift | | Der Lift ist leider kaputt. | Unfortunately the lift is broken.
+same | minute | die Minute | | Warte bitte eine Minute. | Please wait a minute.
+same | sofa | das Sofa | | Wir sitzen auf dem Sofa. | We're sitting on the sofa.
+same | ring | der Ring | | Er schenkt ihr einen Ring. | He gives her a ring.
+same | tennis | das Tennis | | Am Samstag spiele ich Tennis. | I play tennis on Saturday.
+same | Euro | der Euro | | Das kostet fünf Euro. | That costs five euros.
+same | August | der August | | Im August haben wir Urlaub. | We're on holiday in August.
+same | September | der September | | Die Schule beginnt im September. | School starts in September.
+same | blind | blind | | Der Mann ist blind. | The man is blind.
+same | wild | wild | | Die Kinder sind heute sehr wild. | The children are very wild today.
+same | modern | modern | | Die Küche ist sehr modern. | The kitchen is very modern.
+
+near | coffee | der Kaffee | | Möchtest du einen Kaffee? | Would you like a coffee?
+near | tea | der Tee | | Ich trinke abends gern Tee. | I like drinking tea in the evening.
+near | house | das Haus | | Das Haus hat einen Garten. | The house has a garden.
+near | garden | der Garten | | Im Garten wachsen Tomaten. | Tomatoes grow in the garden.
+near | music | die Musik | | Die Musik ist zu laut. | The music is too loud.
+near | doctor | der Doktor | | Der Doktor untersucht das Kind. | The doctor examines the child.
+near | photo | das Foto | | Kannst du ein Foto von uns machen? | Can you take a photo of us?
+near | telephone | das Telefon | | Das Telefon klingelt. | The phone is ringing.
+near | family | die Familie | | Meine Familie kommt zu Besuch. | My family is coming to visit.
+near | friend | der Freund | | Mein Freund wohnt in Köln. | My friend lives in Cologne.
+near | mother | die Mutter | | Meine Mutter kocht sehr gut. | My mother cooks very well.
+near | father | der Vater | | Mein Vater arbeitet als Ingenieur. | My father works as an engineer.
+near | brother | der Bruder | | Mein Bruder ist älter als ich. | My brother is older than me.
+near | sister | die Schwester | | Meine Schwester studiert in Berlin. | My sister studies in Berlin.
+near | water | das Wasser | | Das Wasser ist kalt. | The water is cold.
+near | milk | die Milch | | Ich trinke Kaffee mit Milch. | I drink coffee with milk.
+near | bread | das Brot | | Das Brot ist frisch. | The bread is fresh.
+near | salad | der Salat | | Zum Essen gibt es Salat. | There's salad with the meal.
+near | chocolate | die Schokolade | | Ich esse zu viel Schokolade. | I eat too much chocolate.
+near | banana | die Banane | | Die Banane ist schon braun. | The banana is already brown.
+near | tomato | die Tomate | | Die Tomaten sind rot und reif. | The tomatoes are red and ripe.
+near | potato | die Kartoffel | | Heute gibt es Kartoffeln mit Gemüse. | Today there are potatoes with vegetables.
+near | soup | die Suppe | | Die Suppe ist sehr heiß. | The soup is very hot.
+near | cheese | der Käse | | Ich esse gern Käse. | I like eating cheese.
+near | wine | der Wein | | Ein Glas Wein, bitte. | A glass of wine, please.
+near | beer | das Bier | | Er trinkt ein Bier. | He is drinking a beer.
+near | glass | das Glas | | Das Glas ist leer. | The glass is empty.
+near | school | die Schule | | Die Schule beginnt um acht. | School starts at eight.
+near | class | die Klasse | | Unsere Klasse hat zwanzig Schüler. | Our class has twenty pupils.
+near | office | das Büro | | Ich bin bis fünf im Büro. | I'm in the office until five.
+near | ticket | das Ticket | | Hast du schon ein Ticket? | Do you already have a ticket?
+near | airport | der Flughafen | | Wir fahren früh zum Flughafen. | We're going to the airport early.
+near | station | der Bahnhof | | Der Bahnhof ist nicht weit. | The station isn't far.
+near | apartment | die Wohnung | | Die Wohnung hat drei Zimmer. | The apartment has three rooms.
+near | kitchen | die Küche | | Wir essen in der Küche. | We eat in the kitchen.
+near | summer | der Sommer | | Der Sommer war sehr heiß. | The summer was very hot.
+near | week | die Woche | | Nächste Woche habe ich frei. | Next week I'm off.
+near | month | der Monat | | Die Miete zahle ich jeden Monat. | I pay the rent every month.
+near | year | das Jahr | | Frohes neues Jahr! | Happy New Year!
+near | hour | die Stunde | | Der Film dauert zwei Stunden. | The film lasts two hours.
+near | number | die Nummer | | Wie ist deine Nummer? | What is your number?
+near | address | die Adresse | | Schreib mir deine Adresse auf. | Write down your address for me.
+near | email | die E-Mail | | Ich schreibe dir eine E-Mail. | I'll write you an email.
+near | shoe | der Schuh | | Meine Schuhe sind nass. | My shoes are wet.
+near | jacket | die Jacke | | Nimm eine Jacke mit! | Take a jacket with you!
+near | hair | das Haar | | Sie hat lange Haare. | She has long hair.
+near | nose | die Nase | | Meine Nase läuft. | My nose is running.
+near | knee | das Knie | | Mein Knie tut beim Laufen weh. | My knee hurts when I run.
+near | shoulder | die Schulter | | Ich habe Schmerzen in der Schulter. | I have pain in my shoulder.
+near | sun | die Sonne | | Die Sonne scheint. | The sun is shining.
+near | storm | der Sturm | | Der Sturm war sehr stark. | The storm was very strong.
+near | ice | das Eis | ice, ice cream | Im Sommer essen wir viel Eis. | In summer we eat lots of ice cream.
+near | snow | der Schnee | | Im Winter gibt es hier viel Schnee. | There's a lot of snow here in winter.
+near | weather | das Wetter | | Das Wetter ist heute schön. | The weather is nice today.
+near | free | frei | | Ist der Platz frei? | Is this seat free?
+near | new | neu | | Ich habe ein neues Handy. | I have a new phone.
+near | young | jung | | Meine Eltern sind noch jung. | My parents are still young.
+near | long | lang | | Die Reise war lang. | The journey was long.
+near | full | voll | | Der Bus ist ganz voll. | The bus is completely full.
+near | cold | kalt | | Draußen ist es kalt. | It's cold outside.
+near | hard | hart | | Das Brot ist hart. | The bread is hard.
+near | old | alt | | Das Haus ist sehr alt. | The house is very old.
+near | come | kommen | | Kommst du morgen mit? | Are you coming along tomorrow?
+near | find | finden | | Ich kann meinen Schlüssel nicht finden. | I can't find my key.
+near | bring | bringen | | Bring bitte Brot mit. | Please bring some bread.
+near | begin | beginnen | | Der Kurs beginnt im Mai. | The course begins in May.
+near | swim | schwimmen | | Im Sommer schwimmen wir im See. | In summer we swim in the lake.
+near | sing | singen | | Wir singen ein Lied. | We sing a song.
+near | hear | hören | | Hörst du die Musik? | Do you hear the music?
+near | learn | lernen | | Ich lerne jeden Tag Deutsch. | I learn German every day.
+near | wash | waschen | | Ich wasche das Auto. | I'm washing the car.
+near | send | senden | | Ich sende dir die Datei. | I'll send you the file.
+near | fall | fallen | | Pass auf, nicht fallen! | Careful, don't fall!
+near | kiss | küssen | | Sie küsst ihr Baby. | She kisses her baby.
+near | cook | kochen | | Heute koche ich Nudeln. | Today I'm cooking pasta.
+near | marriage | die Heirat | | Die Heirat ist im Juni. | The wedding is in June.
+
+tech | computer | der Computer | | Der Computer ist neu. | The computer is new.
+tech | laptop | der Laptop | | Ich arbeite am Laptop. | I work on the laptop.
+tech | smartphone | das Smartphone | | Mein Smartphone ist kaputt. | My smartphone is broken.
+tech | app | die App | | Lade dir die App herunter. | Download the app.
+tech | software | die Software | | Die Software braucht ein Update. | The software needs an update.
+tech | update | das Update | | Das Update dauert zehn Minuten. | The update takes ten minutes.
+tech | online | online | | Ich kaufe viel online. | I buy a lot online.
+tech | download | der Download | | Der Download ist fertig. | The download is finished.
+tech | password | das Passwort | | Ich habe mein Passwort vergessen. | I forgot my password.
+tech | screen | der Bildschirm | | Der Bildschirm ist zu dunkel. | The screen is too dark.
+tech | keyboard | die Tastatur | | Die Tastatur ist deutsch. | The keyboard is German.
+tech | mouse | die Maus | | Die Maus funktioniert nicht. | The mouse doesn't work.
+tech | file | die Datei | | Speicher bitte die Datei. | Please save the file.
+tech | website | die Webseite | | Die Webseite ist sehr übersichtlich. | The website is very clear.
+tech | battery | der Akku | | Mein Akku ist fast leer. | My battery is almost empty.
+tech | charger | das Ladegerät | | Hast du ein Ladegerät für mich? | Do you have a charger for me?
+tech | video | das Video | | Hast du das Video gesehen? | Have you seen the video?
+tech | camera | die Kamera | | Die Kamera macht tolle Fotos. | The camera takes great photos.
+tech | robot | der Roboter | | Der Roboter putzt den Boden. | The robot cleans the floor.
+tech | energy | die Energie | | Solarenergie wird immer billiger. | Solar energy is getting cheaper and cheaper.
+tech | digitalisation | die Digitalisierung | | Die Digitalisierung verändert die Arbeit. | Digitalisation is changing work.
+tech | data | die Daten | | Die Daten sind sicher gespeichert. | The data is stored safely.
+tech | network | das Netzwerk | | Das Netzwerk ist gerade langsam. | The network is slow right now.
+tech | printer | der Drucker | | Der Drucker druckt in Farbe. | The printer prints in colour.
+tech | link | der Link | | Ich schicke dir den Link. | I'll send you the link.
+tech | chat | der Chat | | Wir schreiben im Chat. | We're writing in the chat.
+tech | account | das Konto | | Ich habe ein neues Konto erstellt. | I created a new account.
+tech | streaming | das Streaming | | Streaming ist billiger als Kino. | Streaming is cheaper than the cinema.
+tech | microwave | die Mikrowelle | | Ich mache das Essen in der Mikrowelle warm. | I heat the food in the microwave.
+tech | navigation | das Navi | satnav | Das Navi zeigt den Weg. | The satnav shows the way.
+
+prefix_un | unclear | unklar | | Mir ist das noch unklar. | That is still unclear to me.
+prefix_un | impossible | unmöglich | | Das ist unmöglich! | That's impossible!
+prefix_un | unhappy | unglücklich | | Er ist mit dem Job unglücklich. | He is unhappy with the job.
+prefix_un | unfriendly | unfreundlich | | Der Kellner war unfreundlich. | The waiter was unfriendly.
+prefix_un | unknown | unbekannt | | Der Täter ist noch unbekannt. | The culprit is still unknown.
+prefix_un | uncomfortable | unbequem | | Die Stühle sind unbequem. | The chairs are uncomfortable.
+prefix_un | unimportant | unwichtig | | Das ist jetzt unwichtig. | That's unimportant now.
+prefix_un | unfair | unfair | | Das ist total unfair! | That's totally unfair!
+prefix_un | independent | unabhängig | | Er möchte unabhängig sein. | He wants to be independent.
+prefix_un | unusual | ungewöhnlich | | Das ist ein ungewöhnlicher Name. | That is an unusual name.
+prefix_un | unhealthy | ungesund | | Fast Food ist ungesund. | Fast food is unhealthy.
+prefix_un | impatient | ungeduldig | impatient | Sei nicht so ungeduldig! | Don't be so impatient!
+prefix_un | unbelievable | unglaublich | | Das ist unglaublich! | That's unbelievable!
+prefix_un | uncertain | unsicher | | Ich bin mir noch unsicher. | I'm still uncertain.
+prefix_un | unpleasant | unangenehm | | Die Situation war unangenehm. | The situation was unpleasant.
+prefix_un | inexpensive | preiswert | | Das Restaurant ist preiswert. | The restaurant is inexpensive.
+prefix_un | accident | der Unfall | | Auf der Autobahn gab es einen Unfall. | There was an accident on the motorway.
+prefix_un | unemployed | arbeitslos | | Er ist seit Mai arbeitslos. | He has been unemployed since May.
+prefix_un | inaccurate | ungenau | | Die Uhr ist ungenau. | The clock is inaccurate.
+prefix_un | untidy | unordentlich | | Sein Zimmer ist unordentlich. | His room is untidy.
+prefix_un | unlimited | unbegrenzt | | Der Tarif hat unbegrenzte Daten. | The plan has unlimited data.
+prefix_un | unrest | die Unruhe | unrest | In der Stadt herrscht Unruhe. | There is unrest in the city.
+
+prefix_be | answer (a question) | beantworten | | Bitte beantworten Sie alle Fragen. | Please answer all the questions.
+prefix_be | visit | besuchen | | Am Sonntag besuchen wir Oma. | On Sunday we visit grandma.
+prefix_be | pay | bezahlen | | Kann ich mit Karte bezahlen? | Can I pay by card?
+prefix_be | begin | beginnen | | Der Film beginnt um acht. | The film begins at eight.
+prefix_be | describe | beschreiben | | Kannst du den Mann beschreiben? | Can you describe the man?
+prefix_be | order | bestellen | | Ich bestelle eine Pizza. | I'm ordering a pizza.
+prefix_be | receive | bekommen | | Ich habe deinen Brief bekommen. | I received your letter.
+prefix_be | grasp | begreifen | grasp | Ich begreife das nicht. | I don't grasp that.
+prefix_be | confirm | bestätigen | | Bitte bestätigen Sie den Termin. | Please confirm the appointment.
+prefix_be | observe | beobachten | | Die Polizei beobachtet das Haus. | The police are observing the house.
+prefix_be | advise | beraten | | Die Verkäuferin berät mich. | The saleswoman advises me.
+prefix_be | report | berichten | | Die Zeitung berichtet über den Unfall. | The newspaper reports on the accident.
+prefix_be | evaluate | bewerten | | Bitte bewerten Sie unseren Service. | Please rate our service.
+prefix_be | apply | bewerben | | Ich bewerbe mich um die Stelle. | I'm applying for the job.
+prefix_be | protect | beschützen | | Der Hund beschützt das Haus. | The dog protects the house.
+prefix_be | treat | behandeln | | Der Arzt behandelt den Patienten. | The doctor treats the patient.
+prefix_be | keep | behalten | | Du kannst das Buch behalten. | You can keep the book.
+prefix_be | claim | behaupten | | Er behauptet, er war krank. | He claims he was ill.
+prefix_be | decide | beschließen | | Wir haben beschlossen umzuziehen. | We've decided to move.
+prefix_be | belong | gehören | | Das Fahrrad gehört mir. | The bike belongs to me.
+prefix_be | busy | beschäftigt | | Ich bin gerade sehr beschäftigt. | I'm very busy right now.
+prefix_be | famous | bekannt | known, famous | Der Sänger ist sehr bekannt. | The singer is very famous.
+prefix_be | comfortable | bequem | | Die Schuhe sind bequem. | The shoes are comfortable.
+prefix_be | concern | betreffen | | Das betrifft uns alle. | That concerns all of us.
+prefix_be | condition | die Bedingung | | Unter einer Bedingung: du hilfst mir. | On one condition: you help me.
+prefix_be | meaning | die Bedeutung | | Was ist die Bedeutung dieses Wortes? | What is the meaning of this word?
+prefix_be | job, profession | der Beruf | | Mein Beruf macht mir Spaß. | I enjoy my job.
+prefix_be | example | das Beispiel | | Kannst du ein Beispiel geben? | Can you give an example?
+
+prefix_ver | sell | verkaufen | | Wir verkaufen unser altes Auto. | We're selling our old car.
+prefix_ver | oversleep | verschlafen | | Heute habe ich verschlafen. | I overslept today.
+prefix_ver | use up | verbrauchen | | Das Auto verbraucht wenig Benzin. | The car uses little petrol.
+prefix_ver | understand | verstehen | | Ich verstehe die Frage nicht. | I don't understand the question.
+prefix_ver | forget | vergessen | | Ich habe meinen Schlüssel vergessen. | I forgot my key.
+prefix_ver | lose | verlieren | | Ich habe mein Handy verloren. | I lost my phone.
+prefix_ver | earn | verdienen | | Er verdient gut. | He earns well.
+prefix_ver | compare | vergleichen | | Vergleich mal die Preise! | Compare the prices!
+prefix_ver | leave | verlassen | | Er verlässt um sieben das Haus. | He leaves the house at seven.
+prefix_ver | improve | verbessern | | Ich will mein Deutsch verbessern. | I want to improve my German.
+prefix_ver | rent out | vermieten | | Sie vermietet ein Zimmer. | She rents out a room.
+prefix_ver | miss (a person) | vermissen | | Ich vermisse dich. | I miss you.
+prefix_ver | try | versuchen | | Versuch es noch einmal! | Try again!
+prefix_ver | promise | versprechen | | Ich verspreche, ich komme pünktlich. | I promise I'll come on time.
+prefix_ver | spend (time) | verbringen | | Wir verbringen den Urlaub am Meer. | We spend the holiday by the sea.
+prefix_ver | hide | verstecken | | Die Kinder verstecken sich im Garten. | The children hide in the garden.
+prefix_ver | injure | verletzen | | Er hat sich beim Sport verletzt. | He got injured doing sports.
+prefix_ver | fall in love | verlieben | | Sie hat sich in ihn verliebt. | She fell in love with him.
+prefix_ver | late | verspätet | delayed | Der Zug ist verspätet. | The train is delayed.
+prefix_ver | married | verheiratet | | Sind Sie verheiratet? | Are you married?
+prefix_ver | different | verschieden | | Wir haben verschiedene Meinungen. | We have different opinions.
+prefix_ver | responsible | verantwortlich | | Ich bin für das Projekt verantwortlich. | I'm responsible for the project.
+prefix_ver | traffic | der Verkehr | | Um acht ist viel Verkehr. | At eight there's a lot of traffic.
+prefix_ver | contract | der Vertrag | | Ich unterschreibe den Vertrag. | I'm signing the contract.
+prefix_ver | delay | die Verspätung | | Der Bus hat zehn Minuten Verspätung. | The bus is ten minutes late.
+prefix_ver | relationship | das Verhältnis | | Ich habe ein gutes Verhältnis zu meinen Eltern. | I have a good relationship with my parents.
+
+prefix_ent | remove | entfernen | | Bitte entfernen Sie das Etikett. | Please remove the label.
+prefix_ent | discover | entdecken | | Wir haben ein tolles Café entdeckt. | We discovered a great café.
+prefix_ent | decide | entscheiden | | Ich kann mich nicht entscheiden. | I can't decide.
+prefix_ent | develop | entwickeln | | Die Firma entwickelt neue Produkte. | The company develops new products.
+prefix_ent | apologise | entschuldigen | | Entschuldigen Sie bitte! | Excuse me, please!
+prefix_ent | relax | entspannen | | Am Wochenende entspanne ich. | At the weekend I relax.
+prefix_ent | disappoint | enttäuschen | | Der Film hat mich enttäuscht. | The film disappointed me.
+prefix_ent | arise | entstehen | | Hier entsteht ein neues Haus. | A new house is being built here.
+prefix_ent | contain | enthalten | | Das Essen enthält Nüsse. | The food contains nuts.
+prefix_ent | dismiss | entlassen | | Die Firma entlässt hundert Mitarbeiter. | The company is dismissing a hundred employees.
+prefix_ent | escape | entkommen | | Der Dieb ist entkommen. | The thief escaped.
+prefix_ent | correspond | entsprechen | | Das entspricht nicht der Wahrheit. | That doesn't correspond to the truth.
+prefix_ent | distance | die Entfernung | | Die Entfernung ist zu groß. | The distance is too big.
+prefix_ent | decision | die Entscheidung | | Die Entscheidung fällt morgen. | The decision will be made tomorrow.
+prefix_ent | development | die Entwicklung | | Die Entwicklung dauert Jahre. | The development takes years.
+prefix_ent | relaxed | entspannt | | Im Urlaub bin ich ganz entspannt. | On holiday I'm completely relaxed.
+prefix_ent | decisive | entscheidend | | Das ist der entscheidende Moment. | That is the decisive moment.
+prefix_ent | along | entlang | | Wir gehen den Fluss entlang. | We walk along the river.
+prefix_ent | either | entweder | | Entweder heute oder morgen. | Either today or tomorrow.
+
+prefix_er | reach | erreichen | | Wir erreichen Berlin um acht. | We reach Berlin at eight.
+prefix_er | invent | erfinden | | Wer hat das Telefon erfunden? | Who invented the telephone?
+prefix_er | explain | erklären | | Kannst du mir das erklären? | Can you explain that to me?
+prefix_er | remember | erinnern | | Ich erinnere mich an den Urlaub. | I remember the holiday.
+prefix_er | tell | erzählen | | Erzähl mir von deiner Reise! | Tell me about your trip!
+prefix_er | allow | erlauben | | Rauchen ist hier nicht erlaubt. | Smoking isn't allowed here.
+prefix_er | experience | erleben | | Wir haben viel erlebt. | We experienced a lot.
+prefix_er | recognise | erkennen | | Ich habe dich nicht erkannt. | I didn't recognise you.
+prefix_er | catch a cold | erkälten | | Ich habe mich erkältet. | I've caught a cold.
+prefix_er | expect | erwarten | | Wir erwarten Besuch. | We're expecting visitors.
+prefix_er | receive | erhalten | | Sie erhalten die Ware morgen. | You'll receive the goods tomorrow.
+prefix_er | recover | erholen | | Im Urlaub erhole ich mich. | On holiday I recover.
+prefix_er | mention | erwähnen | | Er hat das Problem nicht erwähnt. | He didn't mention the problem.
+prefix_er | settle, take care of | erledigen | | Ich muss noch etwas erledigen. | I still have to take care of something.
+prefix_er | frighten | erschrecken | | Du hast mich erschreckt! | You frightened me!
+prefix_er | experience | die Erfahrung | | Das war eine gute Erfahrung. | That was a good experience.
+prefix_er | success | der Erfolg | | Viel Erfolg bei der Prüfung! | Good luck with the exam!
+prefix_er | result | das Ergebnis | | Das Ergebnis ist gut. | The result is good.
+prefix_er | cold | die Erkältung | | Ich habe eine Erkältung. | I have a cold.
+prefix_er | adult | der Erwachsene | | Der Eintritt für Erwachsene kostet zehn Euro. | Admission for adults costs ten euros.
+prefix_er | successful | erfolgreich | | Das Projekt war erfolgreich. | The project was successful.
+
+prefix_zer | destroy | zerstören | | Der Sturm hat das Dach zerstört. | The storm destroyed the roof.
+prefix_zer | break (into pieces) | zerbrechen | | Das Glas ist zerbrochen. | The glass broke.
+prefix_zer | tear up | zerreißen | | Er zerreißt den Brief. | He tears up the letter.
+prefix_zer | cut up | zerschneiden | | Sie zerschneidet das Papier. | She cuts up the paper.
+prefix_zer | crush | zerdrücken | | Zerdrück die Kartoffeln mit der Gabel. | Crush the potatoes with a fork.
+prefix_zer | fall apart | zerfallen | | Das alte Haus zerfällt langsam. | The old house is slowly falling apart.
+prefix_zer | melt | zergehen | | Die Schokolade zergeht im Mund. | The chocolate melts in your mouth.
+prefix_zer | crumple | zerknittert | crumpled | Dein Hemd ist zerknittert. | Your shirt is crumpled.
+prefix_zer | destruction | die Zerstörung | | Die Zerstörung der Natur ist schlimm. | The destruction of nature is terrible.
+prefix_zer | scattered | zerstreut | absent-minded | Mein Professor ist oft zerstreut. | My professor is often absent-minded.
+
+prefix_ge | building | das Gebäude | | Das Gebäude hat zehn Etagen. | The building has ten floors.
+prefix_ge | belong | gehören | | Wem gehört die Tasche? | Whose bag is this?
+prefix_ge | like, please | gefallen | | Das Kleid gefällt mir. | I like the dress.
+prefix_ge | birthday | der Geburtstag | | Alles Gute zum Geburtstag! | Happy birthday!
+prefix_ge | gift | das Geschenk | | Das Geschenk ist für dich. | The gift is for you.
+prefix_ge | shop, business | das Geschäft | | Das Geschäft öffnet um neun. | The shop opens at nine.
+prefix_ge | story, history | die Geschichte | | Erzähl mir eine Geschichte. | Tell me a story.
+prefix_ge | conversation | das Gespräch | | Wir hatten ein langes Gespräch. | We had a long conversation.
+prefix_ge | dish, meal | das Gericht | | Das Gericht ist sehr scharf. | The dish is very spicy.
+prefix_ge | vegetables | das Gemüse | | Ich esse viel Gemüse. | I eat a lot of vegetables.
+prefix_ge | drink | das Getränk | | Getränke sind im Preis enthalten. | Drinks are included in the price.
+prefix_ge | luggage | das Gepäck | | Mein Gepäck ist zu schwer. | My luggage is too heavy.
+prefix_ge | danger | die Gefahr | | Hier besteht Lebensgefahr. | There is danger to life here.
+prefix_ge | feeling | das Gefühl | | Ich habe ein gutes Gefühl. | I have a good feeling.
+prefix_ge | law | das Gesetz | | Das neue Gesetz gilt ab Januar. | The new law applies from January.
+prefix_ge | society | die Gesellschaft | | Wir leben in einer offenen Gesellschaft. | We live in an open society.
+prefix_ge | health | die Gesundheit | | Gesundheit ist das Wichtigste. | Health is the most important thing.
+prefix_ge | speed | die Geschwindigkeit | | Die Geschwindigkeit ist hier begrenzt. | The speed is limited here.
+prefix_ge | patience | die Geduld | | Hab bitte etwas Geduld. | Please have some patience.
+prefix_ge | healthy | gesund | | Obst ist gesund. | Fruit is healthy.
+prefix_ge | dangerous | gefährlich | | Der Weg ist gefährlich. | The path is dangerous.
+prefix_ge | comfortable, cosy | gemütlich | | Das Café ist sehr gemütlich. | The café is very cosy.
+prefix_ge | enjoy | genießen | | Ich genieße die Sonne. | I'm enjoying the sun.
+prefix_ge | happen | geschehen | | Was ist geschehen? | What happened?
+prefix_ge | exact | genau | | Das ist genau richtig. | That's exactly right.
+prefix_ge | enough | genug | | Ich habe genug gegessen. | I've eaten enough.
+prefix_ge | together | gemeinsam | | Wir kochen gemeinsam. | We cook together.
+
+prefix_miss | misunderstand | missverstehen | | Du hast mich missverstanden. | You misunderstood me.
+prefix_miss | misunderstanding | das Missverständnis | | Das war ein Missverständnis. | That was a misunderstanding.
+prefix_miss | abuse | der Missbrauch | | Der Missbrauch von Daten ist verboten. | The misuse of data is forbidden.
+prefix_miss | distrust | das Misstrauen | | Er hat großes Misstrauen. | He has great distrust.
+prefix_miss | failure | der Misserfolg | | Der Film war ein Misserfolg. | The film was a failure.
+prefix_miss | distrustful | misstrauisch | | Die Katze ist misstrauisch. | The cat is distrustful.
+prefix_miss | fail | misslingen | | Der Kuchen ist mir misslungen. | My cake didn't turn out well.
+prefix_miss | disapprove | missbilligen | | Die Eltern missbilligen seine Pläne. | His parents disapprove of his plans.
+prefix_miss | misuse | missbrauchen | | Er hat ihr Vertrauen missbraucht. | He abused her trust.
+prefix_miss | displeasure | der Missmut | bad mood | Sein Missmut war deutlich zu sehen. | His bad mood was clear to see.
+
+prefix_über | translate | übersetzen | | Kannst du den Text übersetzen? | Can you translate the text?
+prefix_über | convince | überzeugen | | Seine Argumente überzeugen mich. | His arguments convince me.
+prefix_über | surprise | überraschen | | Wir wollen sie überraschen. | We want to surprise her.
+prefix_über | check | überprüfen | | Bitte überprüfen Sie Ihre Daten. | Please check your details.
+prefix_über | consider | überlegen | | Ich muss mir das überlegen. | I have to think about it.
+prefix_über | transfer (money) | überweisen | | Ich überweise dir das Geld. | I'll transfer the money to you.
+prefix_über | take over | übernehmen | | Sie übernimmt die Leitung. | She takes over the management.
+prefix_über | spend the night | übernachten | | Wir übernachten im Hotel. | We spend the night in the hotel.
+prefix_über | survive | überleben | | Alle haben den Unfall überlebt. | Everyone survived the accident.
+prefix_über | exaggerate | übertreiben | | Jetzt übertreibst du! | Now you're exaggerating!
+prefix_über | overtime | die Überstunde | | Ich mache heute zwei Überstunden. | I'm doing two hours of overtime today.
+prefix_über | surprise | die Überraschung | | Das ist eine schöne Überraschung! | That's a nice surprise!
+prefix_über | translation | die Übersetzung | | Die Übersetzung ist sehr gut. | The translation is very good.
+prefix_über | transfer | die Überweisung | | Die Überweisung dauert einen Tag. | The transfer takes one day.
+prefix_über | everywhere | überall | | Überall liegt Schnee. | There's snow everywhere.
+prefix_über | at all | überhaupt | | Ich habe überhaupt keine Zeit. | I have no time at all.
+prefix_über | convinced | überzeugt | | Ich bin davon überzeugt. | I'm convinced of it.
+prefix_über | tired out | übermüdet | overtired | Das Kind ist völlig übermüdet. | The child is completely overtired.
+prefix_über | day after tomorrow | übermorgen | | Übermorgen fliege ich nach Rom. | The day after tomorrow I'm flying to Rome.
+prefix_über | crowded | überfüllt | overcrowded | Der Zug war total überfüllt. | The train was totally overcrowded.
+
+prefix_unter | support | unterstützen | | Meine Eltern unterstützen mich. | My parents support me.
+prefix_unter | interrupt | unterbrechen | | Bitte unterbrich mich nicht. | Please don't interrupt me.
+prefix_unter | sign | unterschreiben | | Bitte unterschreiben Sie hier. | Please sign here.
+prefix_unter | examine | untersuchen | | Der Arzt untersucht mich. | The doctor examines me.
+prefix_unter | teach | unterrichten | | Sie unterrichtet Deutsch. | She teaches German.
+prefix_unter | talk, chat | unterhalten | | Wir unterhalten uns über Fußball. | We're talking about football.
+prefix_unter | distinguish | unterscheiden | | Die Zwillinge kann ich nicht unterscheiden. | I can't tell the twins apart.
+prefix_unter | undertake | unternehmen | | Was unternehmen wir am Wochenende? | What shall we do at the weekend?
+prefix_unter | underestimate | unterschätzen | | Unterschätz ihn nicht! | Don't underestimate him!
+prefix_unter | difference | der Unterschied | | Es gibt einen großen Unterschied. | There's a big difference.
+prefix_unter | lesson, teaching | der Unterricht | | Der Unterricht beginnt um acht. | Lessons start at eight.
+prefix_unter | company | das Unternehmen | | Sie arbeitet für ein großes Unternehmen. | She works for a large company.
+prefix_unter | signature | die Unterschrift | | Hier fehlt Ihre Unterschrift. | Your signature is missing here.
+prefix_unter | support | die Unterstützung | | Danke für deine Unterstützung! | Thanks for your support!
+prefix_unter | examination | die Untersuchung | | Die Untersuchung dauert nicht lange. | The examination doesn't take long.
+prefix_unter | accommodation | die Unterkunft | | Wir suchen eine günstige Unterkunft. | We're looking for cheap accommodation.
+prefix_unter | documents | die Unterlagen | | Bringen Sie bitte alle Unterlagen mit. | Please bring all the documents.
+prefix_unter | conversation, entertainment | die Unterhaltung | | Danke für die nette Unterhaltung. | Thanks for the nice conversation.
+prefix_unter | underwear | die Unterwäsche | | Die Unterwäsche liegt im Schrank. | The underwear is in the wardrobe.
+prefix_unter | on the way | unterwegs | | Ich bin gerade unterwegs. | I'm on the way right now.
+prefix_unter | different | unterschiedlich | | Wir haben unterschiedliche Meinungen. | We have different opinions.
+
+prefix_vor | prepare | vorbereiten | | Ich bereite das Essen vor. | I'm preparing the food.
+prefix_vor | advantage | der Vorteil | | Das hat viele Vorteile. | That has many advantages.
+prefix_vor | introduce | vorstellen | | Darf ich mich vorstellen? | May I introduce myself?
+prefix_vor | suggest | vorschlagen | | Ich schlage einen Spaziergang vor. | I suggest a walk.
+prefix_vor | read aloud | vorlesen | | Papa liest eine Geschichte vor. | Dad reads a story aloud.
+prefix_vor | intend | vorhaben | plan | Was hast du heute vor? | What are you planning today?
+prefix_vor | happen | vorkommen | | Das kommt oft vor. | That happens often.
+prefix_vor | predict | vorhersagen | | Für morgen ist Regen vorhergesagt. | Rain is predicted for tomorrow.
+prefix_vor | proposal | der Vorschlag | | Das ist ein guter Vorschlag. | That's a good suggestion.
+prefix_vor | preparation | die Vorbereitung | | Die Vorbereitung dauert eine Stunde. | The preparation takes an hour.
+prefix_vor | prejudice | das Vorurteil | | Wir müssen gegen Vorurteile kämpfen. | We must fight against prejudice.
+prefix_vor | first name | der Vorname | | Wie ist Ihr Vorname? | What is your first name?
+prefix_vor | lecture | die Vorlesung | | Die Vorlesung beginnt um zehn. | The lecture begins at ten.
+prefix_vor | idea, imagination | die Vorstellung | | Ich habe keine Vorstellung davon. | I have no idea about it.
+prefix_vor | regulation | die Vorschrift | | Das ist gegen die Vorschrift. | That's against the regulation.
+prefix_vor | supply, stock | der Vorrat | | Wir haben genug Vorrat für eine Woche. | We have enough supplies for a week.
+prefix_vor | careful | vorsichtig | | Fahr bitte vorsichtig! | Please drive carefully!
+prefix_vor | day before yesterday | vorgestern | | Vorgestern war ich krank. | The day before yesterday I was ill.
+prefix_vor | before, earlier | vorher | | Ruf mich vorher an. | Call me beforehand.
+prefix_vor | temporary | vorläufig | | Das ist nur eine vorläufige Lösung. | That's only a temporary solution.
+prefix_vor | past | vorbei | over | Der Sommer ist vorbei. | Summer is over.
+
+prefix_nach | think about | nachdenken | | Ich muss darüber nachdenken. | I have to think about it.
+prefix_nach | ask again | nachfragen | | Ich frage morgen noch mal nach. | I'll ask again tomorrow.
+prefix_nach | look up, check | nachschauen | | Ich schaue im Wörterbuch nach. | I'll look it up in the dictionary.
+prefix_nach | follow | nachfolgen | | Bitte folgen Sie mir nach. | Please follow me.
+prefix_nach | imitate | nachmachen | | Die Kinder machen alles nach. | The children imitate everything.
+prefix_nach | prove | nachweisen | | Das kann man nicht nachweisen. | That can't be proven.
+prefix_nach | afternoon | der Nachmittag | | Am Nachmittag gehe ich schwimmen. | In the afternoon I go swimming.
+prefix_nach | neighbour | der Nachbar | | Unser Nachbar ist sehr nett. | Our neighbour is very nice.
+prefix_nach | message, news | die Nachricht | | Hast du meine Nachricht gelesen? | Did you read my message?
+prefix_nach | surname | der Nachname | | Wie schreibt man Ihren Nachnamen? | How do you spell your surname?
+prefix_nach | disadvantage | der Nachteil | | Der Job hat auch Nachteile. | The job also has disadvantages.
+prefix_nach | dessert | der Nachtisch | | Zum Nachtisch gibt es Eis. | There's ice cream for dessert.
+prefix_nach | demand | die Nachfrage | | Die Nachfrage ist sehr groß. | The demand is very high.
+prefix_nach | proof | der Nachweis | | Wir brauchen einen Nachweis über Ihr Einkommen. | We need proof of your income.
+prefix_nach | sustainable | nachhaltig | | Wir kaufen nachhaltige Produkte. | We buy sustainable products.
+prefix_nach | afterwards | nachher | | Bis nachher! | See you later!
+prefix_nach | careless | nachlässig | | Er arbeitet nachlässig. | He works carelessly.
+
+prefix_zusammen | work together | zusammenarbeiten | | Wir arbeiten gut zusammen. | We work well together.
+prefix_zusammen | summarise | zusammenfassen | | Kannst du den Text zusammenfassen? | Can you summarise the text?
+prefix_zusammen | move in together | zusammenziehen | | Wir ziehen im Mai zusammen. | We're moving in together in May.
+prefix_zusammen | live together | zusammenleben | | Sie leben seit fünf Jahren zusammen. | They have lived together for five years.
+prefix_zusammen | collide | zusammenstoßen | | Zwei Autos sind zusammengestoßen. | Two cars collided.
+prefix_zusammen | collapse | zusammenbrechen | | Das Netz ist zusammengebrochen. | The network collapsed.
+prefix_zusammen | belong together | zusammengehören | | Die zwei Socken gehören zusammen. | The two socks belong together.
+prefix_zusammen | count up | zusammenrechnen | add up | Rechne die Kosten zusammen. | Add up the costs.
+prefix_zusammen | cooperation | die Zusammenarbeit | | Danke für die gute Zusammenarbeit! | Thanks for the good cooperation!
+prefix_zusammen | summary | die Zusammenfassung | | Schreib eine kurze Zusammenfassung. | Write a short summary.
+prefix_zusammen | connection | der Zusammenhang | | Ich sehe keinen Zusammenhang. | I don't see any connection.
+prefix_zusammen | collision | der Zusammenstoß | | Es gab einen Zusammenstoß auf der Kreuzung. | There was a collision at the junction.
+prefix_zusammen | cohesion | der Zusammenhalt | | Der Zusammenhalt im Team ist stark. | The team spirit is strong.
+prefix_zusammen | together | zusammen | | Wir essen zusammen. | We eat together.
+
+prefix_wieder | repeat | wiederholen | | Können Sie das bitte wiederholen? | Can you repeat that, please?
+prefix_wieder | reuse | wiederverwenden | | Wir verwenden die Tüten wieder. | We reuse the bags.
+prefix_wieder | see again | wiedersehen | | Ich hoffe, wir sehen uns bald wieder. | I hope we see each other again soon.
+prefix_wieder | recognise | wiedererkennen | | Ich habe dich fast nicht wiedererkannt. | I almost didn't recognise you.
+prefix_wieder | find again | wiederfinden | | Ich habe meinen Ring wiedergefunden. | I found my ring again.
+prefix_wieder | come back | wiederkommen | | Komm bald wieder! | Come back soon!
+prefix_wieder | rebuild | wiederaufbauen | | Die Stadt wurde wiederaufgebaut. | The city was rebuilt.
+prefix_wieder | reunion | das Wiedersehen | | Auf Wiedersehen! | Goodbye!
+prefix_wieder | repetition | die Wiederholung | | Die Wiederholung hilft beim Lernen. | Repetition helps with learning.
+prefix_wieder | reunification | die Wiedervereinigung | | Die Wiedervereinigung war 1990. | Reunification was in 1990.
+prefix_wieder | again | wieder | | Es regnet schon wieder. | It's raining again.
+prefix_wieder | repeated | wiederholt | | Ich habe wiederholt angerufen. | I called repeatedly.
+prefix_wieder | rechargeable | wiederaufladbar | | Die Batterie ist wiederaufladbar. | The battery is rechargeable.
+prefix_wieder | reproduce, render | wiedergeben | | Er gibt das Gespräch genau wieder. | He reproduces the conversation exactly.
+
+prefix_weiter | train further | weiterbilden | | Ich möchte mich weiterbilden. | I'd like to continue my training.
+prefix_weiter | forward | weiterleiten | | Ich leite die E-Mail weiter. | I'll forward the email.
+prefix_weiter | continue (doing) | weitermachen | | Mach weiter so! | Keep it up!
+prefix_weiter | go on | weitergehen | | So kann es nicht weitergehen. | It can't go on like this.
+prefix_weiter | pass on | weitergeben | | Bitte gib die Info weiter. | Please pass on the info.
+prefix_weiter | drive on | weiterfahren | | Nach der Pause fahren wir weiter. | After the break we drive on.
+prefix_weiter | continue talking | weitersprechen | | Bitte sprich weiter. | Please go on talking.
+prefix_weiter | develop further | weiterentwickeln | | Wir entwickeln die App weiter. | We are developing the app further.
+prefix_weiter | help further | weiterhelfen | | Können Sie mir weiterhelfen? | Can you help me?
+prefix_weiter | further training | die Weiterbildung | | Die Firma zahlt die Weiterbildung. | The company pays for the further training.
+prefix_weiter | furthermore | weiterhin | still, continue to | Ich wünsche dir weiterhin viel Erfolg. | I wish you continued success.
+prefix_weiter | further | weiter | | Wie geht es weiter? | What happens next?
+prefix_weiter | further, additional | weitere | | Haben Sie weitere Fragen? | Do you have any further questions?
+
+suffix_heit | freedom | die Freiheit | | Freiheit ist sehr wichtig. | Freedom is very important.
+suffix_heit | health | die Gesundheit | | Gesundheit! – Danke! | Bless you! – Thanks!
+suffix_heit | security, safety | die Sicherheit | | Sicherheit geht vor. | Safety comes first.
+suffix_heit | truth | die Wahrheit | | Sag mir die Wahrheit. | Tell me the truth.
+suffix_heit | majority | die Mehrheit | | Die Mehrheit ist dafür. | The majority is in favour.
+suffix_heit | unit | die Einheit | | Die Lektion hat vier Einheiten. | The lesson has four units.
+suffix_heit | childhood | die Kindheit | | Ich hatte eine schöne Kindheit. | I had a happy childhood.
+suffix_heit | illness | die Krankheit | | Die Krankheit ist nicht gefährlich. | The illness isn't dangerous.
+suffix_heit | opportunity | die Gelegenheit | | Das ist eine gute Gelegenheit. | That's a good opportunity.
+suffix_heit | beauty | die Schönheit | | Die Schönheit der Natur ist beeindruckend. | The beauty of nature is impressive.
+suffix_heit | stupidity | die Dummheit | | Das war eine Dummheit. | That was a stupid thing to do.
+suffix_heit | matter, affair | die Angelegenheit | | Das ist meine Angelegenheit. | That's my business.
+suffix_heit | minority | die Minderheit | | Eine Minderheit ist dagegen. | A minority is against it.
+suffix_heit | absence | die Abwesenheit | | In meiner Abwesenheit hilft Frau Meier. | Ms Meier helps in my absence.
+suffix_heit | presence | die Anwesenheit | | Die Anwesenheit ist Pflicht. | Attendance is compulsory.
+suffix_heit | habit | die Gewohnheit | | Das ist eine schlechte Gewohnheit. | That's a bad habit.
+suffix_heit | satisfaction | die Zufriedenheit | | Kundenzufriedenheit ist unser Ziel. | Customer satisfaction is our goal.
+suffix_heit | equality | die Gleichheit | | Wir kämpfen für Gleichheit. | We fight for equality.
+suffix_heit | tiredness | die Müdigkeit | | Die Müdigkeit kommt nach dem Essen. | Tiredness comes after eating.
+suffix_heit | uncertainty | die Unsicherheit | | Die Unsicherheit ist groß. | The uncertainty is great.
+
+suffix_keit | possibility | die Möglichkeit | | Es gibt zwei Möglichkeiten. | There are two possibilities.
+suffix_keit | activity | die Tätigkeit | | Welche Tätigkeit machen Sie? | What activity do you do?
+suffix_keit | difficulty | die Schwierigkeit | | Ich habe Schwierigkeiten mit der Grammatik. | I have difficulties with grammar.
+suffix_keit | friendliness | die Freundlichkeit | | Danke für Ihre Freundlichkeit. | Thank you for your friendliness.
+suffix_keit | reality | die Wirklichkeit | | In Wirklichkeit ist es anders. | In reality it's different.
+suffix_keit | loneliness | die Einsamkeit | | Viele alte Menschen leiden unter Einsamkeit. | Many old people suffer from loneliness.
+suffix_keit | cleanliness | die Sauberkeit | | Sauberkeit ist im Restaurant wichtig. | Cleanliness is important in a restaurant.
+suffix_keit | speed | die Geschwindigkeit | | Achte auf die Geschwindigkeit. | Watch your speed.
+suffix_keit | punctuality | die Pünktlichkeit | | Pünktlichkeit ist mir wichtig. | Punctuality is important to me.
+suffix_keit | quantity | die Menge | | Eine kleine Menge reicht. | A small quantity is enough.
+suffix_keit | sightseeing spot | die Sehenswürdigkeit | | Der Dom ist eine Sehenswürdigkeit. | The cathedral is a sight worth seeing.
+suffix_keit | personality | die Persönlichkeit | | Er hat eine tolle Persönlichkeit. | He has a great personality.
+suffix_keit | justice | die Gerechtigkeit | | Wir wollen Gerechtigkeit. | We want justice.
+suffix_keit | sustainability | die Nachhaltigkeit | | Nachhaltigkeit ist ein großes Thema. | Sustainability is a big topic.
+suffix_keit | independence | die Unabhängigkeit | | Er schätzt seine Unabhängigkeit. | He values his independence.
+suffix_keit | responsibility | die Verantwortung | | Ich übernehme die Verantwortung. | I take responsibility.
+suffix_keit | importance | die Wichtigkeit | | Ich verstehe die Wichtigkeit. | I understand the importance.
+suffix_keit | humidity, moisture | die Feuchtigkeit | | Die Creme gibt der Haut Feuchtigkeit. | The cream gives the skin moisture.
+suffix_keit | ability | die Fähigkeit | | Sie hat viele Fähigkeiten. | She has many abilities.
+suffix_keit | meal | die Mahlzeit | | Frühstück ist die wichtigste Mahlzeit. | Breakfast is the most important meal.
+suffix_keit | celebration | die Feierlichkeit | | Die Feierlichkeiten beginnen um acht. | The celebrations begin at eight.
+suffix_keit | accuracy | die Genauigkeit | | Die Arbeit braucht viel Genauigkeit. | The work needs a lot of accuracy.
+
+suffix_ung | solution | die Lösung | | Das ist die beste Lösung. | That's the best solution.
+suffix_ung | apartment | die Wohnung | | Wir suchen eine neue Wohnung. | We're looking for a new apartment.
+suffix_ung | meeting | die Sitzung | | Die Sitzung dauert zwei Stunden. | The meeting lasts two hours.
+suffix_ung | opinion | die Meinung | | Was ist deine Meinung? | What's your opinion?
+suffix_ung | invoice, bill | die Rechnung | | Die Rechnung, bitte! | The bill, please!
+suffix_ung | newspaper | die Zeitung | | Ich lese jeden Morgen die Zeitung. | I read the newspaper every morning.
+suffix_ung | practice, exercise | die Übung | | Übung macht den Meister. | Practice makes perfect.
+suffix_ung | training, education | die Ausbildung | | Ich mache eine Ausbildung als Koch. | I'm training to be a cook.
+suffix_ung | instructions | die Anleitung | | Lies bitte die Anleitung. | Please read the instructions.
+suffix_ung | registration | die Anmeldung | | Die Anmeldung ist online. | Registration is online.
+suffix_ung | heating | die Heizung | | Die Heizung ist kaputt. | The heating is broken.
+suffix_ung | advertising | die Werbung | | Im Fernsehen gibt es zu viel Werbung. | There's too much advertising on TV.
+suffix_ung | experience | die Erfahrung | | Erfahrung ist wichtig. | Experience is important.
+suffix_ung | discount | die Ermäßigung | | Studenten bekommen eine Ermäßigung. | Students get a discount.
+suffix_ung | explanation | die Erklärung | | Danke für die Erklärung! | Thanks for the explanation!
+suffix_ung | mood | die Stimmung | | Die Stimmung auf der Party war super. | The mood at the party was great.
+suffix_ung | delivery | die Lieferung | | Die Lieferung kommt morgen. | The delivery comes tomorrow.
+suffix_ung | change | die Änderung | | Gibt es eine Änderung im Plan? | Is there a change in the plan?
+suffix_ung | warning | die Warnung | | Das ist meine letzte Warnung. | That's my final warning.
+suffix_ung | hope | die Hoffnung | | Wir haben noch Hoffnung. | We still have hope.
+suffix_ung | conversation, entertainment | die Unterhaltung | | Viel Spaß bei der Unterhaltung! | Enjoy the entertainment!
+suffix_ung | order | die Bestellung | | Ihre Bestellung ist unterwegs. | Your order is on its way.
+suffix_ung | apology | die Entschuldigung | | Entschuldigung, wo ist der Bahnhof? | Excuse me, where is the station?
+suffix_ung | reservation | die Reservierung | | Haben Sie eine Reservierung? | Do you have a reservation?
+suffix_ung | invitation | die Einladung | | Vielen Dank für die Einladung. | Many thanks for the invitation.
+suffix_ung | direction | die Richtung | | In welche Richtung müssen wir? | Which direction do we have to go?
+suffix_ung | insurance | die Versicherung | | Ich brauche eine neue Versicherung. | I need new insurance.
+suffix_ung | equipment | die Ausrüstung | | Die Ausrüstung ist teuer. | The equipment is expensive.
+suffix_ung | statement | die Abrechnung | statement, settlement | Die Abrechnung kommt am Monatsende. | The statement comes at the end of the month.
+
+suffix_schaft | friendship | die Freundschaft | | Unsere Freundschaft ist mir wichtig. | Our friendship is important to me.
+suffix_schaft | economy | die Wirtschaft | | Die Wirtschaft wächst. | The economy is growing.
+suffix_schaft | society | die Gesellschaft | | Die Gesellschaft verändert sich. | Society is changing.
+suffix_schaft | science | die Wissenschaft | | Die Wissenschaft hat eine Antwort. | Science has an answer.
+suffix_schaft | landscape | die Landschaft | | Die Landschaft ist wunderschön. | The landscape is beautiful.
+suffix_schaft | team (sports) | die Mannschaft | | Unsere Mannschaft hat gewonnen. | Our team has won.
+suffix_schaft | neighbourhood | die Nachbarschaft | | Wir haben eine nette Nachbarschaft. | We have a nice neighbourhood.
+suffix_schaft | pregnancy | die Schwangerschaft | | Die Schwangerschaft verlief gut. | The pregnancy went well.
+suffix_schaft | championship | die Meisterschaft | | Die Meisterschaft beginnt im Juni. | The championship starts in June.
+suffix_schaft | membership | die Mitgliedschaft | | Die Mitgliedschaft kostet zehn Euro. | The membership costs ten euros.
+suffix_schaft | willingness | die Bereitschaft | readiness | Er zeigt große Bereitschaft. | He shows great willingness.
+suffix_schaft | message | die Botschaft | message, embassy | Die Botschaft ist in Berlin. | The embassy is in Berlin.
+suffix_schaft | passion | die Leidenschaft | | Kochen ist meine Leidenschaft. | Cooking is my passion.
+suffix_schaft | property | die Eigenschaft | quality, trait | Geduld ist eine gute Eigenschaft. | Patience is a good quality.
+suffix_schaft | relatives | die Verwandtschaft | | Die ganze Verwandtschaft kommt zur Hochzeit. | All the relatives are coming to the wedding.
+suffix_schaft | agriculture | die Landwirtschaft | | Er arbeitet in der Landwirtschaft. | He works in agriculture.
+suffix_schaft | partnership | die Partnerschaft | | Die Städte haben eine Partnerschaft. | The cities have a partnership.
+suffix_schaft | rule, reign | die Herrschaft | | Die Herrschaft des Königs war lang. | The king's reign was long.
+suffix_schaft | crew, staff | die Belegschaft | | Die Belegschaft feiert Weihnachten. | The staff celebrate Christmas.
+suffix_schaft | inheritance | die Erbschaft | | Er hat eine Erbschaft gemacht. | He received an inheritance.
+
+suffix_tum | growth | das Wachstum | | Das Wachstum der Wirtschaft ist schwach. | Economic growth is weak.
+suffix_tum | property | das Eigentum | | Das Haus ist unser Eigentum. | The house is our property.
+suffix_tum | mistake, error | der Irrtum | | Das war ein Irrtum. | That was a mistake.
+suffix_tum | wealth | der Reichtum | | Gesundheit ist der größte Reichtum. | Health is the greatest wealth.
+suffix_tum | princedom | das Fürstentum | principality | Monaco ist ein Fürstentum. | Monaco is a principality.
+suffix_tum | Christianity | das Christentum | | Das Christentum ist eine Weltreligion. | Christianity is a world religion.
+suffix_tum | Judaism | das Judentum | | Das Judentum hat eine lange Geschichte. | Judaism has a long history.
+suffix_tum | holy place | das Heiligtum | sanctuary | Der Tempel ist ein Heiligtum. | The temple is a sanctuary.
+suffix_tum | antiquity | das Altertum | antiquity | Im Altertum gab es keine Autos. | In antiquity there were no cars.
+suffix_tum | bishopric | das Bistum | diocese | Das Bistum ist sehr alt. | The diocese is very old.
+
+suffix_bar | doable | machbar | | Das Projekt ist machbar. | The project is doable.
+suffix_bar | edible | essbar | | Die Beeren sind essbar. | The berries are edible.
+suffix_bar | grateful | dankbar | | Ich bin dir sehr dankbar. | I'm very grateful to you.
+suffix_bar | visible | sichtbar | | Der Berg ist von hier sichtbar. | The mountain is visible from here.
+suffix_bar | available | verfügbar | | Das Zimmer ist verfügbar. | The room is available.
+suffix_bar | reachable | erreichbar | | Er ist telefonisch erreichbar. | He can be reached by phone.
+suffix_bar | terrible | furchtbar | | Das Wetter ist furchtbar. | The weather is terrible.
+suffix_bar | wonderful | wunderbar | | Das ist wunderbar! | That's wonderful!
+suffix_bar | obvious | offenbar | apparently | Er ist offenbar krank. | He is apparently ill.
+suffix_bar | usable | brauchbar | | Die Idee ist brauchbar. | The idea is usable.
+suffix_bar | readable | lesbar | | Der Text ist gut lesbar. | The text is easy to read.
+suffix_bar | drinkable | trinkbar | | Ist das Wasser trinkbar? | Is the water drinkable?
+suffix_bar | washable | waschbar | | Der Bezug ist waschbar. | The cover is washable.
+suffix_bar | payable | zahlbar | | Zahlbar innerhalb von 14 Tagen. | Payable within 14 days.
+suffix_bar | comparable | vergleichbar | | Die Preise sind vergleichbar. | The prices are comparable.
+suffix_bar | foreseeable | absehbar | | Ein Ende ist nicht absehbar. | An end is not foreseeable.
+suffix_bar | noticeable | merkbar | | Der Unterschied ist kaum merkbar. | The difference is hardly noticeable.
+suffix_bar | recognisable | erkennbar | | Das Problem ist klar erkennbar. | The problem is clearly recognisable.
+suffix_bar | portable | tragbar | | Der Fernseher ist tragbar. | The TV is portable.
+suffix_bar | adjustable | verstellbar | | Der Sitz ist verstellbar. | The seat is adjustable.
+suffix_bar | neighbouring | benachbart | | Wir wohnen im benachbarten Haus. | We live in the neighbouring house.
+suffix_bar | immediately | unmittelbar | directly | Das Hotel liegt unmittelbar am Meer. | The hotel is directly by the sea.
+
+suffix_lich | friendly | freundlich | | Die Verkäuferin ist sehr freundlich. | The saleswoman is very friendly.
+suffix_lich | economic | wirtschaftlich | | Die wirtschaftliche Lage ist schwierig. | The economic situation is difficult.
+suffix_lich | possible | möglich | | So schnell wie möglich. | As quickly as possible.
+suffix_lich | personal | persönlich | | Ich kenne ihn persönlich. | I know him personally.
+suffix_lich | daily | täglich | | Ich laufe täglich fünf Kilometer. | I run five kilometres daily.
+suffix_lich | annual | jährlich | | Die Gebühr wird jährlich bezahlt. | The fee is paid annually.
+suffix_lich | monthly | monatlich | | Die Miete wird monatlich bezahlt. | The rent is paid monthly.
+suffix_lich | dangerous | gefährlich | | Rauchen ist gefährlich. | Smoking is dangerous.
+suffix_lich | happy | glücklich | | Ich bin sehr glücklich. | I am very happy.
+suffix_lich | clear | deutlich | | Sprich bitte deutlich. | Please speak clearly.
+suffix_lich | finally | endlich | | Endlich ist Wochenende! | Finally it's the weekend!
+suffix_lich | actually | eigentlich | | Eigentlich habe ich keine Zeit. | Actually I don't have time.
+suffix_lich | probably | wahrscheinlich | | Wahrscheinlich regnet es morgen. | It will probably rain tomorrow.
+suffix_lich | responsible | verantwortlich | | Wer ist hier verantwortlich? | Who is responsible here?
+suffix_lich | honest | ehrlich | | Sei bitte ehrlich zu mir. | Please be honest with me.
+suffix_lich | public | öffentlich | | Die Toiletten sind öffentlich. | The toilets are public.
+suffix_lich | important | wichtig | | Das ist sehr wichtig. | That's very important.
+suffix_lich | natural | natürlich | of course | Natürlich helfe ich dir! | Of course I'll help you!
+suffix_lich | additional | zusätzlich | | Das kostet zusätzlich fünf Euro. | That costs an additional five euros.
+suffix_lich | professional | beruflich | | Ich bin beruflich in Berlin. | I'm in Berlin for work.
+suffix_lich | quiet, calm | ruhig | | Die Straße ist sehr ruhig. | The street is very quiet.
+suffix_lich | ugly | hässlich | | Das Gebäude ist hässlich. | The building is ugly.
+suffix_lich | comfortable, pleasant | gemütlich | cosy | Das Wohnzimmer ist gemütlich. | The living room is cosy.
+suffix_lich | understandable | verständlich | | Der Text ist gut verständlich. | The text is easy to understand.
+suffix_lich | legal | gesetzlich | | Das ist gesetzlich verboten. | That is forbidden by law.
+
+suffix_los | unemployed | arbeitslos | | Er ist seit einem Jahr arbeitslos. | He has been unemployed for a year.
+suffix_los | free of charge | kostenlos | | Der Eintritt ist kostenlos. | Admission is free.
+suffix_los | helpless | hilflos | | Ich fühle mich hilflos. | I feel helpless.
+suffix_los | endless | endlos | | Der Tag war endlos. | The day was endless.
+suffix_los | wireless | kabellos | | Die Kopfhörer sind kabellos. | The headphones are wireless.
+suffix_los | pointless | sinnlos | | Diese Diskussion ist sinnlos. | This discussion is pointless.
+suffix_los | hopeless | hoffnungslos | | Die Situation ist nicht hoffnungslos. | The situation isn't hopeless.
+suffix_los | homeless | obdachlos | | Viele Menschen sind obdachlos. | Many people are homeless.
+suffix_los | careless | sorglos | carefree | Die Kinder spielen sorglos. | The children play carefree.
+suffix_los | speechless | sprachlos | | Ich war total sprachlos. | I was totally speechless.
+suffix_los | painless | schmerzlos | | Die Behandlung ist schmerzlos. | The treatment is painless.
+suffix_los | lead-free | bleifrei | unleaded | Das Auto tankt bleifrei. | The car takes unleaded petrol.
+suffix_los | childless | kinderlos | | Das Paar ist kinderlos. | The couple is childless.
+suffix_los | wordless | wortlos | | Er ging wortlos weg. | He left without a word.
+suffix_los | harmless | harmlos | | Der Hund ist harmlos. | The dog is harmless.
+suffix_los | without problems | problemlos | | Alles hat problemlos funktioniert. | Everything worked without problems.
+suffix_los | sleepless | schlaflos | | Ich hatte eine schlaflose Nacht. | I had a sleepless night.
+suffix_los | tasteless | geschmacklos | | Der Witz war geschmacklos. | The joke was tasteless.
+suffix_los | unconditional | bedingungslos | | Sie liebt ihn bedingungslos. | She loves him unconditionally.
+suffix_los | cloudless | wolkenlos | | Der Himmel ist wolkenlos. | The sky is cloudless.
+
+suffix_voll | valuable | wertvoll | | Der Ring ist sehr wertvoll. | The ring is very valuable.
+suffix_voll | sensible, meaningful | sinnvoll | | Das ist eine sinnvolle Idee. | That's a sensible idea.
+suffix_voll | wonderful | wundervoll | | Das war ein wundervoller Abend. | That was a wonderful evening.
+suffix_voll | respectful | respektvoll | | Bitte sei respektvoll. | Please be respectful.
+suffix_voll | painful | schmerzvoll | | Die Trennung war schmerzvoll. | The breakup was painful.
+suffix_voll | careful | sorgfältig | | Er arbeitet sehr sorgfältig. | He works very carefully.
+suffix_voll | tasteful | geschmackvoll | | Die Wohnung ist geschmackvoll eingerichtet. | The apartment is tastefully furnished.
+suffix_voll | loving | liebevoll | | Sie ist eine liebevolle Mutter. | She is a loving mother.
+suffix_voll | hopeful | hoffnungsvoll | | Ich bin hoffnungsvoll. | I am hopeful.
+suffix_voll | powerful | kraftvoll | | Die Stimme ist kraftvoll. | The voice is powerful.
+suffix_voll | exhausting | mühevoll | laborious | Die Arbeit war mühevoll. | The work was laborious.
+suffix_voll | humorous | humorvoll | | Er ist sehr humorvoll. | He is very humorous.
+suffix_voll | eventful | ereignisreich | | Es war ein ereignisreicher Tag. | It was an eventful day.
+suffix_voll | dignified | würdevoll | | Sie blieb würdevoll. | She remained dignified.
+suffix_voll | mysterious | geheimnisvoll | | Sie lächelt geheimnisvoll. | She smiles mysteriously.
+suffix_voll | stressful | stressig | | Die Woche war sehr stressig. | The week was very stressful.
+suffix_voll | full of character | charaktervoll | | Das alte Haus ist charaktervoll. | The old house is full of character.
+suffix_voll | effective | wirkungsvoll | | Das Mittel ist wirkungsvoll. | The remedy is effective.
+suffix_voll | considerate | rücksichtsvoll | | Er ist sehr rücksichtsvoll. | He is very considerate.
+suffix_voll | relaxing | erholsam | | Der Urlaub war erholsam. | The holiday was relaxing.
+
+suffix_mäßig | regular | regelmäßig | | Ich mache regelmäßig Sport. | I do sport regularly.
+suffix_mäßig | as planned | planmäßig | on schedule | Der Zug fährt planmäßig ab. | The train leaves on schedule.
+suffix_mäßig | moderate | mäßig | | Das Wetter war nur mäßig. | The weather was only moderate.
+suffix_mäßig | proper, orderly | ordnungsgemäß | | Die Ware wurde ordnungsgemäß geliefert. | The goods were properly delivered.
+suffix_mäßig | relatively | verhältnismäßig | | Die Wohnung ist verhältnismäßig billig. | The apartment is relatively cheap.
+suffix_mäßig | even, uniform | gleichmäßig | | Verteile die Butter gleichmäßig. | Spread the butter evenly.
+suffix_mäßig | in terms of time | zeitmäßig | time-wise | Zeitmäßig passt es mir gut. | Time-wise it suits me well.
+suffix_mäßig | exaggerated | übermäßig | excessive | Er trinkt übermäßig viel. | He drinks excessively.
+suffix_mäßig | according to the law | rechtmäßig | lawful | Er ist der rechtmäßige Besitzer. | He is the lawful owner.
+suffix_mäßig | mediocre | mittelmäßig | | Das Essen war mittelmäßig. | The food was mediocre.
+suffix_mäßig | emotional | gefühlsmäßig | instinctively | Gefühlsmäßig würde ich Nein sagen. | Instinctively I would say no.
+suffix_mäßig | by job | berufsmäßig | professionally | Er macht das berufsmäßig. | He does that professionally.
+suffix_mäßig | by size | größenmäßig | size-wise | Größenmäßig passt die Jacke. | Size-wise the jacket fits.
+suffix_mäßig | financial | finanzmäßig | financially | Finanzmäßig geht es uns gut. | Financially we're doing well.
+suffix_mäßig | unreasonable | unverhältnismäßig | disproportionate | Die Strafe ist unverhältnismäßig. | The punishment is disproportionate.
+suffix_mäßig | irregular | unregelmäßig | | Die Verben sind unregelmäßig. | The verbs are irregular.
+
+suffix_chen | bread roll | das Brötchen | | Zum Frühstück esse ich zwei Brötchen. | I eat two rolls for breakfast.
+suffix_chen | girl | das Mädchen | | Das Mädchen spielt Fußball. | The girl plays football.
+suffix_chen | little house | das Häuschen | | Sie wohnen in einem kleinen Häuschen. | They live in a little house.
+suffix_chen | little cat | das Kätzchen | kitten | Das Kätzchen spielt mit dem Ball. | The kitten is playing with the ball.
+suffix_chen | squirrel | das Eichhörnchen | | Im Park sehe ich ein Eichhörnchen. | I see a squirrel in the park.
+suffix_chen | rabbit | das Kaninchen | | Die Kinder haben ein Kaninchen. | The children have a rabbit.
+suffix_chen | little piece | das Stückchen | | Möchtest du ein Stückchen Kuchen? | Would you like a little piece of cake?
+suffix_chen | fairy tale | das Märchen | | Oma erzählt ein Märchen. | Grandma tells a fairy tale.
+suffix_chen | little moment | das Momentchen | | Ein Momentchen, bitte! | Just a moment, please!
+suffix_chen | glass (small) | das Gläschen | | Ein Gläschen Wein zum Essen? | A small glass of wine with the meal?
+suffix_chen | little bag | das Täschchen | | Sie hat ein rotes Täschchen. | She has a little red bag.
+suffix_chen | little song | das Liedchen | | Er pfeift ein Liedchen. | He whistles a little tune.
+suffix_chen | little bear | das Bärchen | | Das Kind schläft mit dem Bärchen. | The child sleeps with its teddy bear.
+suffix_chen | little child | das Kindlein | | Das Kindlein schläft in der Wiege. | The little child sleeps in the cradle.
+suffix_chen | little bird | das Vögelchen | | Ein Vögelchen singt im Baum. | A little bird sings in the tree.
+suffix_chen | little heart | das Herzchen | | Sie schickt mir ein Herzchen. | She sends me a little heart.
+suffix_chen | nap | das Nickerchen | | Nach dem Essen mache ich ein Nickerchen. | After eating I take a nap.
+suffix_chen | little cup | das Tässchen | | Noch ein Tässchen Kaffee? | Another little cup of coffee?
+
+false_friends | gift | das Gift | poison | Das Gift ist sehr gefährlich. | The poison is very dangerous.
+false_friends | become | bekommen | to get, receive | Ich bekomme morgen ein Paket. | I'm getting a parcel tomorrow.
+false_friends | chef | der Chef | boss | Mein Chef ist heute nicht da. | My boss isn't here today.
+false_friends | handy | das Handy | mobile phone | Mein Handy ist kaputt. | My mobile phone is broken.
+false_friends | also | also | so, therefore | Also, was machen wir jetzt? | So, what do we do now?
+false_friends | bald | bald | soon | Bis bald! | See you soon!
+false_friends | brave | brav | well-behaved | Die Kinder waren heute brav. | The children were well-behaved today.
+false_friends | fast | fast | almost | Ich bin fast fertig. | I'm almost done.
+false_friends | rock | der Rock | skirt | Sie trägt einen roten Rock. | She's wearing a red skirt.
+false_friends | art | die Art | kind, type, way | Das ist eine Art Kuchen. | That's a kind of cake.
+false_friends | kind | das Kind | child | Das Kind spielt im Garten. | The child plays in the garden.
+false_friends | mist | der Mist | rubbish, dung | So ein Mist! | What rubbish! / Damn!
+false_friends | eventually | eventuell | possibly | Eventuell komme ich später. | I might come later.
+false_friends | actual | aktuell | current | Das sind die aktuellen Nachrichten. | That's the current news.
+false_friends | sensible | sensibel | sensitive | Sie ist sehr sensibel. | She is very sensitive.
+false_friends | sympathetic | sympathisch | likeable | Dein Kollege ist sympathisch. | Your colleague is likeable.
+false_friends | where | wer | who | Wer ist das? | Who is that?
+false_friends | will | will | want | Ich will nach Hause. | I want to go home.
+false_friends | wand | die Wand | wall | Das Bild hängt an der Wand. | The picture hangs on the wall.
+false_friends | rat | der Rat | advice | Kannst du mir einen Rat geben? | Can you give me some advice?
+false_friends | see | der See | lake | Wir schwimmen im See. | We swim in the lake.
+false_friends | hell | hell | bright | Das Zimmer ist schön hell. | The room is nicely bright.
+false_friends | bad | das Bad | bathroom | Das Bad ist oben. | The bathroom is upstairs.
+false_friends | spend | spenden | donate | Wir spenden Geld für Kinder. | We donate money for children.
+false_friends | prospect | der Prospekt | brochure | Nimm dir einen Prospekt mit. | Take a brochure with you.
+false_friends | rent | die Rente | pension | Er geht bald in Rente. | He's retiring soon.
+false_friends | ordinary | ordinär | vulgar | Seine Witze sind ordinär. | His jokes are vulgar.
+false_friends | blank | blank | shiny, broke | Ich bin total blank. | I'm totally broke.
+false_friends | engaged | engagiert | committed | Sie ist sehr engagiert. | She is very committed.
+false_friends | pregnant | prägnant | concise | Die Antwort war kurz und prägnant. | The answer was short and concise.
+false_friends | dick | dick | fat, thick | Die Katze ist ziemlich dick. | The cat is quite fat.
+false_friends | genial | genial | brilliant | Die Idee ist genial! | The idea is brilliant!
+false_friends | familiar | familiär | family-related, informal | Die Atmosphäre ist familiär. | The atmosphere is informal.
+false_friends | stark | stark | strong | Der Kaffee ist sehr stark. | The coffee is very strong.
+false_friends | fabric | die Fabrik | factory | Die Fabrik ist geschlossen. | The factory is closed.
+false_friends | chips | die Chips | crisps | Wir essen Chips beim Film. | We eat crisps while watching the film.
