@@ -409,6 +409,22 @@
  ],
  "patterns": [
   {
+   "word": "die Demokratie",
+   "english": "democracy",
+   "meaning": "a system of government by the whole population",
+   "example": "Die Demokratie schützt die Rechte der Bürger.",
+   "translation": "Democracy protects the rights of the citizens.",
+   "pattern": "-cracy → -kratie"
+  },
+  {
+   "word": "die Bürokratie",
+   "english": "bureaucracy",
+   "meaning": "complicated rules and administration",
+   "example": "Die Bürokratie macht das Amt langsam.",
+   "translation": "Bureaucracy makes the office slow.",
+   "pattern": "-cracy → -kratie"
+  },
+  {
    "word": "die Biografie",
    "english": "biography",
    "meaning": "life story of another person",
@@ -470,22 +486,6 @@
    "meaning": "a system of political or social ideas",
    "example": "Diese Ideologie ist gefährlich.",
    "translation": "This ideology is dangerous.",
-   "pattern": "-logy → -logie"
-  },
-  {
-   "word": "die Geologie",
-   "english": "geology",
-   "meaning": "the study of the Earth and rocks",
-   "example": "Er mag Geologie und Steine.",
-   "translation": "He likes geology and rocks.",
-   "pattern": "-logy → -logie"
-  },
-  {
-   "word": "die Zoologie",
-   "english": "zoology",
-   "meaning": "the study of animals",
-   "example": "Die Zoologie erforscht Tiere.",
-   "translation": "Zoology researches animals.",
    "pattern": "-logy → -logie"
   }
  ],
@@ -929,6 +929,20 @@
     [
      "photography",
      "die Fotografie"
+    ]
+   ]
+  },
+  {
+   "id": 12,
+   "pattern": "-cracy → -kratie",
+   "words": [
+    [
+     "democracy",
+     "die Demokratie"
+    ],
+    [
+     "bureaucracy",
+     "die Bürokratie"
     ]
    ]
   }
