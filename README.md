@@ -225,6 +225,9 @@ translation underneath.
   offline [wordfreq](https://pypi.org/project/wordfreq/) data must be at least
   `PATTERN_MIN_ZIPF=3.5` (about 3 uses per million words), which drops words like *Violinist*,
   *Fraktur* or *Evidenz*.
+- Every pack has exactly 10 words (`PATTERN_PACK_SIZE`). When a pattern has fewer good
+  everyday words left, the pack is filled up from the next pattern, each under its own
+  heading. A pack is never sent short: it waits until 10 words are ready.
 - No word repeats across packs or with your other vocabulary. A pattern that runs out of new
   words is skipped from then on.
 - The next pack is prepared in the background, so a slow free model does not delay the hour.

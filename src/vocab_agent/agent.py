@@ -21,7 +21,7 @@ from vocab_agent.patterns import (
     PATTERN_JSON_SCHEMA,
     Category,
     build_pattern_messages,
-    format_pack,
+    format_pack_groups,
     parse_pattern_items,
     zipf,
 )
@@ -41,7 +41,9 @@ REVIEW_GAP_SLACK = timedelta(minutes=5)  # review gap = REVIEW_INTERVAL_MINUTES 
 REVIEW_HEADER = "🔁 <b>Wiederholung</b>"
 SPECIAL_HEADER = "⭐ <b>Dein Prüfungswort</b>"
 PATTERN_SLACK = timedelta(minutes=10)  # pack interval tolerance (rounds are 15 min apart)
-PATTERN_MIN_NEW = 4  # a batch with fewer new words means the pattern is used up
+PATTERN_MIN_NEW = 4
+PATTERN_EXTRA = 5  # extra words asked for, since some are rejected
+PATTERN_MAX_GENERATIONS = 2  # LLM batches per tick at most (each can take minutes)  # a batch with fewer new words means the pattern is used up
 SPECIAL_MIN_GAP = timedelta(minutes=7)  # rounds are 15 min apart; tolerates an off-grid start
 
 
@@ -365,7 +367,10 @@ class VocabularyAgent:
             return 0  # every pattern is used up
         avoid = self.db.known_pattern_lemmas(category.key)
         job = GenerationJob(
-            build=lambda json_only: build_pattern_messages(category, size, avoid, json_only),
+            # Ask for extra words: the accuracy and everyday-word checks reject some.
+            build=lambda json_only: build_pattern_messages(
+                category, size + PATTERN_EXTRA, avoid, json_only
+            ),
             schema=PATTERN_JSON_SCHEMA,
             parse=lambda data: parse_pattern_items(category, data, self.config.pattern_min_zipf),
             max_tokens=4000,
@@ -393,6 +398,19 @@ class VocabularyAgent:
         self.db.set_state("pattern_progress", json.dumps(progress, sort_keys=True))
         return added
 
+    def _pending_pattern_words(self) -> list[dict]:
+        """Queued words; words too rare for the everyday rule (queued before it) are dropped."""
+        words = self.db.pending_pattern_words()
+        if self.config.pattern_min_zipf > 0:
+            rare = [w for w in words if zipf(w["german"]) < self.config.pattern_min_zipf]
+            if rare:
+                self.db.set_pattern_status([w["id"] for w in rare], "dropped")
+                words = [w for w in words if w not in rare]
+        return words
+
+    def _used_up(self) -> bool:
+        return self._next_pattern_category(self._pattern_progress()) is None
+
     def pattern_tick(self, before_send: Callable[[], bool] | None = None) -> TickResult:
         """At most one pattern pack per PATTERN_PACK_INTERVAL_MINUTES inside the word window."""
         size = self.config.pattern_pack_size
@@ -408,36 +426,39 @@ class VocabularyAgent:
         last = self.db.last_pattern_pack_time()
         interval = timedelta(minutes=self.config.pattern_pack_interval_minutes)
         due = last is None or now - last >= interval - PATTERN_SLACK
-        pending = self.db.pending_pattern_batches()
-        if pending == 0 or (not due and pending < 2):
-            self.generate_pattern_batch()  # keep one pack ready ahead
+        # A pack is only sent with `size` words. Keep that many queued ahead, filling up from
+        # the next patterns when one runs short (a few generations per tick at most).
+        words = self._pending_pattern_words()
+        for _ in range(PATTERN_MAX_GENERATIONS):
+            if len(words) >= size or (self.generate_pattern_batch() == 0 and self._used_up()):
+                break
+            words = self._pending_pattern_words()
         if not due:
             minutes = (interval - (now - last)).total_seconds() / 60
             return TickResult("skipped", f"next pattern pack in about {minutes:.0f} min")
-        pack = self.db.next_pattern_pack(size)
-        if pack is None:
-            return TickResult("skipped", "no pattern words available yet")
-        key, words = pack
-        category = BY_KEY.get(key) or Category(key, key, "")
-        if self.config.pattern_min_zipf > 0:  # packs prepared before the frequency rule
-            rare = [w for w in words if zipf(w["german"]) < self.config.pattern_min_zipf]
-            if rare:
-                self.db.set_pattern_status([w["id"] for w in rare], "dropped")
-                words = [w for w in words if w not in rare]
-            if not words:
-                return TickResult("skipped", "queued pattern words were too rare; dropped")
+        if len(words) < size:
+            return TickResult(
+                "skipped", f"pattern pack waits for {size} words ({len(words)} ready so far)"
+            )
+        words = words[:size]
+        groups: list[tuple[Category, list[dict]]] = []
+        for w in words:
+            key = w["category"]
+            if not groups or groups[-1][1][-1]["category"] != key:
+                groups.append((BY_KEY.get(key) or Category(key, key, ""), []))
+            groups[-1][1].append(w)
         ids = [w["id"] for w in words]
         sent_before = self.db.pattern_sent_count()
         self.db.set_pattern_status(ids, "sending", self.clock())
         if before_send is not None and not before_send():
             self.db.release_pattern_claim(ids)
             return TickResult("error", "pattern pack: pre-send checkpoint failed", 1)
-        result = self.telegram.send_html(format_pack(category, words, sent_before))
+        result = self.telegram.send_html(format_pack_groups(groups, sent_before))
         if result.outcome == SendOutcome.OK:
             self.db.set_pattern_status(ids, "sent", self.clock(), result.message_id)
             return TickResult(
                 "sent",
-                f"pattern pack '{category.title}': {len(words)} words "
+                f"pattern pack '{' + '.join(c.title for c, _ in groups)}': {len(words)} words "
                 f"(Telegram message {result.message_id})",
             )
         if result.outcome in (SendOutcome.RETRY, SendOutcome.CONFIG):
@@ -499,7 +520,12 @@ class VocabularyAgent:
         batches = [
             {
                 "id": batch_id,
-                "pattern": BY_KEY[category].title if category in BY_KEY else category,
+                "pattern": " + ".join(
+                    dict.fromkeys(
+                        BY_KEY[w["category"]].title if w["category"] in BY_KEY else w["category"]
+                        for w in pack
+                    )
+                ),
                 "words": [
                     [w["english"], f"{w['article']} {w['german']}" if w["article"] else w["german"]]
                     for w in pack

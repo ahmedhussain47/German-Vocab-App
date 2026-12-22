@@ -14,6 +14,7 @@ from vocab_agent.patterns import (
     CATEGORIES,
     PACK_HEADER,
     PATTERN_JSON_SCHEMA,
+    Category,
     PatternWord,
     build_pattern_messages,
     check_pattern,
@@ -85,6 +86,26 @@ def y_batch():
                     "kind": "cognate",
                 }
                 for en, de in Y_IE
+            ]
+        }
+    )
+
+
+def tion_batch(n=10):
+    """Made-up words that fit the -tion rule (only for filling packs in tests)."""
+    return json.dumps(
+        {
+            "items": [
+                {
+                    "english": f"z{i}nation",
+                    "german": f"Z{i}nation",
+                    "article": "die",
+                    "meaning": "m",
+                    "example": "Das ist ein Beispiel.",
+                    "translation": "This is the English translation.",
+                    "kind": "cognate",
+                }
+                for i in range(n)
             ]
         }
     )
@@ -286,7 +307,7 @@ def test_llm_down_skips_cleanly(config, db):
     agent, clock, _ = make_agent(config, db, llm_responses=[status_error(500)] * 4)
     r = at(agent, clock, 8, 7)
     assert (r.action, r.exit_code) == ("skipped", 0)
-    assert "no pattern words" in r.reason
+    assert "waits for 10 words" in r.reason
 
 
 def test_no_duplicates_across_batches_or_with_vocabulary(config, db):
@@ -437,15 +458,50 @@ def test_prompt_asks_for_everyday_words():
 def test_rare_words_in_an_old_queued_pack_are_dropped(config, db, monkeypatch):
     import vocab_agent.agent as agent_mod
 
-    agent, clock, _ = make_agent(config, db, llm_responses=[ity_batch(), y_batch()])
+    agent, clock, _ = make_agent(config, db, llm_responses=[ity_batch(), y_batch(), tion_batch()])
     at(agent, clock, 8, 7)
     at(agent, clock, 8, 22)  # queues the -y pack before the frequency rule
     config.pattern_min_zipf = 3.5
-    monkeypatch.setattr(agent_mod, "zipf", lambda w: 2.0 if w == "Strategie" else 5.0)
+    import vocab_agent.patterns as patterns_mod
+
+    fake_zipf = lambda w: 2.0 if w == "Strategie" else 5.0  # noqa: E731
+    monkeypatch.setattr(agent_mod, "zipf", fake_zipf)
+    monkeypatch.setattr(patterns_mod, "zipf", fake_zipf)
     r = at(agent, clock, 9, 7)
-    assert r.action == "sent"
+    assert r.action == "sent", r.reason
     msg = agent.telegram.sent[-1]
     assert "Energie" in msg and "Strategie" not in msg
     with db.connect() as conn:
         rows = conn.execute("SELECT german FROM pattern_words WHERE status = 'dropped'")
         assert [r[0] for r in rows] == ["Strategie"]
+
+
+def test_short_pattern_is_filled_up_to_ten_from_the_next_pattern(config, db, monkeypatch):
+    import vocab_agent.agent as agent_mod
+
+    a = Category("aa", "Pattern A", "Rule A.", rounds=5)
+    b = Category("bb", "Pattern B", "Rule B.", rounds=5)
+    monkeypatch.setattr(agent_mod, "CATEGORIES", (a, b))
+    monkeypatch.setitem(agent_mod.BY_KEY, "aa", a)
+    monkeypatch.setitem(agent_mod.BY_KEY, "bb", b)
+    agent, clock, fake = make_agent(
+        config, db, llm_responses=[generic_batch("a", n=4), generic_batch("b", n=10)]
+    )
+    r = at(agent, clock, 8, 7)
+    assert r.action == "sent" and "10 words" in r.reason, r.reason
+    assert len(fake.calls) == 2
+    msg = agent.telegram.sent[0]
+    assert msg.index("<b>Pattern A</b>") < msg.index("<b>Pattern B</b>")
+    assert msg.count("\n    <i>") == 10
+    assert "10. <b>" in msg and "11. <b>" not in msg
+    assert db.pending_pattern_batches() == 1  # the other 4 B words wait for the next pack
+    batches = agent.widget_feed()["batches"]
+    assert len(batches) == 1 and len(batches[0]["words"]) == 10
+    assert batches[0]["pattern"] == "Pattern A + Pattern B"
+
+
+def test_never_sends_fewer_than_ten(config, db):
+    agent, clock, _ = make_agent(config, db, llm_responses=[ity_batch(ITY[:6])])
+    r = at(agent, clock, 8, 7)
+    assert r.action == "skipped" and "waits for 10 words" in r.reason
+    assert agent.telegram.sent == []

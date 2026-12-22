@@ -416,6 +416,14 @@ class Database:
                 "SELECT COUNT(DISTINCT batch_id) FROM pattern_words WHERE status = 'pending'"
             ).fetchone()[0]
 
+    def pending_pattern_words(self) -> list[dict]:
+        """All queued pattern words, oldest batch first, in pack order."""
+        with self.connect() as conn:
+            rows = conn.execute(
+                "SELECT * FROM pattern_words WHERE status = 'pending' ORDER BY batch_id, id"
+            ).fetchall()
+            return [dict(r) for r in rows]
+
     def next_pattern_pack(self, limit: int) -> tuple[str, list[dict]] | None:
         """(category, words) of the oldest pending batch."""
         with self.connect() as conn:
@@ -482,22 +490,21 @@ class Database:
             return [dict(r) for r in rows]
 
     def sent_pattern_batches(self, limit: int = 400) -> list[tuple[int, str, list[dict]]]:
-        """Sent packs, oldest first, as (batch_id, category, words in pack order).
+        """Sent packs (one Telegram message each), oldest first, as
+        (first batch_id, category of the first word, words in pack order).
 
-        With more than `limit` packs, the newest `limit` are returned.
+        A pack can hold words from more than one pattern. With more than `limit` packs, the
+        newest `limit` are returned.
         """
         with self.connect() as conn:
             rows = conn.execute(
-                "SELECT * FROM pattern_words WHERE status = 'sent' AND batch_id IN ("
-                "  SELECT batch_id FROM pattern_words WHERE status = 'sent' "
-                "  GROUP BY batch_id ORDER BY MIN(sent_ts) DESC, batch_id DESC LIMIT ?) "
-                "ORDER BY batch_id, id",
-                (limit,),
+                "SELECT * FROM pattern_words WHERE status = 'sent' ORDER BY sent_ts, batch_id, id"
             ).fetchall()
-        batches: dict[int, tuple[int, str, list[dict]]] = {}
+        packs: dict[object, tuple[int, str, list[dict]]] = {}
         for r in rows:
-            batches.setdefault(r["batch_id"], (r["batch_id"], r["category"], []))[2].append(dict(r))
-        return sorted(batches.values(), key=lambda b: (b[2][0]["sent_ts"] or "", b[0]))
+            key = r["telegram_message_id"] or f"b{r['batch_id']}"
+            packs.setdefault(key, (r["batch_id"], r["category"], []))[2].append(dict(r))
+        return list(packs.values())[-limit:] if limit > 0 else []
 
     # ---- reviews (repetition of delivered words) ------------------------------
     def pick_review_word(self, day: date, tz: ZoneInfo) -> VocabularyRecord | None:

@@ -535,18 +535,40 @@ def parse_pattern_items(category: Category, data: dict, min_zipf: float = 0.0) -
 PACK_HEADER = "🧩 <b>English → Deutsch</b>"
 
 
-def format_pack(category: Category, words: list[dict], total_sent: int) -> str:
-    """Telegram HTML: pattern and rule, then per word: English → German, sentence, translation."""
+def _entry(i: int, w: dict) -> list[str]:
     e = html.escape
-    lines = [f"{PACK_HEADER} · {e(category.title)}", f"<i>{e(category.note)}</i>"]
-    for i, w in enumerate(words, 1):
-        german = f"{w['article']} {w['german']}" if w.get("article") else w["german"]
-        if w.get("kind") == "false_friend":
-            head = f"{e(w['english'])} ≠ {e(german)} = {e(w['meaning'])}"
-        else:
-            head = f"{e(w['english'])} → {e(german)}"
-        lines += ["", f"{i}. <b>{head}</b>", f"    <i>{e(w['example'])}</i>"]
-        if w.get("translation"):
-            lines.append(f"    {e(w['translation'])}")
-    lines += ["", f"Words learned so far: {total_sent + len(words)}"]
+    german = f"{w['article']} {w['german']}" if w.get("article") else w["german"]
+    if w.get("kind") == "false_friend":
+        head = f"{e(w['english'])} ≠ {e(german)} = {e(w['meaning'])}"
+    else:
+        head = f"{e(w['english'])} → {e(german)}"
+    lines = ["", f"{i}. <b>{head}</b>", f"    <i>{e(w['example'])}</i>"]
+    if w.get("translation"):
+        lines.append(f"    {e(w['translation'])}")
+    return lines
+
+
+def format_pack_groups(groups: list[tuple[Category, list[dict]]], total_sent: int) -> str:
+    """Telegram HTML for one pack: per pattern its rule, then per word: English → German,
+    sentence, translation. A pack is filled from the next pattern when one runs short."""
+    e = html.escape
+    count = sum(len(words) for _cat, words in groups)
+    if len(groups) == 1:
+        category = groups[0][0]
+        lines = [f"{PACK_HEADER} · {e(category.title)}", f"<i>{e(category.note)}</i>"]
+    else:
+        lines = [PACK_HEADER]
+    i = 0
+    for category, words in groups:
+        if len(groups) > 1:
+            lines += ["", f"<b>{e(category.title)}</b>", f"<i>{e(category.note)}</i>"]
+        for w in words:
+            i += 1
+            lines += _entry(i, w)
+    lines += ["", f"Words learned so far: {total_sent + count}"]
     return "\n".join(lines)
+
+
+def format_pack(category: Category, words: list[dict], total_sent: int) -> str:
+    """One-pattern pack (see format_pack_groups)."""
+    return format_pack_groups([(category, words)], total_sent)
