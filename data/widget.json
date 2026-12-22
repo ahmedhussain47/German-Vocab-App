@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 12,
+ "today": 14,
  "exam_list": {
-  "done": 91,
+  "done": 93,
   "total": 109
  },
  "words": [
+  {
+   "word": "der Kfz-Betrieb",
+   "meaning": "motor vehicle workshop / business",
+   "example": "Mein Cousin macht eine Ausbildung in einem Kfz-Betrieb.",
+   "translation": "My cousin is doing an apprenticeship at a car repair business.",
+   "hint": "Pl. die Kfz-Betriebe",
+   "date": "2026-12-22",
+   "time": "09:37",
+   "exam": true
+  },
+  {
+   "word": "die Fleischerei",
+   "meaning": "butcher's shop",
+   "example": "In der Fleischerei an der Ecke gibt es sehr gute Wurst.",
+   "translation": "The butcher's shop on the corner has very good sausage.",
+   "hint": "Pl. die Fleischereien",
+   "date": "2026-12-22",
+   "time": "09:37",
+   "exam": true
+  },
   {
    "word": "überregional handeln",
    "meaning": "to trade / to operate across regions",
@@ -384,26 +404,6 @@
    "hint": "Pl. die Möglichkeiten",
    "date": "2026-12-21",
    "time": "09:52",
-   "exam": true
-  },
-  {
-   "word": "die Auswirkung",
-   "meaning": "effect / consequence / impact",
-   "example": "Der Klimawandel hat starke Auswirkungen auf die Landwirtschaft.",
-   "translation": "Climate change has strong effects on agriculture.",
-   "hint": "Pl. die Auswirkungen",
-   "date": "2026-12-21",
-   "time": "09:37",
-   "exam": true
-  },
-  {
-   "word": "die Entwicklung",
-   "meaning": "development",
-   "example": "Die Entwicklung der neuen App hat ein Jahr gedauert.",
-   "translation": "The development of the new app took a year.",
-   "hint": "Pl. die Entwicklungen",
-   "date": "2026-12-21",
-   "time": "09:37",
    "exam": true
   }
  ],
