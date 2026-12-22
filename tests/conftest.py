@@ -138,6 +138,7 @@ def config(tmp_path) -> Config:
         special_words_file=str(tmp_path / "special_words.json"),
         llm_batch_size=5,
         daily_word_limit=20,
+        pattern_min_zipf=0,  # frequency rule has its own tests (test_patterns.py)
     )
 
 

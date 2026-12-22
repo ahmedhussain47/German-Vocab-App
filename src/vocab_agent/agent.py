@@ -23,6 +23,7 @@ from vocab_agent.patterns import (
     build_pattern_messages,
     format_pack,
     parse_pattern_items,
+    zipf,
 )
 from vocab_agent.pronunciation import Pronouncer
 from vocab_agent.scheduler import SchedulerManager, SingleInstanceLock, compute_next_slot
@@ -366,7 +367,7 @@ class VocabularyAgent:
         job = GenerationJob(
             build=lambda json_only: build_pattern_messages(category, size, avoid, json_only),
             schema=PATTERN_JSON_SCHEMA,
-            parse=lambda data: parse_pattern_items(category, data),
+            parse=lambda data: parse_pattern_items(category, data, self.config.pattern_min_zipf),
             max_tokens=4000,
         )
         added = 0
@@ -418,6 +419,13 @@ class VocabularyAgent:
             return TickResult("skipped", "no pattern words available yet")
         key, words = pack
         category = BY_KEY.get(key) or Category(key, key, "")
+        if self.config.pattern_min_zipf > 0:  # packs prepared before the frequency rule
+            rare = [w for w in words if zipf(w["german"]) < self.config.pattern_min_zipf]
+            if rare:
+                self.db.set_pattern_status([w["id"] for w in rare], "dropped")
+                words = [w for w in words if w not in rare]
+            if not words:
+                return TickResult("skipped", "queued pattern words were too rare; dropped")
         ids = [w["id"] for w in words]
         sent_before = self.db.pattern_sent_count()
         self.db.set_pattern_status(ids, "sending", self.clock())

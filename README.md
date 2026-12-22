@@ -219,6 +219,12 @@ translation underneath.
 - Words come from the free model chain with strict rules (no invented words, standard German,
   B1–B2, articles). Where a pattern has a reliable spelling rule, words that break it are
   rejected in code (e.g. *security → Sicherheit* never appears under `-ity → -ität`).
+- Only everyday words. The model must name the word Germans normally say ("everyday"); if
+  that is a different word (*evidence → Evidenz*, but Germans say *Beweis*), the word is
+  dropped. Each word must also be common in real German text: its frequency from the free,
+  offline [wordfreq](https://pypi.org/project/wordfreq/) data must be at least
+  `PATTERN_MIN_ZIPF=3.5` (about 3 uses per million words), which drops words like *Violinist*,
+  *Fraktur* or *Evidenz*.
 - No word repeats across packs or with your other vocabulary. A pattern that runs out of new
   words is skipped from then on.
 - The next pack is prepared in the background, so a slow free model does not delay the hour.

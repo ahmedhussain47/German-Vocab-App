@@ -306,8 +306,12 @@ B1 and aims for B2, and learns vocabulary through similarities between English a
 Rules (very important):
 - Never invent a German word because it resembles an English word. Only real, standard German \
 (Hochdeutsch) words in common use.
-- Prefer frequent, useful B1-B2 words: work, society, education, economy, technology, \
-environment, everyday life. Avoid rare academic words.
+- ONLY the most common words that Germans really use in everyday life: at home, at work, \
+shopping, travel, health, school, news. No academic, technical, legal or literary words, even \
+if they follow the pattern.
+- "everyday" = the word a German speaker would normally say for the English word in daily \
+life (without article). If that is a different word (evidence -> Beweis, not Evidenz), the \
+pattern word is too rare: leave it out and choose another.
 - Nouns: give the article (der/die/das) and capitalise the noun.
 - Verbs: infinitive. Adjectives: base form.
 - "kind": "cognate" if the German word is a direct counterpart of the English word, \
@@ -338,7 +342,8 @@ def build_pattern_messages(
     lines = [
         task,
         'Fields per item: english, german (without article), article ("der"/"die"/"das" or '
-        "null), meaning, example, translation (English translation of the example), kind.",
+        "null), meaning, example, translation (English translation of the example), everyday, "
+        "kind.",
     ]
     if avoid:
         lines.append("Do not use any of these German words: " + ", ".join(avoid[-150:]) + ".")
@@ -374,6 +379,7 @@ PATTERN_JSON_SCHEMA = {
                         "meaning",
                         "example",
                         "translation",
+                        "everyday",
                         "kind",
                     ],
                     "properties": {
@@ -383,6 +389,7 @@ PATTERN_JSON_SCHEMA = {
                         "meaning": _str(120),
                         "example": _str(200),
                         "translation": _str(220),
+                        "everyday": _str(60),
                         "kind": {"type": "string", "enum": list(KINDS)},
                     },
                 },
@@ -400,9 +407,12 @@ class PatternWord(BaseModel):
     meaning: str = Field(min_length=1, max_length=120)
     example: str = Field(min_length=8, max_length=200)
     translation: str = Field(min_length=5, max_length=220)
+    everyday: str = Field(default="", max_length=60)
     kind: str = "cognate"
 
-    @field_validator("english", "german", "meaning", "example", "translation", mode="before")
+    @field_validator(
+        "english", "german", "meaning", "example", "translation", "everyday", mode="before"
+    )
     @classmethod
     def _strip(cls, v: object) -> object:
         return v.strip() if isinstance(v, str) else v
@@ -461,7 +471,40 @@ def check_pattern(category: Category, word: PatternWord) -> str | None:
     return None
 
 
-def parse_pattern_items(category: Category, data: dict) -> GenerationResult:
+def _bare(word: str) -> str:
+    first, _, rest = word.strip().partition(" ")
+    return (rest if first.lower() in ARTICLES and rest else word).strip().lower()
+
+
+def check_everyday(category: Category, word: PatternWord) -> str | None:
+    """Reject a pattern word when Germans normally say something else in daily life."""
+    if category.check == "false_friend" or not word.everyday:
+        return None
+    options = {_bare(o) for o in re.split(r"[,/;]| or | oder ", word.everyday) if o.strip()}
+    if word.lemma in options:
+        return None
+    return f"not the everyday word (Germans say: {word.everyday})"
+
+
+_FREQ_SUFFIXES = ("", "e", "n", "en", "s", "er")  # plural/inflected forms count as use too
+
+
+def zipf(word: str) -> float:
+    """How common a German word is (Zipf scale: 3 = once per million words, 5 = very common)."""
+    from wordfreq import zipf_frequency
+
+    w = word.strip()
+    return max(zipf_frequency(w + suffix, "de") for suffix in _FREQ_SUFFIXES)
+
+
+def check_common(word: PatternWord, min_zipf: float) -> str | None:
+    if min_zipf <= 0:
+        return None
+    score = zipf(word.german)
+    return None if score >= min_zipf else f"too rare in everyday German (zipf {score:.1f})"
+
+
+def parse_pattern_items(category: Category, data: dict, min_zipf: float = 0.0) -> GenerationResult:
     result = GenerationResult()
     seen: set[str] = set()
     for raw in data.get("items") or []:
@@ -473,7 +516,11 @@ def parse_pattern_items(category: Category, data: dict) -> GenerationResult:
         except ValidationError as e:
             result.rejected.append((label, e.errors()[0]["msg"]))
             continue
-        problem = check_pattern(category, word)
+        problem = (
+            check_pattern(category, word)
+            or check_everyday(category, word)
+            or check_common(word, min_zipf)
+        )
         if problem:
             result.rejected.append((label, problem))
         elif word.lemma in seen:

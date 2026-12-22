@@ -13,6 +13,7 @@ from vocab_agent.patterns import (
     BY_KEY,
     CATEGORIES,
     PACK_HEADER,
+    PATTERN_JSON_SCHEMA,
     PatternWord,
     build_pattern_messages,
     check_pattern,
@@ -371,3 +372,80 @@ def test_widget_feed_lists_sent_batches(config, db):
     assert batches[0]["pattern"] == "-ity → -ität"
     assert len(batches[0]["words"]) == 10
     assert batches[0]["words"][0] == ["quality", "die Qualität"]
+
+
+# ---- everyday words only -------------------------------------------------------
+def _word(german, english, everyday="", article="die"):
+    return {
+        "english": english,
+        "german": german,
+        "article": article,
+        "meaning": english,
+        "example": f"Das ist {german}.",
+        "translation": f"That is {english}.",
+        "everyday": everyday,
+        "kind": "cognate",
+    }
+
+
+def test_rare_words_are_rejected_by_frequency():
+    data = {
+        "items": [
+            _word("Qualität", "quality"),
+            _word("Universität", "university"),
+            _word("Evidenz", "evidence"),
+            _word("Zoologität", "zoology"),  # not a word at all
+        ]
+    }
+    result = parse_pattern_items(BY_KEY["ity"], data, min_zipf=3.5)
+    assert [w.german for w in result.items] == ["Qualität", "Universität"]
+    assert {label for label, _ in result.rejected} == {"Evidenz", "Zoologität"}
+
+
+def test_word_is_rejected_when_germans_say_something_else():
+    data = {
+        "items": [
+            _word("Instanz", "instance", everyday="Beispiel"),
+            _word("Distanz", "distance", everyday="die Entfernung, die Distanz"),
+            _word("Toleranz", "tolerance", everyday="die Toleranz"),
+        ]
+    }
+    result = parse_pattern_items(BY_KEY["ance"], data)
+    assert [w.german for w in result.items] == ["Distanz", "Toleranz"]
+    assert "Beispiel" in result.rejected[0][1]
+
+
+def test_false_friends_skip_the_everyday_check():
+    data = {
+        "items": [
+            {
+                **_word("Gift", "gift", everyday="Geschenk", article="das"),
+                "kind": "false_friend",
+                "meaning": "poison",
+            }
+        ]
+    }
+    assert len(parse_pattern_items(BY_KEY["false_friends"], data).items) == 1
+
+
+def test_prompt_asks_for_everyday_words():
+    text = build_pattern_messages(BY_KEY["ity"], 10, [], json_only_hint=False)[0]["content"]
+    assert "everyday life" in text and "Beweis" in text
+    assert "everyday" in PATTERN_JSON_SCHEMA["schema"]["properties"]["items"]["items"]["required"]
+
+
+def test_rare_words_in_an_old_queued_pack_are_dropped(config, db, monkeypatch):
+    import vocab_agent.agent as agent_mod
+
+    agent, clock, _ = make_agent(config, db, llm_responses=[ity_batch(), y_batch()])
+    at(agent, clock, 8, 7)
+    at(agent, clock, 8, 22)  # queues the -y pack before the frequency rule
+    config.pattern_min_zipf = 3.5
+    monkeypatch.setattr(agent_mod, "zipf", lambda w: 2.0 if w == "Strategie" else 5.0)
+    r = at(agent, clock, 9, 7)
+    assert r.action == "sent"
+    msg = agent.telegram.sent[-1]
+    assert "Energie" in msg and "Strategie" not in msg
+    with db.connect() as conn:
+        rows = conn.execute("SELECT german FROM pattern_words WHERE status = 'dropped'")
+        assert [r[0] for r in rows] == ["Strategie"]
