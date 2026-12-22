@@ -488,12 +488,24 @@ class VocabularyAgent:
             }
             for p in self.db.recent_pattern_words(10)
         ]
+        batches = [
+            {
+                "id": batch_id,
+                "pattern": BY_KEY[category].title if category in BY_KEY else category,
+                "words": [
+                    [w["english"], f"{w['article']} {w['german']}" if w["article"] else w["german"]]
+                    for w in pack
+                ],
+            }
+            for batch_id, category, pack in self.db.sent_pattern_batches()
+        ]
         return {
             "timezone": self.config.timezone,
             "today": sum(1 for w in words if w["date"] == today),
             "exam_list": {"done": done, "total": total},
             "words": words,
             "patterns": patterns,
+            "batches": batches,
         }
 
     def write_widget_feed(self, path: Path) -> bool:

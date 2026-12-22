@@ -360,3 +360,14 @@ def test_old_untranslated_pending_pack_is_dropped_on_upgrade(config, db):
     upgraded = Database(db.db_path)
     assert upgraded.pending_pattern_batches() == 0
     assert upgraded.pattern_sent_count() == 10  # sent history is kept
+
+
+def test_widget_feed_lists_sent_batches(config, db):
+    agent, clock, _ = make_agent(config, db, llm_responses=[ity_batch(), y_batch()])
+    at(agent, clock, 8, 7)  # sends one pack
+    at(agent, clock, 8, 22)  # prefills the next one, which is not sent yet
+    batches = agent.widget_feed()["batches"]
+    assert len(batches) == 1
+    assert batches[0]["pattern"] == "-ity → -ität"
+    assert len(batches[0]["words"]) == 10
+    assert batches[0]["words"][0] == ["quality", "die Qualität"]

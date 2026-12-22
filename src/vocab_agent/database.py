@@ -481,6 +481,24 @@ class Database:
             ).fetchall()
             return [dict(r) for r in rows]
 
+    def sent_pattern_batches(self, limit: int = 400) -> list[tuple[int, str, list[dict]]]:
+        """Sent packs, oldest first, as (batch_id, category, words in pack order).
+
+        With more than `limit` packs, the newest `limit` are returned.
+        """
+        with self.connect() as conn:
+            rows = conn.execute(
+                "SELECT * FROM pattern_words WHERE status = 'sent' AND batch_id IN ("
+                "  SELECT batch_id FROM pattern_words WHERE status = 'sent' "
+                "  GROUP BY batch_id ORDER BY MIN(sent_ts) DESC, batch_id DESC LIMIT ?) "
+                "ORDER BY batch_id, id",
+                (limit,),
+            ).fetchall()
+        batches: dict[int, tuple[int, str, list[dict]]] = {}
+        for r in rows:
+            batches.setdefault(r["batch_id"], (r["batch_id"], r["category"], []))[2].append(dict(r))
+        return sorted(batches.values(), key=lambda b: (b[2][0]["sent_ts"] or "", b[0]))
+
     # ---- reviews (repetition of delivered words) ------------------------------
     def pick_review_word(self, day: date, tz: ZoneInfo) -> VocabularyRecord | None:
         """The word to repeat next: today's words, least repeated today first, oldest first.
