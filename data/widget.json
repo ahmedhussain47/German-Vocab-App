@@ -409,6 +409,62 @@
  ],
  "patterns": [
   {
+   "word": "die Musik",
+   "english": "music",
+   "meaning": "music",
+   "example": "Ich höre jeden Tag Musik.",
+   "translation": "I listen to music every day.",
+   "pattern": "-ic(s) → -ik"
+  },
+  {
+   "word": "die Politik",
+   "english": "politics",
+   "meaning": "politics",
+   "example": "Sie spricht oft über Politik.",
+   "translation": "She often talks about politics.",
+   "pattern": "-ic(s) → -ik"
+  },
+  {
+   "word": "die Logik",
+   "english": "logic",
+   "meaning": "logic",
+   "example": "Das hat keine Logik.",
+   "translation": "That has no logic.",
+   "pattern": "-ic(s) → -ik"
+  },
+  {
+   "word": "die Statistik",
+   "english": "statistics",
+   "meaning": "statistics",
+   "example": "Die Statistik ist wichtig.",
+   "translation": "The statistics are important.",
+   "pattern": "-ic(s) → -ik"
+  },
+  {
+   "word": "die Panik",
+   "english": "panic",
+   "meaning": "panic",
+   "example": "Ich habe keine Panik.",
+   "translation": "I am not panicking.",
+   "pattern": "-ic(s) → -ik"
+  },
+  {
+   "word": "die Elektronik",
+   "english": "electronics",
+   "meaning": "electronics",
+   "example": "Ich kaufe neue Elektronik.",
+   "translation": "I am buying new electronics.",
+   "pattern": "-ic(s) → -ik"
+  },
+  {
+   "word": "die Klinik",
+   "english": "clinic",
+   "meaning": "clinic",
+   "example": "Er arbeitet in der Klinik.",
+   "translation": "He works at the clinic.",
+   "pattern": "-ic(s) → -ik"
+  },
+  {
    "word": "die Demokratie",
    "english": "democracy",
    "meaning": "a system of government by the whole population",
@@ -431,62 +487,6 @@
    "example": "Ich lese gern die Biografie berühmter Personen.",
    "translation": "I like reading biographies of famous people.",
    "pattern": "-graphy → -grafie / -graphie"
-  },
-  {
-   "word": "die Fotografie",
-   "english": "photography",
-   "meaning": "art of taking photographs",
-   "example": "Die Fotografie ist mein liebstes Hobby am Wochenende.",
-   "translation": "Photography is my favorite hobby on weekends.",
-   "pattern": "-graphy → -grafie / -graphie"
-  },
-  {
-   "word": "die Biologie",
-   "english": "biology",
-   "meaning": "the science of life and living organisms",
-   "example": "Die Biologie ist mein Lieblingsfach.",
-   "translation": "Biology is my favorite subject.",
-   "pattern": "-logy → -logie"
-  },
-  {
-   "word": "die Soziologie",
-   "english": "sociology",
-   "meaning": "the study of society and social behavior",
-   "example": "Sie studiert Soziologie an der Universität.",
-   "translation": "She is studying sociology at university.",
-   "pattern": "-logy → -logie"
-  },
-  {
-   "word": "die Psychologie",
-   "english": "psychology",
-   "meaning": "the study of the mind and behavior",
-   "example": "Psychologie interessiert mich sehr.",
-   "translation": "I am very interested in psychology.",
-   "pattern": "-logy → -logie"
-  },
-  {
-   "word": "die Technologie",
-   "english": "technology",
-   "meaning": "the practical use of scientific knowledge",
-   "example": "Neue Technologie verändert unsere Arbeit.",
-   "translation": "New technology is changing our work.",
-   "pattern": "-logy → -logie"
-  },
-  {
-   "word": "die Ökologie",
-   "english": "ecology",
-   "meaning": "the study of nature and the environment",
-   "example": "Ökologie schützt die Umwelt.",
-   "translation": "Ecology protects the environment.",
-   "pattern": "-logy → -logie"
-  },
-  {
-   "word": "die Ideologie",
-   "english": "ideology",
-   "meaning": "a system of political or social ideas",
-   "example": "Diese Ideologie ist gefährlich.",
-   "translation": "This ideology is dangerous.",
-   "pattern": "-logy → -logie"
   }
  ],
  "batches": [
@@ -943,6 +943,40 @@
     [
      "bureaucracy",
      "die Bürokratie"
+    ]
+   ]
+  },
+  {
+   "id": 13,
+   "pattern": "-ic(s) → -ik",
+   "words": [
+    [
+     "music",
+     "die Musik"
+    ],
+    [
+     "politics",
+     "die Politik"
+    ],
+    [
+     "logic",
+     "die Logik"
+    ],
+    [
+     "statistics",
+     "die Statistik"
+    ],
+    [
+     "panic",
+     "die Panik"
+    ],
+    [
+     "electronics",
+     "die Elektronik"
+    ],
+    [
+     "clinic",
+     "die Klinik"
     ]
    ]
   }
