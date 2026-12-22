@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 4,
+ "today": 6,
  "exam_list": {
-  "done": 83,
+  "done": 85,
   "total": 109
  },
  "words": [
+  {
+   "word": "Fortschritte machen",
+   "meaning": "to make progress",
+   "example": "Seit dem Kurs mache ich beim Sprechen große Fortschritte.",
+   "translation": "Since the course I have been making great progress in speaking.",
+   "hint": "bei, in + Dativ",
+   "date": "2026-12-22",
+   "time": "08:37",
+   "exam": true
+  },
+  {
+   "word": "eine Frage stellen",
+   "meaning": "to ask a question",
+   "example": "Darf ich Ihnen eine Frage stellen?",
+   "translation": "May I ask you a question?",
+   "hint": "+ Dativ",
+   "date": "2026-12-22",
+   "time": "08:37",
+   "exam": true
+  },
   {
    "word": "Verantwortung übernehmen",
    "meaning": "to take responsibility",
@@ -384,26 +404,6 @@
    "hint": "Pl. die Angaben",
    "date": "2026-12-21",
    "time": "08:52",
-   "exam": true
-  },
-  {
-   "word": "die Geschäftsverhandlungen",
-   "meaning": "business negotiations",
-   "example": "Die Geschäftsverhandlungen mit dem neuen Partner dauerten drei Tage.",
-   "translation": "The business negotiations with the new partner lasted three days.",
-   "hint": "",
-   "date": "2026-12-21",
-   "time": "08:37",
-   "exam": true
-  },
-  {
-   "word": "der Bericht",
-   "meaning": "report",
-   "example": "Bis Freitag muss ich einen Bericht über das Projekt schreiben.",
-   "translation": "I have to write a report on the project by Friday.",
-   "hint": "Pl. die Berichte",
-   "date": "2026-12-21",
-   "time": "08:37",
    "exam": true
   }
  ],
