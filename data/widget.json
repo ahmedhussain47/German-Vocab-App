@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 2,
+ "today": 4,
  "exam_list": {
-  "done": 81,
+  "done": 83,
   "total": 109
  },
  "words": [
+  {
+   "word": "Verantwortung übernehmen",
+   "meaning": "to take responsibility",
+   "example": "Als Teamleiter übernimmt er die Verantwortung für das Projekt.",
+   "translation": "As team leader he takes responsibility for the project.",
+   "hint": "für + Akkusativ",
+   "date": "2026-12-22",
+   "time": "08:22",
+   "exam": true
+  },
+  {
+   "word": "eine Entscheidung treffen",
+   "meaning": "to make a decision",
+   "example": "Wir müssen bis Montag eine Entscheidung treffen.",
+   "translation": "We have to make a decision by Monday.",
+   "hint": "",
+   "date": "2026-12-22",
+   "time": "08:22",
+   "exam": true
+  },
   {
    "word": "die Meinung vertreten",
    "meaning": "to hold / to express the opinion",
@@ -384,26 +404,6 @@
    "hint": "Pl. die Berichte",
    "date": "2026-12-21",
    "time": "08:37",
-   "exam": true
-  },
-  {
-   "word": "das Gesetz",
-   "meaning": "law",
-   "example": "Das neue Gesetz tritt im Januar in Kraft.",
-   "translation": "The new law comes into force in January.",
-   "hint": "Pl. die Gesetze",
-   "date": "2026-12-21",
-   "time": "08:22",
-   "exam": true
-  },
-  {
-   "word": "das Sprachgebiet",
-   "meaning": "language area / language region",
-   "example": "In der Schweiz gibt es vier Sprachgebiete.",
-   "translation": "There are four language regions in Switzerland.",
-   "hint": "Pl. die Sprachgebiete",
-   "date": "2026-12-21",
-   "time": "08:22",
    "exam": true
   }
  ],
