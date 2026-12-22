@@ -409,6 +409,38 @@
  ],
  "patterns": [
   {
+   "word": "romantisch",
+   "english": "romantic",
+   "meaning": "romantic",
+   "example": "Das war ein romantischer Abend.",
+   "translation": "That was a romantic evening.",
+   "pattern": "-ic → -isch"
+  },
+  {
+   "word": "klassisch",
+   "english": "classic",
+   "meaning": "classical",
+   "example": "Ich mag klassische Musik.",
+   "translation": "I like classical music.",
+   "pattern": "-ic → -isch"
+  },
+  {
+   "word": "realistisch",
+   "english": "realistic",
+   "meaning": "realistic",
+   "example": "Das ist ein realistischer Plan.",
+   "translation": "That is a realistic plan.",
+   "pattern": "-ic → -isch"
+  },
+  {
+   "word": "elektrisch",
+   "english": "electric",
+   "meaning": "electric",
+   "example": "Das ist ein elektrisches Gerät.",
+   "translation": "That is an electric device.",
+   "pattern": "-ic → -isch"
+  },
+  {
    "word": "der Lehrer",
    "english": "teacher",
    "meaning": "a person who teaches",
@@ -455,38 +487,6 @@
    "example": "Der Bäcker backt.",
    "translation": "The baker bakes.",
    "pattern": "-er → -er (people and tools)"
-  },
-  {
-   "word": "der Gärtner",
-   "english": "gardener",
-   "meaning": "a person who works in a garden",
-   "example": "Der Gärtner gießt.",
-   "translation": "The gardener waters.",
-   "pattern": "-er → -er (people and tools)"
-  },
-  {
-   "word": "der Leser",
-   "english": "reader",
-   "meaning": "a person who reads",
-   "example": "Der Leser liest.",
-   "translation": "The reader reads.",
-   "pattern": "-er → -er (people and tools)"
-  },
-  {
-   "word": "der Verlierer",
-   "english": "loser",
-   "meaning": "a person who loses",
-   "example": "Der Verlierer geht.",
-   "translation": "The loser leaves.",
-   "pattern": "-er → -er (people and tools)"
-  },
-  {
-   "word": "die Musik",
-   "english": "music",
-   "meaning": "music",
-   "example": "Ich höre jeden Tag Musik.",
-   "translation": "I listen to music every day.",
-   "pattern": "-ic(s) → -ik"
   }
  ],
  "batches": [
@@ -1019,6 +1019,28 @@
     [
      "loser",
      "der Verlierer"
+    ]
+   ]
+  },
+  {
+   "id": 15,
+   "pattern": "-ic → -isch",
+   "words": [
+    [
+     "romantic",
+     "romantisch"
+    ],
+    [
+     "classic",
+     "klassisch"
+    ],
+    [
+     "realistic",
+     "realistisch"
+    ],
+    [
+     "electric",
+     "elektrisch"
     ]
    ]
   }
