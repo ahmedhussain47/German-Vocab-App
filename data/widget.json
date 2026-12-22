@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 20,
+ "today": 22,
  "exam_list": {
-  "done": 99,
+  "done": 101,
   "total": 109
  },
  "words": [
+  {
+   "word": "samt",
+   "meaning": "together with / including",
+   "example": "Er kam samt seiner ganzen Familie zur Feier.",
+   "translation": "He came to the party together with his whole family.",
+   "hint": "+ Dativ",
+   "date": "2026-12-22",
+   "time": "10:37",
+   "exam": true
+  },
+  {
+   "word": "der Wahrnehmungsbereich",
+   "meaning": "perceptual field / range of perception",
+   "example": "Sehr hohe Töne liegen außerhalb des menschlichen Wahrnehmungsbereichs.",
+   "translation": "Very high-pitched sounds lie outside the range of human perception.",
+   "hint": "Pl. die Wahrnehmungsbereiche",
+   "date": "2026-12-22",
+   "time": "10:37",
+   "exam": true
+  },
   {
    "word": "der Wandel",
    "meaning": "change / transformation",
@@ -384,26 +404,6 @@
    "hint": "",
    "date": "2026-12-21",
    "time": "10:52",
-   "exam": true
-  },
-  {
-   "word": "der Kommilitone / die Kommilitonin",
-   "meaning": "fellow university student",
-   "example": "Mit meinen Kommilitonen bereite ich mich auf die Prüfung vor.",
-   "translation": "I am preparing for the exam with my fellow students.",
-   "hint": "Pl. die Kommilitonen",
-   "date": "2026-12-21",
-   "time": "10:37",
-   "exam": true
-  },
-  {
-   "word": "der Hersteller",
-   "meaning": "manufacturer",
-   "example": "Bei Problemen sollten Sie sich direkt an den Hersteller wenden.",
-   "translation": "If there are problems, you should contact the manufacturer directly.",
-   "hint": "Pl. die Hersteller",
-   "date": "2026-12-21",
-   "time": "10:37",
    "exam": true
   }
  ],
