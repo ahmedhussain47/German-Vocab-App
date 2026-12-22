@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 28,
+ "today": 30,
  "exam_list": {
-  "done": 107,
+  "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "anhängen",
+   "meaning": "to append / to attach",
+   "example": "Ich hänge Ihnen die Rechnung als PDF an.",
+   "translation": "I am attaching the invoice as a PDF for you.",
+   "hint": "+ Dativ + Akkusativ",
+   "date": "2026-12-22",
+   "time": "11:39",
+   "exam": true
+  },
+  {
+   "word": "hinzufügen",
+   "meaning": "to add",
+   "example": "Fügen Sie dem Teig zum Schluss etwas Zucker hinzu.",
+   "translation": "Finally, add a little sugar to the dough.",
+   "hint": "+ Dativ + Akkusativ",
+   "date": "2026-12-22",
+   "time": "11:39",
+   "exam": true
+  },
   {
    "word": "geführt",
    "meaning": "led / managed / guided",
@@ -384,26 +404,6 @@
    "hint": "von + Dativ",
    "date": "2026-12-21",
    "time": "12:07",
-   "exam": true
-  },
-  {
-   "word": "zerrissen",
-   "meaning": "torn / ripped",
-   "example": "Nach der Wanderung war meine Jacke am Ärmel zerrissen.",
-   "translation": "After the hike my jacket was torn at the sleeve.",
-   "hint": "",
-   "date": "2026-12-21",
-   "time": "11:52",
-   "exam": true
-  },
-  {
-   "word": "schwanger",
-   "meaning": "pregnant",
-   "example": "Meine Schwester ist im fünften Monat schwanger.",
-   "translation": "My sister is five months pregnant.",
-   "hint": "",
-   "date": "2026-12-21",
-   "time": "11:52",
    "exam": true
   }
  ],
