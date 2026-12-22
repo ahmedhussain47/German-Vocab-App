@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 14,
+ "today": 16,
  "exam_list": {
-  "done": 93,
+  "done": 95,
   "total": 109
  },
  "words": [
+  {
+   "word": "das Unternehmen",
+   "meaning": "company / business; undertaking",
+   "example": "Das Unternehmen hat im letzten Jahr 50 neue Mitarbeiter eingestellt.",
+   "translation": "The company hired 50 new employees last year.",
+   "hint": "Pl. die Unternehmen",
+   "date": "2026-12-22",
+   "time": "09:52",
+   "exam": true
+  },
+  {
+   "word": "das Handelsunternehmen",
+   "meaning": "trading company",
+   "example": "Sie arbeitet im Einkauf eines großen Handelsunternehmens.",
+   "translation": "She works in purchasing at a large trading company.",
+   "hint": "Pl. die Handelsunternehmen",
+   "date": "2026-12-22",
+   "time": "09:52",
+   "exam": true
+  },
   {
    "word": "der Kfz-Betrieb",
    "meaning": "motor vehicle workshop / business",
@@ -384,26 +404,6 @@
    "hint": "Pl. die Umgebungen",
    "date": "2026-12-21",
    "time": "10:07",
-   "exam": true
-  },
-  {
-   "word": "der Zusammenhang",
-   "meaning": "connection / context",
-   "example": "Gibt es einen Zusammenhang zwischen Schlaf und Konzentration?",
-   "translation": "Is there a connection between sleep and concentration?",
-   "hint": "Pl. die Zusammenhänge",
-   "date": "2026-12-21",
-   "time": "09:52",
-   "exam": true
-  },
-  {
-   "word": "die Möglichkeit",
-   "meaning": "possibility / opportunity",
-   "example": "Hier hast du die Möglichkeit, jeden Tag Deutsch zu sprechen.",
-   "translation": "Here you have the opportunity to speak German every day.",
-   "hint": "Pl. die Möglichkeiten",
-   "date": "2026-12-21",
-   "time": "09:52",
    "exam": true
   }
  ],
