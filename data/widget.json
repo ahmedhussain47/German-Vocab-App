@@ -409,6 +409,22 @@
  ],
  "patterns": [
   {
+   "word": "die Biografie",
+   "english": "biography",
+   "meaning": "life story of another person",
+   "example": "Ich lese gern die Biografie berühmter Personen.",
+   "translation": "I like reading biographies of famous people.",
+   "pattern": "-graphy → -grafie / -graphie"
+  },
+  {
+   "word": "die Fotografie",
+   "english": "photography",
+   "meaning": "art of taking photographs",
+   "example": "Die Fotografie ist mein liebstes Hobby am Wochenende.",
+   "translation": "Photography is my favorite hobby on weekends.",
+   "pattern": "-graphy → -grafie / -graphie"
+  },
+  {
    "word": "die Biologie",
    "english": "biology",
    "meaning": "the science of life and living organisms",
@@ -470,22 +486,6 @@
    "meaning": "the study of animals",
    "example": "Die Zoologie erforscht Tiere.",
    "translation": "Zoology researches animals.",
-   "pattern": "-logy → -logie"
-  },
-  {
-   "word": "die Meteorologie",
-   "english": "meteorology",
-   "meaning": "the study of weather and climate",
-   "example": "Die Meteorologie sagt das Wetter voraus.",
-   "translation": "Meteorology predicts the weather.",
-   "pattern": "-logy → -logie"
-  },
-  {
-   "word": "die Kriminologie",
-   "english": "criminology",
-   "meaning": "the study of crime and criminals",
-   "example": "Die Kriminologie untersucht Straftaten.",
-   "translation": "Criminology investigates criminal offenses.",
    "pattern": "-logy → -logie"
   }
  ],
@@ -915,6 +915,20 @@
     [
      "criminology",
      "die Kriminologie"
+    ]
+   ]
+  },
+  {
+   "id": 11,
+   "pattern": "-graphy → -grafie / -graphie",
+   "words": [
+    [
+     "biography",
+     "die Biografie"
+    ],
+    [
+     "photography",
+     "die Fotografie"
     ]
    ]
   }
