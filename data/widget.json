@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 6,
+ "today": 8,
  "exam_list": {
-  "done": 85,
+  "done": 87,
   "total": 109
  },
  "words": [
+  {
+   "word": "im Gegensatz zu",
+   "meaning": "in contrast to / unlike",
+   "example": "Im Gegensatz zu meinem Bruder stehe ich gern früh auf.",
+   "translation": "Unlike my brother, I like getting up early.",
+   "hint": "zu + Dativ",
+   "date": "2026-12-22",
+   "time": "08:52",
+   "exam": true
+  },
+  {
+   "word": "Kritik üben",
+   "meaning": "to criticise",
+   "example": "Die Opposition übt scharfe Kritik an dem neuen Gesetz.",
+   "translation": "The opposition sharply criticises the new law.",
+   "hint": "an + Dativ",
+   "date": "2026-12-22",
+   "time": "08:52",
+   "exam": true
+  },
   {
    "word": "Fortschritte machen",
    "meaning": "to make progress",
@@ -384,26 +404,6 @@
    "hint": "Pl. die Herausforderungen",
    "date": "2026-12-21",
    "time": "09:07",
-   "exam": true
-  },
-  {
-   "word": "die Ergänzung",
-   "meaning": "addition / supplement",
-   "example": "Als Ergänzung zum Kurs gibt es Übungen im Internet.",
-   "translation": "As a supplement to the course there are exercises online.",
-   "hint": "Pl. die Ergänzungen",
-   "date": "2026-12-21",
-   "time": "08:52",
-   "exam": true
-  },
-  {
-   "word": "die Angabe",
-   "meaning": "information / detail / statement",
-   "example": "Bitte überprüfen Sie Ihre Angaben vor dem Absenden.",
-   "translation": "Please check your details before sending.",
-   "hint": "Pl. die Angaben",
-   "date": "2026-12-21",
-   "time": "08:52",
    "exam": true
   }
  ],
