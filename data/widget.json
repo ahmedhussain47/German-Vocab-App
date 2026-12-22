@@ -1,11 +1,31 @@
 {
  "timezone": "Europe/Berlin",
- "today": 8,
+ "today": 10,
  "exam_list": {
-  "done": 87,
+  "done": 89,
   "total": 109
  },
  "words": [
+  {
+   "word": "Zöpfchen flechten",
+   "meaning": "to braid little plaits",
+   "example": "Die Mutter flicht ihrer Tochter jeden Morgen zwei Zöpfchen.",
+   "translation": "The mother braids two little plaits for her daughter every morning.",
+   "hint": "",
+   "date": "2026-12-22",
+   "time": "09:07",
+   "exam": true
+  },
+  {
+   "word": "aufgrund",
+   "meaning": "due to / because of",
+   "example": "Aufgrund des Streiks fallen heute viele Züge aus.",
+   "translation": "Due to the strike, many trains are cancelled today.",
+   "hint": "+ Genitiv",
+   "date": "2026-12-22",
+   "time": "09:07",
+   "exam": true
+  },
   {
    "word": "im Gegensatz zu",
    "meaning": "in contrast to / unlike",
@@ -385,29 +405,65 @@
    "date": "2026-12-21",
    "time": "09:22",
    "exam": true
-  },
-  {
-   "word": "die Voraussetzung",
-   "meaning": "prerequisite / requirement",
-   "example": "Eine Voraussetzung für die Stelle ist ein abgeschlossenes Studium.",
-   "translation": "A prerequisite for the position is a completed degree.",
-   "hint": "Pl. die Voraussetzungen",
-   "date": "2026-12-21",
-   "time": "09:07",
-   "exam": true
-  },
-  {
-   "word": "die Herausforderung",
-   "meaning": "challenge",
-   "example": "Der Umzug in ein neues Land war eine große Herausforderung für mich.",
-   "translation": "Moving to a new country was a big challenge for me.",
-   "hint": "Pl. die Herausforderungen",
-   "date": "2026-12-21",
-   "time": "09:07",
-   "exam": true
   }
  ],
  "patterns": [
+  {
+   "word": "die Konferenz",
+   "english": "conference",
+   "meaning": "conference",
+   "example": "Die Konferenz beginnt um neun Uhr.",
+   "translation": "The conference starts at nine o'clock.",
+   "pattern": "-ence → -enz"
+  },
+  {
+   "word": "die Intelligenz",
+   "english": "intelligence",
+   "meaning": "intelligence",
+   "example": "Sie hat eine große Intelligenz.",
+   "translation": "She has great intelligence.",
+   "pattern": "-ence → -enz"
+  },
+  {
+   "word": "die Existenz",
+   "english": "existence",
+   "meaning": "existence",
+   "example": "Die Existenz des Lebens ist faszinierend.",
+   "translation": "The existence of life is fascinating.",
+   "pattern": "-ence → -enz"
+  },
+  {
+   "word": "die Referenz",
+   "english": "reference",
+   "meaning": "reference",
+   "example": "Das ist eine wichtige Referenz.",
+   "translation": "That is an important reference.",
+   "pattern": "-ence → -enz"
+  },
+  {
+   "word": "die Präsenz",
+   "english": "presence",
+   "meaning": "presence",
+   "example": "Seine Präsenz im Büro ist wichtig.",
+   "translation": "His presence in the office is important.",
+   "pattern": "-ence → -enz"
+  },
+  {
+   "word": "die Differenz",
+   "english": "difference",
+   "meaning": "difference",
+   "example": "Die Differenz ist nur zehn Euro.",
+   "translation": "The difference is only ten euros.",
+   "pattern": "-ence → -enz"
+  },
+  {
+   "word": "die Evidenz",
+   "english": "evidence",
+   "meaning": "evidence",
+   "example": "Es gibt keine Evidenz für diese Behauptung.",
+   "translation": "There is no evidence for this claim.",
+   "pattern": "-ence → -enz"
+  },
   {
    "word": "die Distanz",
    "english": "distance",
@@ -431,62 +487,6 @@
    "example": "Die Relevanz ist unklar.",
    "translation": "The relevance is unclear.",
    "pattern": "-ance → -anz"
-  },
-  {
-   "word": "die Eleganz",
-   "english": "elegance",
-   "meaning": "elegance",
-   "example": "Sie hat Eleganz.",
-   "translation": "She has elegance.",
-   "pattern": "-ance → -anz"
-  },
-  {
-   "word": "die Substanz",
-   "english": "substance",
-   "meaning": "substance",
-   "example": "Die Substanz ist rein.",
-   "translation": "The substance is pure.",
-   "pattern": "-ance → -anz"
-  },
-  {
-   "word": "die Dominanz",
-   "english": "dominance",
-   "meaning": "dominance",
-   "example": "Die Dominanz wächst.",
-   "translation": "The dominance grows.",
-   "pattern": "-ance → -anz"
-  },
-  {
-   "word": "die Instanz",
-   "english": "instance",
-   "meaning": "instance, level of authority",
-   "example": "Die Instanz entscheidet.",
-   "translation": "The instance decides.",
-   "pattern": "-ance → -anz"
-  },
-  {
-   "word": "die Arroganz",
-   "english": "arrogance",
-   "meaning": "arrogance",
-   "example": "Arroganz nervt mich.",
-   "translation": "Arrogance annoys me.",
-   "pattern": "-ance → -anz"
-  },
-  {
-   "word": "die Ignoranz",
-   "english": "ignorance",
-   "meaning": "ignorance",
-   "example": "Ignoranz schadet allen.",
-   "translation": "Ignorance harms everyone.",
-   "pattern": "-ance → -anz"
-  },
-  {
-   "word": "der Journalist",
-   "english": "journalist",
-   "meaning": "journalist",
-   "example": "Der Journalist schreibt einen Artikel.",
-   "translation": "The journalist writes an article.",
-   "pattern": "-ist → -ist (people)"
   }
  ]
 }
