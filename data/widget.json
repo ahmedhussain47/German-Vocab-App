@@ -409,84 +409,514 @@
  ],
  "patterns": [
   {
-   "word": "die Kultur",
-   "english": "culture",
-   "meaning": "culture",
-   "example": "Die Kultur in diesem Land ist sehr vielfältig.",
-   "translation": "The culture in this country is very diverse.",
-   "pattern": "-ure → -ur"
+   "word": "die Biologie",
+   "english": "biology",
+   "meaning": "the science of life and living organisms",
+   "example": "Die Biologie ist mein Lieblingsfach.",
+   "translation": "Biology is my favorite subject.",
+   "pattern": "-logy → -logie"
   },
   {
-   "word": "die Natur",
-   "english": "nature",
-   "meaning": "nature",
-   "example": "Die Natur im Wald ist sehr schön.",
-   "translation": "Nature in the forest is very beautiful.",
-   "pattern": "-ure → -ur"
+   "word": "die Soziologie",
+   "english": "sociology",
+   "meaning": "the study of society and social behavior",
+   "example": "Sie studiert Soziologie an der Universität.",
+   "translation": "She is studying sociology at university.",
+   "pattern": "-logy → -logie"
   },
   {
-   "word": "die Temperatur",
-   "english": "temperature",
-   "meaning": "temperature",
-   "example": "Die Temperatur sinkt im Winter schnell.",
-   "translation": "The temperature drops quickly in winter.",
-   "pattern": "-ure → -ur"
+   "word": "die Psychologie",
+   "english": "psychology",
+   "meaning": "the study of the mind and behavior",
+   "example": "Psychologie interessiert mich sehr.",
+   "translation": "I am very interested in psychology.",
+   "pattern": "-logy → -logie"
   },
   {
-   "word": "die Literatur",
-   "english": "literature",
-   "meaning": "literature",
-   "example": "Sie liest gerne moderne Literatur.",
-   "translation": "She likes reading modern literature.",
-   "pattern": "-ure → -ur"
+   "word": "die Technologie",
+   "english": "technology",
+   "meaning": "the practical use of scientific knowledge",
+   "example": "Neue Technologie verändert unsere Arbeit.",
+   "translation": "New technology is changing our work.",
+   "pattern": "-logy → -logie"
   },
   {
-   "word": "die Skulptur",
-   "english": "sculpture",
-   "meaning": "sculpture",
-   "example": "Das Museum zeigt eine alte Skulptur.",
-   "translation": "The museum shows an old sculpture.",
-   "pattern": "-ure → -ur"
+   "word": "die Ökologie",
+   "english": "ecology",
+   "meaning": "the study of nature and the environment",
+   "example": "Ökologie schützt die Umwelt.",
+   "translation": "Ecology protects the environment.",
+   "pattern": "-logy → -logie"
   },
   {
-   "word": "die Kreatur",
-   "english": "creature",
-   "meaning": "creature",
-   "example": "Die Kreatur im See ist unbekannt.",
-   "translation": "The creature in the lake is unknown.",
-   "pattern": "-ure → -ur"
+   "word": "die Ideologie",
+   "english": "ideology",
+   "meaning": "a system of political or social ideas",
+   "example": "Diese Ideologie ist gefährlich.",
+   "translation": "This ideology is dangerous.",
+   "pattern": "-logy → -logie"
   },
   {
-   "word": "die Textur",
-   "english": "texture",
-   "meaning": "texture",
-   "example": "Die Textur des Stoffes ist weich.",
-   "translation": "The texture of the fabric is soft.",
-   "pattern": "-ure → -ur"
+   "word": "die Geologie",
+   "english": "geology",
+   "meaning": "the study of the Earth and rocks",
+   "example": "Er mag Geologie und Steine.",
+   "translation": "He likes geology and rocks.",
+   "pattern": "-logy → -logie"
   },
   {
-   "word": "die Struktur",
-   "english": "structure",
-   "meaning": "structure",
-   "example": "Die Struktur des Textes ist klar.",
-   "translation": "The structure of the text is clear.",
-   "pattern": "-ure → -ur"
+   "word": "die Zoologie",
+   "english": "zoology",
+   "meaning": "the study of animals",
+   "example": "Die Zoologie erforscht Tiere.",
+   "translation": "Zoology researches animals.",
+   "pattern": "-logy → -logie"
   },
   {
-   "word": "die Signatur",
-   "english": "signature",
-   "meaning": "signature",
-   "example": "Die Signatur am Ende des Briefs fehlt.",
-   "translation": "The signature at the end of the letter is missing.",
-   "pattern": "-ure → -ur"
+   "word": "die Meteorologie",
+   "english": "meteorology",
+   "meaning": "the study of weather and climate",
+   "example": "Die Meteorologie sagt das Wetter voraus.",
+   "translation": "Meteorology predicts the weather.",
+   "pattern": "-logy → -logie"
   },
   {
-   "word": "die Fraktur",
-   "english": "fracture",
-   "meaning": "fracture",
-   "example": "Er hat eine Fraktur im Arm.",
-   "translation": "He has a fracture in his arm.",
-   "pattern": "-ure → -ur"
+   "word": "die Kriminologie",
+   "english": "criminology",
+   "meaning": "the study of crime and criminals",
+   "example": "Die Kriminologie untersucht Straftaten.",
+   "translation": "Criminology investigates criminal offenses.",
+   "pattern": "-logy → -logie"
+  }
+ ],
+ "batches": [
+  {
+   "id": 1,
+   "pattern": "-ity → -ität",
+   "words": [
+    [
+     "university",
+     "die Universität"
+    ],
+    [
+     "authority",
+     "die Autorität"
+    ],
+    [
+     "activity",
+     "die Aktivität"
+    ],
+    [
+     "quality",
+     "die Qualität"
+    ],
+    [
+     "nationality",
+     "die Nationalität"
+    ],
+    [
+     "stability",
+     "die Stabilität"
+    ],
+    [
+     "mobility",
+     "die Mobilität"
+    ],
+    [
+     "identity",
+     "die Identität"
+    ],
+    [
+     "productivity",
+     "die Produktivität"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "pattern": "-tion → -tion",
+   "words": [
+    [
+     "information",
+     "die Information"
+    ],
+    [
+     "communication",
+     "die Kommunikation"
+    ],
+    [
+     "organization",
+     "die Organisation"
+    ],
+    [
+     "station",
+     "die Station"
+    ],
+    [
+     "nation",
+     "die Nation"
+    ],
+    [
+     "tradition",
+     "die Tradition"
+    ],
+    [
+     "situation",
+     "die Situation"
+    ],
+    [
+     "emotion",
+     "die Emotion"
+    ],
+    [
+     "motivation",
+     "die Motivation"
+    ],
+    [
+     "combination",
+     "die Kombination"
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "pattern": "-sion → -sion",
+   "words": [
+    [
+     "discussion",
+     "die Diskussion"
+    ],
+    [
+     "version",
+     "die Version"
+    ],
+    [
+     "session",
+     "die Session"
+    ],
+    [
+     "emission",
+     "die Emission"
+    ],
+    [
+     "dimension",
+     "die Dimension"
+    ],
+    [
+     "aggression",
+     "die Aggression"
+    ],
+    [
+     "depression",
+     "die Depression"
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "pattern": "-ism → -ismus",
+   "words": [
+    [
+     "capitalism",
+     "der Kapitalismus"
+    ],
+    [
+     "tourism",
+     "der Tourismus"
+    ],
+    [
+     "journalism",
+     "der Journalismus"
+    ],
+    [
+     "optimism",
+     "der Optimismus"
+    ],
+    [
+     "pessimism",
+     "der Pessimismus"
+    ],
+    [
+     "racism",
+     "der Rassismus"
+    ],
+    [
+     "feminism",
+     "der Feminismus"
+    ],
+    [
+     "socialism",
+     "der Sozialismus"
+    ],
+    [
+     "individualism",
+     "der Individualismus"
+    ],
+    [
+     "extremism",
+     "der Extremismus"
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "pattern": "-ist → -ist (people)",
+   "words": [
+    [
+     "journalist",
+     "der Journalist"
+    ],
+    [
+     "tourist",
+     "der Tourist"
+    ],
+    [
+     "specialist",
+     "der Spezialist"
+    ],
+    [
+     "optimist",
+     "der Optimist"
+    ],
+    [
+     "pessimist",
+     "der Pessimist"
+    ],
+    [
+     "realist",
+     "der Realist"
+    ],
+    [
+     "idealist",
+     "der Idealist"
+    ],
+    [
+     "feminist",
+     "der Feminist"
+    ],
+    [
+     "florist",
+     "der Florist"
+    ],
+    [
+     "violinist",
+     "der Violinist"
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "pattern": "-ance → -anz",
+   "words": [
+    [
+     "distance",
+     "die Distanz"
+    ],
+    [
+     "tolerance",
+     "die Toleranz"
+    ],
+    [
+     "relevance",
+     "die Relevanz"
+    ],
+    [
+     "elegance",
+     "die Eleganz"
+    ],
+    [
+     "substance",
+     "die Substanz"
+    ],
+    [
+     "dominance",
+     "die Dominanz"
+    ],
+    [
+     "instance",
+     "die Instanz"
+    ],
+    [
+     "arrogance",
+     "die Arroganz"
+    ],
+    [
+     "ignorance",
+     "die Ignoranz"
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "pattern": "-ence → -enz",
+   "words": [
+    [
+     "conference",
+     "die Konferenz"
+    ],
+    [
+     "intelligence",
+     "die Intelligenz"
+    ],
+    [
+     "existence",
+     "die Existenz"
+    ],
+    [
+     "reference",
+     "die Referenz"
+    ],
+    [
+     "presence",
+     "die Präsenz"
+    ],
+    [
+     "difference",
+     "die Differenz"
+    ],
+    [
+     "evidence",
+     "die Evidenz"
+    ]
+   ]
+  },
+  {
+   "id": 8,
+   "pattern": "-ment → -ment",
+   "words": [
+    [
+     "document",
+     "das Dokument"
+    ],
+    [
+     "instrument",
+     "das Instrument"
+    ],
+    [
+     "argument",
+     "das Argument"
+    ],
+    [
+     "experiment",
+     "das Experiment"
+    ],
+    [
+     "compliment",
+     "das Kompliment"
+    ],
+    [
+     "parliament",
+     "das Parlament"
+    ],
+    [
+     "management",
+     "das Management"
+    ],
+    [
+     "monument",
+     "das Monument"
+    ],
+    [
+     "segment",
+     "das Segment"
+    ],
+    [
+     "fragment",
+     "das Fragment"
+    ]
+   ]
+  },
+  {
+   "id": 9,
+   "pattern": "-ure → -ur",
+   "words": [
+    [
+     "culture",
+     "die Kultur"
+    ],
+    [
+     "nature",
+     "die Natur"
+    ],
+    [
+     "temperature",
+     "die Temperatur"
+    ],
+    [
+     "literature",
+     "die Literatur"
+    ],
+    [
+     "sculpture",
+     "die Skulptur"
+    ],
+    [
+     "creature",
+     "die Kreatur"
+    ],
+    [
+     "texture",
+     "die Textur"
+    ],
+    [
+     "structure",
+     "die Struktur"
+    ],
+    [
+     "signature",
+     "die Signatur"
+    ],
+    [
+     "fracture",
+     "die Fraktur"
+    ]
+   ]
+  },
+  {
+   "id": 10,
+   "pattern": "-logy → -logie",
+   "words": [
+    [
+     "biology",
+     "die Biologie"
+    ],
+    [
+     "sociology",
+     "die Soziologie"
+    ],
+    [
+     "psychology",
+     "die Psychologie"
+    ],
+    [
+     "technology",
+     "die Technologie"
+    ],
+    [
+     "ecology",
+     "die Ökologie"
+    ],
+    [
+     "ideology",
+     "die Ideologie"
+    ],
+    [
+     "geology",
+     "die Geologie"
+    ],
+    [
+     "zoology",
+     "die Zoologie"
+    ],
+    [
+     "meteorology",
+     "die Meteorologie"
+    ],
+    [
+     "criminology",
+     "die Kriminologie"
+    ]
+   ]
   }
  ]
 }
