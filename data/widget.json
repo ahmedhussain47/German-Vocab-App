@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
+   "word": "der Lehrer",
+   "english": "teacher",
+   "meaning": "a person who teaches",
+   "example": "Der Lehrer erklärt.",
+   "translation": "The teacher explains.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
+   "word": "der Arbeiter",
+   "english": "worker",
+   "meaning": "a person who works",
+   "example": "Der Arbeiter arbeitet.",
+   "translation": "The worker works.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
+   "word": "der Fahrer",
+   "english": "driver",
+   "meaning": "a person who drives",
+   "example": "Der Fahrer fährt.",
+   "translation": "The driver drives.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
+   "word": "der Sänger",
+   "english": "singer",
+   "meaning": "a person who sings",
+   "example": "Der Sänger singt.",
+   "translation": "The singer sings.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
+   "word": "der Spieler",
+   "english": "player",
+   "meaning": "a person who plays",
+   "example": "Der Spieler spielt.",
+   "translation": "The player plays.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
+   "word": "der Bäcker",
+   "english": "baker",
+   "meaning": "a person who bakes bread",
+   "example": "Der Bäcker backt.",
+   "translation": "The baker bakes.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
+   "word": "der Gärtner",
+   "english": "gardener",
+   "meaning": "a person who works in a garden",
+   "example": "Der Gärtner gießt.",
+   "translation": "The gardener waters.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
+   "word": "der Leser",
+   "english": "reader",
+   "meaning": "a person who reads",
+   "example": "Der Leser liest.",
+   "translation": "The reader reads.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
+   "word": "der Verlierer",
+   "english": "loser",
+   "meaning": "a person who loses",
+   "example": "Der Verlierer geht.",
+   "translation": "The loser leaves.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
    "word": "die Musik",
    "english": "music",
    "meaning": "music",
    "example": "Ich höre jeden Tag Musik.",
    "translation": "I listen to music every day.",
    "pattern": "-ic(s) → -ik"
-  },
-  {
-   "word": "die Politik",
-   "english": "politics",
-   "meaning": "politics",
-   "example": "Sie spricht oft über Politik.",
-   "translation": "She often talks about politics.",
-   "pattern": "-ic(s) → -ik"
-  },
-  {
-   "word": "die Logik",
-   "english": "logic",
-   "meaning": "logic",
-   "example": "Das hat keine Logik.",
-   "translation": "That has no logic.",
-   "pattern": "-ic(s) → -ik"
-  },
-  {
-   "word": "die Statistik",
-   "english": "statistics",
-   "meaning": "statistics",
-   "example": "Die Statistik ist wichtig.",
-   "translation": "The statistics are important.",
-   "pattern": "-ic(s) → -ik"
-  },
-  {
-   "word": "die Panik",
-   "english": "panic",
-   "meaning": "panic",
-   "example": "Ich habe keine Panik.",
-   "translation": "I am not panicking.",
-   "pattern": "-ic(s) → -ik"
-  },
-  {
-   "word": "die Elektronik",
-   "english": "electronics",
-   "meaning": "electronics",
-   "example": "Ich kaufe neue Elektronik.",
-   "translation": "I am buying new electronics.",
-   "pattern": "-ic(s) → -ik"
-  },
-  {
-   "word": "die Klinik",
-   "english": "clinic",
-   "meaning": "clinic",
-   "example": "Er arbeitet in der Klinik.",
-   "translation": "He works at the clinic.",
-   "pattern": "-ic(s) → -ik"
-  },
-  {
-   "word": "die Demokratie",
-   "english": "democracy",
-   "meaning": "a system of government by the whole population",
-   "example": "Die Demokratie schützt die Rechte der Bürger.",
-   "translation": "Democracy protects the rights of the citizens.",
-   "pattern": "-cracy → -kratie"
-  },
-  {
-   "word": "die Bürokratie",
-   "english": "bureaucracy",
-   "meaning": "complicated rules and administration",
-   "example": "Die Bürokratie macht das Amt langsam.",
-   "translation": "Bureaucracy makes the office slow.",
-   "pattern": "-cracy → -kratie"
-  },
-  {
-   "word": "die Biografie",
-   "english": "biography",
-   "meaning": "life story of another person",
-   "example": "Ich lese gern die Biografie berühmter Personen.",
-   "translation": "I like reading biographies of famous people.",
-   "pattern": "-graphy → -grafie / -graphie"
   }
  ],
  "batches": [
@@ -977,6 +977,48 @@
     [
      "clinic",
      "die Klinik"
+    ]
+   ]
+  },
+  {
+   "id": 14,
+   "pattern": "-er → -er (people and tools)",
+   "words": [
+    [
+     "teacher",
+     "der Lehrer"
+    ],
+    [
+     "worker",
+     "der Arbeiter"
+    ],
+    [
+     "driver",
+     "der Fahrer"
+    ],
+    [
+     "singer",
+     "der Sänger"
+    ],
+    [
+     "player",
+     "der Spieler"
+    ],
+    [
+     "baker",
+     "der Bäcker"
+    ],
+    [
+     "gardener",
+     "der Gärtner"
+    ],
+    [
+     "reader",
+     "der Leser"
+    ],
+    [
+     "loser",
+     "der Verlierer"
     ]
    ]
   }
