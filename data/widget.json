@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "digital",
-   "english": "digital",
-   "meaning": "digital",
-   "example": "Die Schule wird immer digitaler.",
-   "translation": "The school is becoming more and more digital.",
+   "word": "radikal",
+   "english": "radical",
+   "meaning": "radical",
+   "example": "Er hat radikale Ideen.",
+   "translation": "He has radical ideas.",
    "pattern": "-al → -al"
   },
   {
-   "word": "sozial",
-   "english": "social",
-   "meaning": "social",
-   "example": "Sie arbeitet in einem sozialen Beruf.",
-   "translation": "She works in a social profession.",
+   "word": "liberal",
+   "english": "liberal",
+   "meaning": "liberal",
+   "example": "Meine Eltern sind sehr liberal.",
+   "translation": "My parents are very liberal.",
    "pattern": "-al → -al"
   },
   {
-   "word": "zentral",
-   "english": "central",
-   "meaning": "central",
-   "example": "Die Wohnung liegt sehr zentral.",
-   "translation": "The apartment is very central.",
+   "word": "neutral",
+   "english": "neutral",
+   "meaning": "neutral",
+   "example": "Bleib bitte neutral.",
+   "translation": "Please stay neutral.",
    "pattern": "-al → -al"
   },
   {
-   "word": "lokal",
-   "english": "local",
-   "meaning": "local",
-   "example": "Wir kaufen gern lokale Produkte.",
-   "translation": "We like buying local products.",
+   "word": "formal",
+   "english": "formal",
+   "meaning": "formal",
+   "example": "Der Brief ist sehr formal.",
+   "translation": "The letter is very formal.",
    "pattern": "-al → -al"
   },
   {
-   "word": "legal",
-   "english": "legal",
-   "meaning": "legal",
-   "example": "Ist das überhaupt legal?",
-   "translation": "Is that even legal?",
+   "word": "final",
+   "english": "final",
+   "meaning": "final",
+   "example": "Das ist meine finale Antwort.",
+   "translation": "That is my final answer.",
    "pattern": "-al → -al"
   },
   {
-   "word": "brutal",
-   "english": "brutal",
-   "meaning": "brutal",
-   "example": "Der Film ist sehr brutal.",
-   "translation": "The film is very brutal.",
+   "word": "mental",
+   "english": "mental",
+   "meaning": "mental",
+   "example": "Der Sport ist auch mental anstrengend.",
+   "translation": "The sport is also mentally demanding.",
    "pattern": "-al → -al"
   },
   {
-   "word": "global",
-   "english": "global",
-   "meaning": "global",
-   "example": "Klimawandel ist ein globales Problem.",
-   "translation": "Climate change is a global problem.",
+   "word": "real",
+   "english": "real",
+   "meaning": "real",
+   "example": "Die Gefahr ist real.",
+   "translation": "The danger is real.",
    "pattern": "-al → -al"
   },
   {
-   "word": "regional",
-   "english": "regional",
-   "meaning": "regional",
-   "example": "Der Markt verkauft regionales Gemüse.",
-   "translation": "The market sells regional vegetables.",
+   "word": "das Kapital",
+   "english": "capital",
+   "meaning": "capital",
+   "example": "Für die Firma braucht er Kapital.",
+   "translation": "He needs capital for the company.",
    "pattern": "-al → -al"
   },
   {
-   "word": "original",
-   "english": "original",
-   "meaning": "original",
-   "example": "Das ist ein originales Rezept aus Italien.",
-   "translation": "That is an original recipe from Italy.",
-   "pattern": "-al → -al"
+   "word": "akzeptabel",
+   "english": "acceptable",
+   "meaning": "acceptable",
+   "example": "Der Preis ist akzeptabel.",
+   "translation": "The price is acceptable.",
+   "pattern": "-able → -abel / -bar"
   },
   {
-   "word": "optimal",
-   "english": "optimal",
-   "meaning": "optimal",
-   "example": "Der Zeitpunkt ist optimal.",
-   "translation": "The timing is optimal.",
-   "pattern": "-al → -al"
+   "word": "verfügbar",
+   "english": "available",
+   "meaning": "available",
+   "example": "Das Produkt ist sofort verfügbar.",
+   "translation": "The product is available immediately.",
+   "pattern": "-able → -abel / -bar"
   }
  ],
  "batches": [
@@ -1685,6 +1685,52 @@
     [
      "optimal",
      "optimal"
+    ]
+   ]
+  },
+  {
+   "id": 31,
+   "pattern": "-al → -al + -able → -abel / -bar",
+   "words": [
+    [
+     "radical",
+     "radikal"
+    ],
+    [
+     "liberal",
+     "liberal"
+    ],
+    [
+     "neutral",
+     "neutral"
+    ],
+    [
+     "formal",
+     "formal"
+    ],
+    [
+     "final",
+     "final"
+    ],
+    [
+     "mental",
+     "mental"
+    ],
+    [
+     "real",
+     "real"
+    ],
+    [
+     "capital",
+     "das Kapital"
+    ],
+    [
+     "acceptable",
+     "akzeptabel"
+    ],
+    [
+     "available",
+     "verfügbar"
     ]
    ]
   }
