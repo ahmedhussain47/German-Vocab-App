@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 14,
+ "today": 15,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "eigentlich",
+   "meaning": "actually / really",
+   "example": "Eigentlich wollte ich heute ins Kino gehen.",
+   "translation": "Actually, I wanted to go to the cinema today.",
+   "hint": "",
+   "date": "2026-12-23",
+   "time": "15:52",
+   "exam": false
+  },
   {
    "word": "relevant",
    "meaning": "relevant / pertinent",
@@ -392,16 +402,6 @@
    "example": "Seit dem Kurs mache ich beim Sprechen große Fortschritte.",
    "translation": "Since the course I have been making great progress in speaking.",
    "hint": "bei, in + Dativ",
-   "date": "2026-12-22",
-   "time": "08:37",
-   "exam": true
-  },
-  {
-   "word": "eine Frage stellen",
-   "meaning": "to ask a question",
-   "example": "Darf ich Ihnen eine Frage stellen?",
-   "translation": "May I ask you a question?",
-   "hint": "+ Dativ",
    "date": "2026-12-22",
    "time": "08:37",
    "exam": true
