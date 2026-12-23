@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 1,
+ "today": 2,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "profitieren",
+   "meaning": "benefit from / profit from",
+   "example": "Studierende profitieren von einem Praktikum im Ausland.",
+   "translation": "Students benefit from an internship abroad.",
+   "hint": "von + Dativ",
+   "date": "2026-12-23",
+   "time": "08:37",
+   "exam": false
+  },
   {
    "word": "die Einschränkung",
    "meaning": "restriction / limitation",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-21",
    "time": "12:22",
-   "exam": true
-  },
-  {
-   "word": "verantwortlich für",
-   "meaning": "responsible for",
-   "example": "Im Team bin ich für die Datenanalyse verantwortlich.",
-   "translation": "In the team I am responsible for data analysis.",
-   "hint": "für + Akkusativ",
-   "date": "2026-12-21",
-   "time": "12:07",
    "exam": true
   }
  ],
