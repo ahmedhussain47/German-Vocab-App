@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "der Motor",
-   "english": "motor",
-   "meaning": "engine",
-   "example": "Der Motor macht komische Geräusche.",
-   "translation": "The engine is making strange noises.",
+   "word": "der Humor",
+   "english": "humor",
+   "meaning": "humor",
+   "example": "Ohne Humor ist das Leben langweilig.",
+   "translation": "Life is boring without humour.",
    "pattern": "-or → -or"
   },
   {
-   "word": "der Doktor",
-   "english": "doctor",
-   "meaning": "doctor",
-   "example": "Der Doktor kommt gleich.",
-   "translation": "The doctor is coming soon.",
+   "word": "der Terror",
+   "english": "terror",
+   "meaning": "terror",
+   "example": "Die Menschen leben in Angst vor Terror.",
+   "translation": "People live in fear of terror.",
    "pattern": "-or → -or"
   },
   {
-   "word": "der Professor",
-   "english": "professor",
-   "meaning": "professor",
-   "example": "Der Professor hält eine Vorlesung.",
-   "translation": "The professor is giving a lecture.",
+   "word": "der Horror",
+   "english": "horror",
+   "meaning": "horror",
+   "example": "Die Fahrt im Stau war der Horror.",
+   "translation": "The drive in the traffic jam was a horror.",
    "pattern": "-or → -or"
   },
   {
-   "word": "der Direktor",
-   "english": "director",
-   "meaning": "director",
-   "example": "Der Direktor begrüßt die neuen Schüler.",
-   "translation": "The director welcomes the new pupils.",
+   "word": "der Indikator",
+   "english": "indicator",
+   "meaning": "indicator",
+   "example": "Die Zahl ist ein guter Indikator.",
+   "translation": "The number is a good indicator.",
    "pattern": "-or → -or"
   },
   {
-   "word": "der Autor",
-   "english": "author",
-   "meaning": "author",
-   "example": "Der Autor liest aus seinem neuen Buch.",
-   "translation": "The author reads from his new book.",
-   "pattern": "-or → -or"
+   "word": "die Garage",
+   "english": "garage",
+   "meaning": "garage",
+   "example": "Das Auto steht in der Garage.",
+   "translation": "The car is in the garage.",
+   "pattern": "-age → -age"
   },
   {
-   "word": "der Faktor",
-   "english": "factor",
-   "meaning": "factor",
-   "example": "Zeit ist ein wichtiger Faktor.",
-   "translation": "Time is an important factor.",
-   "pattern": "-or → -or"
+   "word": "die Massage",
+   "english": "massage",
+   "meaning": "massage",
+   "example": "Nach dem Sport tut eine Massage gut.",
+   "translation": "A massage feels good after sports.",
+   "pattern": "-age → -age"
   },
   {
-   "word": "der Sektor",
-   "english": "sector",
-   "meaning": "sector",
-   "example": "Er arbeitet im öffentlichen Sektor.",
-   "translation": "He works in the public sector.",
-   "pattern": "-or → -or"
+   "word": "die Passage",
+   "english": "passage",
+   "meaning": "passage",
+   "example": "Diese Passage im Text ist schwer.",
+   "translation": "This passage in the text is difficult.",
+   "pattern": "-age → -age"
   },
   {
-   "word": "der Monitor",
-   "english": "monitor",
-   "meaning": "monitor",
-   "example": "Mein Monitor ist zu klein.",
-   "translation": "My monitor is too small.",
-   "pattern": "-or → -or"
+   "word": "der Computer",
+   "english": "computer",
+   "meaning": "computer",
+   "example": "Mein Computer ist sehr langsam.",
+   "translation": "My computer is very slow.",
+   "pattern": "-er → -er (people and tools)"
   },
   {
-   "word": "der Traktor",
-   "english": "tractor",
-   "meaning": "tractor",
-   "example": "Der Bauer fährt mit dem Traktor aufs Feld.",
-   "translation": "The farmer drives the tractor to the field.",
-   "pattern": "-or → -or"
+   "word": "der Leiter",
+   "english": "leader",
+   "meaning": "head, manager",
+   "example": "Der Leiter der Abteilung ist im Urlaub.",
+   "translation": "The head of the department is on holiday.",
+   "pattern": "-er → -er (people and tools)"
   },
   {
-   "word": "der Sensor",
-   "english": "sensor",
-   "meaning": "sensor",
-   "example": "Der Sensor misst die Temperatur.",
-   "translation": "The sensor measures the temperature.",
-   "pattern": "-or → -or"
+   "word": "der Maler",
+   "english": "painter",
+   "meaning": "painter",
+   "example": "Der Maler streicht die Wände weiß.",
+   "translation": "The painter paints the walls white.",
+   "pattern": "-er → -er (people and tools)"
   }
  ],
  "batches": [
@@ -1409,6 +1409,52 @@
     [
      "sensor",
      "der Sensor"
+    ]
+   ]
+  },
+  {
+   "id": 26,
+   "pattern": "-or → -or + -age → -age + -er → -er (people and tools)",
+   "words": [
+    [
+     "humor",
+     "der Humor"
+    ],
+    [
+     "terror",
+     "der Terror"
+    ],
+    [
+     "horror",
+     "der Horror"
+    ],
+    [
+     "indicator",
+     "der Indikator"
+    ],
+    [
+     "garage",
+     "die Garage"
+    ],
+    [
+     "massage",
+     "die Massage"
+    ],
+    [
+     "passage",
+     "die Passage"
+    ],
+    [
+     "computer",
+     "der Computer"
+    ],
+    [
+     "leader",
+     "der Leiter"
+    ],
+    [
+     "painter",
+     "der Maler"
     ]
    ]
   }
