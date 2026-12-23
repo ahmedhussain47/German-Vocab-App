@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "der Anfänger",
-   "english": "beginner",
-   "meaning": "beginner",
-   "example": "Der Kurs ist für Anfänger.",
-   "translation": "The course is for beginners.",
-   "pattern": "-er → -er (people and tools)"
+   "word": "politisch",
+   "english": "political",
+   "meaning": "political",
+   "example": "Das ist eine politische Frage.",
+   "translation": "That is a political question.",
+   "pattern": "-ical → -isch"
   },
   {
-   "word": "fantastisch",
-   "english": "fantastic",
-   "meaning": "fantastic",
-   "example": "Das Essen war fantastisch.",
-   "translation": "The food was fantastic.",
-   "pattern": "-ic → -isch"
+   "word": "historisch",
+   "english": "historical",
+   "meaning": "historical",
+   "example": "Die Altstadt ist historisch.",
+   "translation": "The old town is historical.",
+   "pattern": "-ical → -isch"
   },
   {
-   "word": "dramatisch",
-   "english": "dramatic",
-   "meaning": "dramatic",
-   "example": "Die Situation ist dramatisch.",
-   "translation": "The situation is dramatic.",
-   "pattern": "-ic → -isch"
+   "word": "praktisch",
+   "english": "practical",
+   "meaning": "practical",
+   "example": "Diese Tasche ist sehr praktisch.",
+   "translation": "This bag is very practical.",
+   "pattern": "-ical → -isch"
   },
   {
-   "word": "optimistisch",
-   "english": "optimistic",
-   "meaning": "optimistic",
-   "example": "Ich bin optimistisch für morgen.",
-   "translation": "I am optimistic about tomorrow.",
-   "pattern": "-ic → -isch"
+   "word": "technisch",
+   "english": "technical",
+   "meaning": "technical",
+   "example": "Wir haben ein technisches Problem.",
+   "translation": "We have a technical problem.",
+   "pattern": "-ical → -isch"
   },
   {
-   "word": "automatisch",
-   "english": "automatic",
-   "meaning": "automatic",
-   "example": "Die Tür öffnet sich automatisch.",
-   "translation": "The door opens automatically.",
-   "pattern": "-ic → -isch"
+   "word": "logisch",
+   "english": "logical",
+   "meaning": "logical",
+   "example": "Das ist doch logisch!",
+   "translation": "That's logical!",
+   "pattern": "-ical → -isch"
   },
   {
-   "word": "demokratisch",
-   "english": "democratic",
-   "meaning": "democratic",
-   "example": "Die Wahl war frei und demokratisch.",
-   "translation": "The election was free and democratic.",
-   "pattern": "-ic → -isch"
+   "word": "kritisch",
+   "english": "critical",
+   "meaning": "critical",
+   "example": "Die Lage ist kritisch.",
+   "translation": "The situation is critical.",
+   "pattern": "-ical → -isch"
   },
   {
-   "word": "spezifisch",
-   "english": "specific",
-   "meaning": "specific",
-   "example": "Haben Sie eine spezifische Frage?",
-   "translation": "Do you have a specific question?",
-   "pattern": "-ic → -isch"
+   "word": "typisch",
+   "english": "typical",
+   "meaning": "typical",
+   "example": "Regen ist typisch für den April.",
+   "translation": "Rain is typical for April.",
+   "pattern": "-ical → -isch"
   },
   {
-   "word": "akademisch",
-   "english": "academic",
-   "meaning": "academic",
-   "example": "Er hat einen akademischen Abschluss.",
-   "translation": "He has an academic degree.",
-   "pattern": "-ic → -isch"
+   "word": "medizinisch",
+   "english": "medical",
+   "meaning": "medical",
+   "example": "Er braucht medizinische Hilfe.",
+   "translation": "He needs medical help.",
+   "pattern": "-ical → -isch"
   },
   {
-   "word": "strategisch",
-   "english": "strategic",
-   "meaning": "strategic",
-   "example": "Das war eine strategische Entscheidung.",
-   "translation": "That was a strategic decision.",
-   "pattern": "-ic → -isch"
+   "word": "musikalisch",
+   "english": "musical",
+   "meaning": "musical",
+   "example": "Ihre Kinder sind sehr musikalisch.",
+   "translation": "Her children are very musical.",
+   "pattern": "-ical → -isch"
   },
   {
-   "word": "katholisch",
-   "english": "catholic",
-   "meaning": "catholic",
-   "example": "Die Kirche im Dorf ist katholisch.",
-   "translation": "The church in the village is Catholic.",
-   "pattern": "-ic → -isch"
+   "word": "ethisch",
+   "english": "ethical",
+   "meaning": "ethical",
+   "example": "Das ist eine ethische Frage.",
+   "translation": "That is an ethical question.",
+   "pattern": "-ical → -isch"
   }
  ],
  "batches": [
@@ -1547,6 +1547,52 @@
     [
      "catholic",
      "katholisch"
+    ]
+   ]
+  },
+  {
+   "id": 30,
+   "pattern": "-ical → -isch",
+   "words": [
+    [
+     "political",
+     "politisch"
+    ],
+    [
+     "historical",
+     "historisch"
+    ],
+    [
+     "practical",
+     "praktisch"
+    ],
+    [
+     "technical",
+     "technisch"
+    ],
+    [
+     "logical",
+     "logisch"
+    ],
+    [
+     "critical",
+     "kritisch"
+    ],
+    [
+     "typical",
+     "typisch"
+    ],
+    [
+     "medical",
+     "medizinisch"
+    ],
+    [
+     "musical",
+     "musikalisch"
+    ],
+    [
+     "ethical",
+     "ethisch"
     ]
    ]
   }
