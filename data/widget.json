@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "politisch",
-   "english": "political",
-   "meaning": "political",
-   "example": "Das ist eine politische Frage.",
-   "translation": "That is a political question.",
+   "word": "chemisch",
+   "english": "chemical",
+   "meaning": "chemical",
+   "example": "Das ist ein chemischer Prozess.",
+   "translation": "That is a chemical process.",
    "pattern": "-ical → -isch"
   },
   {
-   "word": "historisch",
-   "english": "historical",
-   "meaning": "historical",
-   "example": "Die Altstadt ist historisch.",
-   "translation": "The old town is historical.",
+   "word": "psychologisch",
+   "english": "psychological",
+   "meaning": "psychological",
+   "example": "Das Problem ist psychologisch.",
+   "translation": "The problem is psychological.",
    "pattern": "-ical → -isch"
   },
   {
-   "word": "praktisch",
-   "english": "practical",
-   "meaning": "practical",
-   "example": "Diese Tasche ist sehr praktisch.",
-   "translation": "This bag is very practical.",
+   "word": "ökologisch",
+   "english": "ecological",
+   "meaning": "ecological",
+   "example": "Wir kaufen ökologische Produkte.",
+   "translation": "We buy ecological products.",
    "pattern": "-ical → -isch"
   },
   {
-   "word": "technisch",
-   "english": "technical",
-   "meaning": "technical",
-   "example": "Wir haben ein technisches Problem.",
-   "translation": "We have a technical problem.",
+   "word": "identisch",
+   "english": "identical",
+   "meaning": "identical",
+   "example": "Die Zwillinge sehen identisch aus.",
+   "translation": "The twins look identical.",
    "pattern": "-ical → -isch"
   },
   {
-   "word": "logisch",
-   "english": "logical",
-   "meaning": "logical",
-   "example": "Das ist doch logisch!",
-   "translation": "That's logical!",
+   "word": "tropisch",
+   "english": "tropical",
+   "meaning": "tropical",
+   "example": "Heute ist es tropisch warm.",
+   "translation": "Today it is tropically warm.",
    "pattern": "-ical → -isch"
   },
   {
-   "word": "kritisch",
-   "english": "critical",
-   "meaning": "critical",
-   "example": "Die Lage ist kritisch.",
-   "translation": "The situation is critical.",
-   "pattern": "-ical → -isch"
+   "word": "normal",
+   "english": "normal",
+   "meaning": "normal",
+   "example": "Das ist ganz normal.",
+   "translation": "That's completely normal.",
+   "pattern": "-al → -al"
   },
   {
-   "word": "typisch",
-   "english": "typical",
-   "meaning": "typical",
-   "example": "Regen ist typisch für den April.",
-   "translation": "Rain is typical for April.",
-   "pattern": "-ical → -isch"
+   "word": "national",
+   "english": "national",
+   "meaning": "national",
+   "example": "Heute ist ein nationaler Feiertag.",
+   "translation": "Today is a national holiday.",
+   "pattern": "-al → -al"
   },
   {
-   "word": "medizinisch",
-   "english": "medical",
-   "meaning": "medical",
-   "example": "Er braucht medizinische Hilfe.",
-   "translation": "He needs medical help.",
-   "pattern": "-ical → -isch"
+   "word": "international",
+   "english": "international",
+   "meaning": "international",
+   "example": "Wir arbeiten in einem internationalen Team.",
+   "translation": "We work in an international team.",
+   "pattern": "-al → -al"
   },
   {
-   "word": "musikalisch",
-   "english": "musical",
-   "meaning": "musical",
-   "example": "Ihre Kinder sind sehr musikalisch.",
-   "translation": "Her children are very musical.",
-   "pattern": "-ical → -isch"
+   "word": "ideal",
+   "english": "ideal",
+   "meaning": "ideal",
+   "example": "Das Wetter ist ideal zum Wandern.",
+   "translation": "The weather is ideal for hiking.",
+   "pattern": "-al → -al"
   },
   {
-   "word": "ethisch",
-   "english": "ethical",
-   "meaning": "ethical",
-   "example": "Das ist eine ethische Frage.",
-   "translation": "That is an ethical question.",
-   "pattern": "-ical → -isch"
+   "word": "total",
+   "english": "total",
+   "meaning": "total",
+   "example": "Ich bin total müde.",
+   "translation": "I am totally tired.",
+   "pattern": "-al → -al"
   }
  ],
  "batches": [
@@ -1593,6 +1593,52 @@
     [
      "ethical",
      "ethisch"
+    ]
+   ]
+  },
+  {
+   "id": 30,
+   "pattern": "-ical → -isch + -al → -al",
+   "words": [
+    [
+     "chemical",
+     "chemisch"
+    ],
+    [
+     "psychological",
+     "psychologisch"
+    ],
+    [
+     "ecological",
+     "ökologisch"
+    ],
+    [
+     "identical",
+     "identisch"
+    ],
+    [
+     "tropical",
+     "tropisch"
+    ],
+    [
+     "normal",
+     "normal"
+    ],
+    [
+     "national",
+     "national"
+    ],
+    [
+     "international",
+     "international"
+    ],
+    [
+     "ideal",
+     "ideal"
+    ],
+    [
+     "total",
+     "total"
     ]
    ]
   }
