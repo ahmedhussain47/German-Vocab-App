@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "radikal",
-   "english": "radical",
-   "meaning": "radical",
-   "example": "Er hat radikale Ideen.",
-   "translation": "He has radical ideas.",
-   "pattern": "-al → -al"
-  },
-  {
-   "word": "liberal",
-   "english": "liberal",
-   "meaning": "liberal",
-   "example": "Meine Eltern sind sehr liberal.",
-   "translation": "My parents are very liberal.",
-   "pattern": "-al → -al"
-  },
-  {
-   "word": "neutral",
-   "english": "neutral",
-   "meaning": "neutral",
-   "example": "Bleib bitte neutral.",
-   "translation": "Please stay neutral.",
-   "pattern": "-al → -al"
-  },
-  {
-   "word": "formal",
-   "english": "formal",
-   "meaning": "formal",
-   "example": "Der Brief ist sehr formal.",
-   "translation": "The letter is very formal.",
-   "pattern": "-al → -al"
-  },
-  {
-   "word": "final",
-   "english": "final",
-   "meaning": "final",
-   "example": "Das ist meine finale Antwort.",
-   "translation": "That is my final answer.",
-   "pattern": "-al → -al"
-  },
-  {
-   "word": "mental",
-   "english": "mental",
-   "meaning": "mental",
-   "example": "Der Sport ist auch mental anstrengend.",
-   "translation": "The sport is also mentally demanding.",
-   "pattern": "-al → -al"
-  },
-  {
-   "word": "real",
-   "english": "real",
-   "meaning": "real",
-   "example": "Die Gefahr ist real.",
-   "translation": "The danger is real.",
-   "pattern": "-al → -al"
-  },
-  {
-   "word": "das Kapital",
-   "english": "capital",
-   "meaning": "capital",
-   "example": "Für die Firma braucht er Kapital.",
-   "translation": "He needs capital for the company.",
-   "pattern": "-al → -al"
-  },
-  {
-   "word": "akzeptabel",
-   "english": "acceptable",
-   "meaning": "acceptable",
-   "example": "Der Preis ist akzeptabel.",
-   "translation": "The price is acceptable.",
+   "word": "erreichbar",
+   "english": "reachable",
+   "meaning": "reachable",
+   "example": "Ich bin ab acht Uhr erreichbar.",
+   "translation": "I am reachable from eight o'clock.",
    "pattern": "-able → -abel / -bar"
   },
   {
-   "word": "verfügbar",
-   "english": "available",
-   "meaning": "available",
-   "example": "Das Produkt ist sofort verfügbar.",
-   "translation": "The product is available immediately.",
+   "word": "machbar",
+   "english": "doable",
+   "meaning": "doable",
+   "example": "Das Projekt ist machbar.",
+   "translation": "The project is doable.",
    "pattern": "-able → -abel / -bar"
+  },
+  {
+   "word": "flexibel",
+   "english": "flexible",
+   "meaning": "flexible",
+   "example": "Meine Arbeitszeit ist flexibel.",
+   "translation": "My working time is flexible.",
+   "pattern": "-ible → -ibel"
+  },
+  {
+   "word": "kompatibel",
+   "english": "compatible",
+   "meaning": "compatible",
+   "example": "Das Kabel ist nicht kompatibel.",
+   "translation": "The cable is not compatible.",
+   "pattern": "-ible → -ibel"
+  },
+  {
+   "word": "plausibel",
+   "english": "plausible",
+   "meaning": "plausible",
+   "example": "Die Erklärung klingt plausibel.",
+   "translation": "The explanation sounds plausible.",
+   "pattern": "-ible → -ibel"
+  },
+  {
+   "word": "aktiv",
+   "english": "active",
+   "meaning": "active",
+   "example": "Mein Opa ist noch sehr aktiv.",
+   "translation": "My grandpa is still very active.",
+   "pattern": "-ive → -iv"
+  },
+  {
+   "word": "produktiv",
+   "english": "productive",
+   "meaning": "productive",
+   "example": "Heute war ein produktiver Tag.",
+   "translation": "Today was a productive day.",
+   "pattern": "-ive → -iv"
+  },
+  {
+   "word": "kreativ",
+   "english": "creative",
+   "meaning": "creative",
+   "example": "Unsere Tochter ist sehr kreativ.",
+   "translation": "Our daughter is very creative.",
+   "pattern": "-ive → -iv"
+  },
+  {
+   "word": "positiv",
+   "english": "positive",
+   "meaning": "positive",
+   "example": "Der Test ist positiv.",
+   "translation": "The test is positive.",
+   "pattern": "-ive → -iv"
+  },
+  {
+   "word": "negativ",
+   "english": "negative",
+   "meaning": "negative",
+   "example": "Denk nicht so negativ!",
+   "translation": "Don't think so negatively!",
+   "pattern": "-ive → -iv"
   }
  ],
  "batches": [
@@ -1731,6 +1731,52 @@
     [
      "available",
      "verfügbar"
+    ]
+   ]
+  },
+  {
+   "id": 32,
+   "pattern": "-able → -abel / -bar + -ible → -ibel + -ive → -iv",
+   "words": [
+    [
+     "reachable",
+     "erreichbar"
+    ],
+    [
+     "doable",
+     "machbar"
+    ],
+    [
+     "flexible",
+     "flexibel"
+    ],
+    [
+     "compatible",
+     "kompatibel"
+    ],
+    [
+     "plausible",
+     "plausibel"
+    ],
+    [
+     "active",
+     "aktiv"
+    ],
+    [
+     "productive",
+     "produktiv"
+    ],
+    [
+     "creative",
+     "kreativ"
+    ],
+    [
+     "positive",
+     "positiv"
+    ],
+    [
+     "negative",
+     "negativ"
     ]
    ]
   }
