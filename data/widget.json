@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 10,
+ "today": 11,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "darüber hinaus",
+   "meaning": "furthermore / moreover",
+   "example": "Darüber hinaus benötigen wir qualifiziertes Personal für das Projekt.",
+   "translation": "Furthermore, we need qualified staff for the project.",
+   "hint": "",
+   "date": "2026-12-23",
+   "time": "13:52",
+   "exam": false
+  },
   {
    "word": "insbesondere",
    "meaning": "especially / in particular",
@@ -391,16 +401,6 @@
    "meaning": "to hold / to express the opinion",
    "example": "Ich vertrete die Meinung, dass Bildung kostenlos sein sollte.",
    "translation": "I hold the opinion that education should be free.",
-   "hint": "",
-   "date": "2026-12-22",
-   "time": "08:07",
-   "exam": true
-  },
-  {
-   "word": "überregional",
-   "meaning": "supraregional / beyond one region",
-   "example": "Die Zeitung wird auch überregional gelesen.",
-   "translation": "The newspaper is also read beyond the region.",
    "hint": "",
    "date": "2026-12-22",
    "time": "08:07",
