@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "chemisch",
-   "english": "chemical",
-   "meaning": "chemical",
-   "example": "Das ist ein chemischer Prozess.",
-   "translation": "That is a chemical process.",
-   "pattern": "-ical → -isch"
-  },
-  {
-   "word": "psychologisch",
-   "english": "psychological",
-   "meaning": "psychological",
-   "example": "Das Problem ist psychologisch.",
-   "translation": "The problem is psychological.",
-   "pattern": "-ical → -isch"
-  },
-  {
-   "word": "ökologisch",
-   "english": "ecological",
-   "meaning": "ecological",
-   "example": "Wir kaufen ökologische Produkte.",
-   "translation": "We buy ecological products.",
-   "pattern": "-ical → -isch"
-  },
-  {
-   "word": "identisch",
-   "english": "identical",
-   "meaning": "identical",
-   "example": "Die Zwillinge sehen identisch aus.",
-   "translation": "The twins look identical.",
-   "pattern": "-ical → -isch"
-  },
-  {
-   "word": "tropisch",
-   "english": "tropical",
-   "meaning": "tropical",
-   "example": "Heute ist es tropisch warm.",
-   "translation": "Today it is tropically warm.",
-   "pattern": "-ical → -isch"
-  },
-  {
-   "word": "normal",
-   "english": "normal",
-   "meaning": "normal",
-   "example": "Das ist ganz normal.",
-   "translation": "That's completely normal.",
+   "word": "digital",
+   "english": "digital",
+   "meaning": "digital",
+   "example": "Die Schule wird immer digitaler.",
+   "translation": "The school is becoming more and more digital.",
    "pattern": "-al → -al"
   },
   {
-   "word": "national",
-   "english": "national",
-   "meaning": "national",
-   "example": "Heute ist ein nationaler Feiertag.",
-   "translation": "Today is a national holiday.",
+   "word": "sozial",
+   "english": "social",
+   "meaning": "social",
+   "example": "Sie arbeitet in einem sozialen Beruf.",
+   "translation": "She works in a social profession.",
    "pattern": "-al → -al"
   },
   {
-   "word": "international",
-   "english": "international",
-   "meaning": "international",
-   "example": "Wir arbeiten in einem internationalen Team.",
-   "translation": "We work in an international team.",
+   "word": "zentral",
+   "english": "central",
+   "meaning": "central",
+   "example": "Die Wohnung liegt sehr zentral.",
+   "translation": "The apartment is very central.",
    "pattern": "-al → -al"
   },
   {
-   "word": "ideal",
-   "english": "ideal",
-   "meaning": "ideal",
-   "example": "Das Wetter ist ideal zum Wandern.",
-   "translation": "The weather is ideal for hiking.",
+   "word": "lokal",
+   "english": "local",
+   "meaning": "local",
+   "example": "Wir kaufen gern lokale Produkte.",
+   "translation": "We like buying local products.",
    "pattern": "-al → -al"
   },
   {
-   "word": "total",
-   "english": "total",
-   "meaning": "total",
-   "example": "Ich bin total müde.",
-   "translation": "I am totally tired.",
+   "word": "legal",
+   "english": "legal",
+   "meaning": "legal",
+   "example": "Ist das überhaupt legal?",
+   "translation": "Is that even legal?",
+   "pattern": "-al → -al"
+  },
+  {
+   "word": "brutal",
+   "english": "brutal",
+   "meaning": "brutal",
+   "example": "Der Film ist sehr brutal.",
+   "translation": "The film is very brutal.",
+   "pattern": "-al → -al"
+  },
+  {
+   "word": "global",
+   "english": "global",
+   "meaning": "global",
+   "example": "Klimawandel ist ein globales Problem.",
+   "translation": "Climate change is a global problem.",
+   "pattern": "-al → -al"
+  },
+  {
+   "word": "regional",
+   "english": "regional",
+   "meaning": "regional",
+   "example": "Der Markt verkauft regionales Gemüse.",
+   "translation": "The market sells regional vegetables.",
+   "pattern": "-al → -al"
+  },
+  {
+   "word": "original",
+   "english": "original",
+   "meaning": "original",
+   "example": "Das ist ein originales Rezept aus Italien.",
+   "translation": "That is an original recipe from Italy.",
+   "pattern": "-al → -al"
+  },
+  {
+   "word": "optimal",
+   "english": "optimal",
+   "meaning": "optimal",
+   "example": "Der Zeitpunkt ist optimal.",
+   "translation": "The timing is optimal.",
    "pattern": "-al → -al"
   }
  ],
@@ -1639,6 +1639,52 @@
     [
      "total",
      "total"
+    ]
+   ]
+  },
+  {
+   "id": 31,
+   "pattern": "-al → -al",
+   "words": [
+    [
+     "digital",
+     "digital"
+    ],
+    [
+     "social",
+     "sozial"
+    ],
+    [
+     "central",
+     "zentral"
+    ],
+    [
+     "local",
+     "lokal"
+    ],
+    [
+     "legal",
+     "legal"
+    ],
+    [
+     "brutal",
+     "brutal"
+    ],
+    [
+     "global",
+     "global"
+    ],
+    [
+     "regional",
+     "regional"
+    ],
+    [
+     "original",
+     "original"
+    ],
+    [
+     "optimal",
+     "optimal"
     ]
    ]
   }
