@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 12,
+ "today": 13,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Kontroverse",
+   "meaning": "controversy / dispute",
+   "example": "Die Kontroverse um das neue Gesetz dauert schon Wochen an.",
+   "translation": "The controversy surrounding the new law has been going on for weeks.",
+   "hint": "Pl. die Kontroversen",
+   "date": "2026-12-23",
+   "time": "14:52",
+   "exam": false
+  },
   {
    "word": "in Anspruch nehmen",
    "meaning": "to make use of / to use",
@@ -392,16 +402,6 @@
    "example": "Als Teamleiter übernimmt er die Verantwortung für das Projekt.",
    "translation": "As team leader he takes responsibility for the project.",
    "hint": "für + Akkusativ",
-   "date": "2026-12-22",
-   "time": "08:22",
-   "exam": true
-  },
-  {
-   "word": "eine Entscheidung treffen",
-   "meaning": "to make a decision",
-   "example": "Wir müssen bis Montag eine Entscheidung treffen.",
-   "translation": "We have to make a decision by Monday.",
-   "hint": "",
    "date": "2026-12-22",
    "time": "08:22",
    "exam": true
