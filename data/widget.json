@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "das Element",
-   "english": "element",
-   "meaning": "element",
-   "example": "Wasser ist ein wichtiges Element.",
-   "translation": "Water is an important element.",
-   "pattern": "-ment → -ment"
+   "word": "der Motor",
+   "english": "motor",
+   "meaning": "engine",
+   "example": "Der Motor macht komische Geräusche.",
+   "translation": "The engine is making strange noises.",
+   "pattern": "-or → -or"
   },
   {
-   "word": "das Medikament",
-   "english": "medicament",
-   "meaning": "medicine",
-   "example": "Nimm das Medikament zweimal am Tag.",
-   "translation": "Take the medicine twice a day.",
-   "pattern": "-ment → -ment"
+   "word": "der Doktor",
+   "english": "doctor",
+   "meaning": "doctor",
+   "example": "Der Doktor kommt gleich.",
+   "translation": "The doctor is coming soon.",
+   "pattern": "-or → -or"
   },
   {
-   "word": "die Figur",
-   "english": "figure",
-   "meaning": "figure",
-   "example": "Sie hat eine sportliche Figur.",
-   "translation": "She has an athletic figure.",
-   "pattern": "-ure → -ur"
+   "word": "der Professor",
+   "english": "professor",
+   "meaning": "professor",
+   "example": "Der Professor hält eine Vorlesung.",
+   "translation": "The professor is giving a lecture.",
+   "pattern": "-or → -or"
   },
   {
-   "word": "die Karikatur",
-   "english": "caricature",
-   "meaning": "caricature",
-   "example": "Die Zeitung druckt jeden Tag eine Karikatur.",
-   "translation": "The newspaper prints a caricature every day.",
-   "pattern": "-ure → -ur"
+   "word": "der Direktor",
+   "english": "director",
+   "meaning": "director",
+   "example": "Der Direktor begrüßt die neuen Schüler.",
+   "translation": "The director welcomes the new pupils.",
+   "pattern": "-or → -or"
   },
   {
-   "word": "die Physik",
-   "english": "physics",
-   "meaning": "physics",
-   "example": "Physik war in der Schule schwer.",
-   "translation": "Physics was hard at school.",
-   "pattern": "-ic(s) → -ik"
+   "word": "der Autor",
+   "english": "author",
+   "meaning": "author",
+   "example": "Der Autor liest aus seinem neuen Buch.",
+   "translation": "The author reads from his new book.",
+   "pattern": "-or → -or"
   },
   {
-   "word": "die Mathematik",
-   "english": "mathematics",
-   "meaning": "mathematics",
-   "example": "Mathematik ist ihr Lieblingsfach.",
-   "translation": "Mathematics is her favourite subject.",
-   "pattern": "-ic(s) → -ik"
+   "word": "der Faktor",
+   "english": "factor",
+   "meaning": "factor",
+   "example": "Zeit ist ein wichtiger Faktor.",
+   "translation": "Time is an important factor.",
+   "pattern": "-or → -or"
   },
   {
-   "word": "die Republik",
-   "english": "republic",
-   "meaning": "republic",
-   "example": "Deutschland ist eine Bundesrepublik.",
-   "translation": "Germany is a federal republic.",
-   "pattern": "-ic(s) → -ik"
+   "word": "der Sektor",
+   "english": "sector",
+   "meaning": "sector",
+   "example": "Er arbeitet im öffentlichen Sektor.",
+   "translation": "He works in the public sector.",
+   "pattern": "-or → -or"
   },
   {
-   "word": "die Grafik",
-   "english": "graphic",
-   "meaning": "graphic",
-   "example": "Die Grafik zeigt die Ergebnisse.",
-   "translation": "The graphic shows the results.",
-   "pattern": "-ic(s) → -ik"
+   "word": "der Monitor",
+   "english": "monitor",
+   "meaning": "monitor",
+   "example": "Mein Monitor ist zu klein.",
+   "translation": "My monitor is too small.",
+   "pattern": "-or → -or"
   },
   {
-   "word": "die Taktik",
-   "english": "tactic",
-   "meaning": "tactic",
-   "example": "Der Trainer ändert die Taktik.",
-   "translation": "The coach changes the tactics.",
-   "pattern": "-ic(s) → -ik"
+   "word": "der Traktor",
+   "english": "tractor",
+   "meaning": "tractor",
+   "example": "Der Bauer fährt mit dem Traktor aufs Feld.",
+   "translation": "The farmer drives the tractor to the field.",
+   "pattern": "-or → -or"
   },
   {
-   "word": "die Rhetorik",
-   "english": "rhetoric",
-   "meaning": "rhetoric",
-   "example": "Gute Rhetorik hilft im Beruf.",
-   "translation": "Good rhetoric helps at work.",
-   "pattern": "-ic(s) → -ik"
+   "word": "der Sensor",
+   "english": "sensor",
+   "meaning": "sensor",
+   "example": "Der Sensor misst die Temperatur.",
+   "translation": "The sensor measures the temperature.",
+   "pattern": "-or → -or"
   }
  ],
  "batches": [
@@ -1363,6 +1363,52 @@
     [
      "rhetoric",
      "die Rhetorik"
+    ]
+   ]
+  },
+  {
+   "id": 26,
+   "pattern": "-or → -or",
+   "words": [
+    [
+     "motor",
+     "der Motor"
+    ],
+    [
+     "doctor",
+     "der Doktor"
+    ],
+    [
+     "professor",
+     "der Professor"
+    ],
+    [
+     "director",
+     "der Direktor"
+    ],
+    [
+     "author",
+     "der Autor"
+    ],
+    [
+     "factor",
+     "der Faktor"
+    ],
+    [
+     "sector",
+     "der Sektor"
+    ],
+    [
+     "monitor",
+     "der Monitor"
+    ],
+    [
+     "tractor",
+     "der Traktor"
+    ],
+    [
+     "sensor",
+     "der Sensor"
     ]
    ]
   }
