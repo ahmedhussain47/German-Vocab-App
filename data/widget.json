@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 11,
+ "today": 12,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "in Anspruch nehmen",
+   "meaning": "to make use of / to use",
+   "example": "Nehmen Sie unser Beratungsangebot gerne in Anspruch.",
+   "translation": "Please feel free to make use of our advisory service.",
+   "hint": "",
+   "date": "2026-12-23",
+   "time": "14:22",
+   "exam": false
+  },
   {
    "word": "darüber hinaus",
    "meaning": "furthermore / moreover",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-22",
    "time": "08:22",
-   "exam": true
-  },
-  {
-   "word": "die Meinung vertreten",
-   "meaning": "to hold / to express the opinion",
-   "example": "Ich vertrete die Meinung, dass Bildung kostenlos sein sollte.",
-   "translation": "I hold the opinion that education should be free.",
-   "hint": "",
-   "date": "2026-12-22",
-   "time": "08:07",
    "exam": true
   }
  ],
