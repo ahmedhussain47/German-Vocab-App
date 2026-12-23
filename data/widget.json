@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "die Normalität",
-   "english": "normality",
-   "meaning": "normality",
-   "example": "Nach dem Urlaub kehrt die Normalität zurück.",
-   "translation": "After the holiday, normality returns.",
-   "pattern": "-ity → -ität"
-  },
-  {
-   "word": "die Intensität",
-   "english": "intensity",
-   "meaning": "intensity",
-   "example": "Die Intensität des Trainings ist hoch.",
-   "translation": "The intensity of the training is high.",
-   "pattern": "-ity → -ität"
-  },
-  {
-   "word": "die Solidarität",
-   "english": "solidarity",
-   "meaning": "solidarity",
-   "example": "In der Krise zeigen die Menschen Solidarität.",
-   "translation": "In the crisis, people show solidarity.",
-   "pattern": "-ity → -ität"
-  },
-  {
-   "word": "die Neutralität",
-   "english": "neutrality",
-   "meaning": "neutrality",
-   "example": "Die Schweiz ist für ihre Neutralität bekannt.",
-   "translation": "Switzerland is known for its neutrality.",
-   "pattern": "-ity → -ität"
-  },
-  {
-   "word": "die Energie",
-   "english": "energy",
-   "meaning": "energy",
-   "example": "Nach dem Kaffee habe ich wieder Energie.",
-   "translation": "After the coffee I have energy again.",
+   "word": "die Kopie",
+   "english": "copy",
+   "meaning": "copy",
+   "example": "Bitte machen Sie eine Kopie vom Pass.",
+   "translation": "Please make a copy of the passport.",
    "pattern": "-y → -ie"
   },
   {
-   "word": "die Strategie",
-   "english": "strategy",
-   "meaning": "strategy",
-   "example": "Wir brauchen eine neue Strategie.",
-   "translation": "We need a new strategy.",
+   "word": "die Therapie",
+   "english": "therapy",
+   "meaning": "therapy",
+   "example": "Die Therapie hat ihm sehr geholfen.",
+   "translation": "The therapy helped him a lot.",
    "pattern": "-y → -ie"
   },
   {
-   "word": "die Industrie",
-   "english": "industry",
-   "meaning": "industry",
-   "example": "Die Industrie braucht mehr Fachkräfte.",
-   "translation": "Industry needs more skilled workers.",
+   "word": "die Philosophie",
+   "english": "philosophy",
+   "meaning": "philosophy",
+   "example": "Unsere Firma hat eine klare Philosophie.",
+   "translation": "Our company has a clear philosophy.",
    "pattern": "-y → -ie"
   },
   {
-   "word": "die Theorie",
-   "english": "theory",
-   "meaning": "theory",
-   "example": "In der Theorie klingt das einfach.",
-   "translation": "In theory that sounds easy.",
+   "word": "die Ökonomie",
+   "english": "economy",
+   "meaning": "the economy, economics",
+   "example": "Sie studiert Ökonomie in Berlin.",
+   "translation": "She studies economics in Berlin.",
    "pattern": "-y → -ie"
   },
   {
-   "word": "die Kategorie",
-   "english": "category",
-   "meaning": "category",
-   "example": "Dieses Hotel gehört zur besten Kategorie.",
-   "translation": "This hotel belongs to the best category.",
+   "word": "die Fantasie",
+   "english": "fantasy",
+   "meaning": "imagination",
+   "example": "Kinder haben viel Fantasie.",
+   "translation": "Children have a lot of imagination.",
    "pattern": "-y → -ie"
   },
   {
-   "word": "die Familie",
-   "english": "family",
-   "meaning": "family",
-   "example": "Am Wochenende besuche ich meine Familie.",
-   "translation": "At the weekend I visit my family.",
+   "word": "die Galaxie",
+   "english": "galaxy",
+   "meaning": "galaxy",
+   "example": "Unsere Galaxie heißt Milchstraße.",
+   "translation": "Our galaxy is called the Milky Way.",
    "pattern": "-y → -ie"
+  },
+  {
+   "word": "die Melodie",
+   "english": "melody",
+   "meaning": "melody",
+   "example": "Die Melodie bleibt sofort im Kopf.",
+   "translation": "The melody sticks in your head right away.",
+   "pattern": "-y → -ie"
+  },
+  {
+   "word": "die Harmonie",
+   "english": "harmony",
+   "meaning": "harmony",
+   "example": "In unserem Team herrscht Harmonie.",
+   "translation": "There is harmony in our team.",
+   "pattern": "-y → -ie"
+  },
+  {
+   "word": "die Reaktion",
+   "english": "reaction",
+   "meaning": "reaction",
+   "example": "Seine Reaktion hat mich überrascht.",
+   "translation": "His reaction surprised me.",
+   "pattern": "-tion → -tion"
+  },
+  {
+   "word": "die Position",
+   "english": "position",
+   "meaning": "position",
+   "example": "Sie hat eine neue Position in der Firma.",
+   "translation": "She has a new position in the company.",
+   "pattern": "-tion → -tion"
   }
  ],
  "batches": [
@@ -1133,6 +1133,52 @@
     [
      "family",
      "die Familie"
+    ]
+   ]
+  },
+  {
+   "id": 17,
+   "pattern": "-y → -ie + -tion → -tion",
+   "words": [
+    [
+     "copy",
+     "die Kopie"
+    ],
+    [
+     "therapy",
+     "die Therapie"
+    ],
+    [
+     "philosophy",
+     "die Philosophie"
+    ],
+    [
+     "economy",
+     "die Ökonomie"
+    ],
+    [
+     "fantasy",
+     "die Fantasie"
+    ],
+    [
+     "galaxy",
+     "die Galaxie"
+    ],
+    [
+     "melody",
+     "die Melodie"
+    ],
+    [
+     "harmony",
+     "die Harmonie"
+    ],
+    [
+     "reaction",
+     "die Reaktion"
+    ],
+    [
+     "position",
+     "die Position"
     ]
    ]
   }
