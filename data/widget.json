@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "der Besitzer",
-   "english": "owner",
-   "meaning": "owner",
-   "example": "Der Besitzer des Hauses wohnt in München.",
-   "translation": "The owner of the house lives in Munich.",
+   "word": "der Anfänger",
+   "english": "beginner",
+   "meaning": "beginner",
+   "example": "Der Kurs ist für Anfänger.",
+   "translation": "The course is for beginners.",
    "pattern": "-er → -er (people and tools)"
   },
   {
-   "word": "der Drucker",
-   "english": "printer",
-   "meaning": "printer",
-   "example": "Der Drucker hat kein Papier mehr.",
-   "translation": "The printer is out of paper.",
-   "pattern": "-er → -er (people and tools)"
+   "word": "fantastisch",
+   "english": "fantastic",
+   "meaning": "fantastic",
+   "example": "Das Essen war fantastisch.",
+   "translation": "The food was fantastic.",
+   "pattern": "-ic → -isch"
   },
   {
-   "word": "der Finger",
-   "english": "finger",
-   "meaning": "finger",
-   "example": "Ich habe mir in den Finger geschnitten.",
-   "translation": "I cut my finger.",
-   "pattern": "-er → -er (people and tools)"
+   "word": "dramatisch",
+   "english": "dramatic",
+   "meaning": "dramatic",
+   "example": "Die Situation ist dramatisch.",
+   "translation": "The situation is dramatic.",
+   "pattern": "-ic → -isch"
   },
   {
-   "word": "der Partner",
-   "english": "partner",
-   "meaning": "partner",
-   "example": "Mein Partner kocht heute Abend.",
-   "translation": "My partner is cooking tonight.",
-   "pattern": "-er → -er (people and tools)"
+   "word": "optimistisch",
+   "english": "optimistic",
+   "meaning": "optimistic",
+   "example": "Ich bin optimistisch für morgen.",
+   "translation": "I am optimistic about tomorrow.",
+   "pattern": "-ic → -isch"
   },
   {
-   "word": "der Manager",
-   "english": "manager",
-   "meaning": "manager",
-   "example": "Der Manager hat viele Termine.",
-   "translation": "The manager has a lot of appointments.",
-   "pattern": "-er → -er (people and tools)"
+   "word": "automatisch",
+   "english": "automatic",
+   "meaning": "automatic",
+   "example": "Die Tür öffnet sich automatisch.",
+   "translation": "The door opens automatically.",
+   "pattern": "-ic → -isch"
   },
   {
-   "word": "der Container",
-   "english": "container",
-   "meaning": "container",
-   "example": "Das Glas kommt in den Container.",
-   "translation": "The glass goes into the container.",
-   "pattern": "-er → -er (people and tools)"
+   "word": "demokratisch",
+   "english": "democratic",
+   "meaning": "democratic",
+   "example": "Die Wahl war frei und demokratisch.",
+   "translation": "The election was free and democratic.",
+   "pattern": "-ic → -isch"
   },
   {
-   "word": "der Hammer",
-   "english": "hammer",
-   "meaning": "hammer",
-   "example": "Gib mir bitte den Hammer.",
-   "translation": "Please give me the hammer.",
-   "pattern": "-er → -er (people and tools)"
+   "word": "spezifisch",
+   "english": "specific",
+   "meaning": "specific",
+   "example": "Haben Sie eine spezifische Frage?",
+   "translation": "Do you have a specific question?",
+   "pattern": "-ic → -isch"
   },
   {
-   "word": "der Winter",
-   "english": "winter",
-   "meaning": "winter",
-   "example": "Im Winter ist es hier sehr kalt.",
-   "translation": "It is very cold here in winter.",
-   "pattern": "-er → -er (people and tools)"
+   "word": "akademisch",
+   "english": "academic",
+   "meaning": "academic",
+   "example": "Er hat einen akademischen Abschluss.",
+   "translation": "He has an academic degree.",
+   "pattern": "-ic → -isch"
   },
   {
-   "word": "der Sommer",
-   "english": "summer",
-   "meaning": "summer",
-   "example": "Im Sommer fahren wir ans Meer.",
-   "translation": "In summer we go to the sea.",
-   "pattern": "-er → -er (people and tools)"
+   "word": "strategisch",
+   "english": "strategic",
+   "meaning": "strategic",
+   "example": "Das war eine strategische Entscheidung.",
+   "translation": "That was a strategic decision.",
+   "pattern": "-ic → -isch"
   },
   {
-   "word": "der Nutzer",
-   "english": "user",
-   "meaning": "user",
-   "example": "Die App hat Millionen Nutzer.",
-   "translation": "The app has millions of users.",
-   "pattern": "-er → -er (people and tools)"
+   "word": "katholisch",
+   "english": "catholic",
+   "meaning": "catholic",
+   "example": "Die Kirche im Dorf ist katholisch.",
+   "translation": "The church in the village is Catholic.",
+   "pattern": "-ic → -isch"
   }
  ],
  "batches": [
@@ -1501,6 +1501,52 @@
     [
      "user",
      "der Nutzer"
+    ]
+   ]
+  },
+  {
+   "id": 28,
+   "pattern": "-er → -er (people and tools) + -ic → -isch",
+   "words": [
+    [
+     "beginner",
+     "der Anfänger"
+    ],
+    [
+     "fantastic",
+     "fantastisch"
+    ],
+    [
+     "dramatic",
+     "dramatisch"
+    ],
+    [
+     "optimistic",
+     "optimistisch"
+    ],
+    [
+     "automatic",
+     "automatisch"
+    ],
+    [
+     "democratic",
+     "demokratisch"
+    ],
+    [
+     "specific",
+     "spezifisch"
+    ],
+    [
+     "academic",
+     "akademisch"
+    ],
+    [
+     "strategic",
+     "strategisch"
+    ],
+    [
+     "catholic",
+     "katholisch"
     ]
    ]
   }
