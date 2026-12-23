@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 16,
+ "today": 17,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "sich entscheiden für",
+   "meaning": "to decide on / to opt for",
+   "example": "Sie hat sich für den Job in Berlin entschieden.",
+   "translation": "She decided on the job in Berlin.",
+   "hint": "für + Akkusativ",
+   "date": "2026-12-23",
+   "time": "17:12",
+   "exam": false
+  },
   {
    "word": "zumal",
    "meaning": "since / especially because",
@@ -395,97 +405,87 @@
    "date": "2026-12-22",
    "time": "08:52",
    "exam": true
-  },
-  {
-   "word": "Kritik üben",
-   "meaning": "to criticise",
-   "example": "Die Opposition übt scharfe Kritik an dem neuen Gesetz.",
-   "translation": "The opposition sharply criticises the new law.",
-   "hint": "an + Dativ",
-   "date": "2026-12-22",
-   "time": "08:52",
-   "exam": true
   }
  ],
  "patterns": [
   {
-   "word": "der Humor",
-   "english": "humor",
-   "meaning": "humor",
-   "example": "Ohne Humor ist das Leben langweilig.",
-   "translation": "Life is boring without humour.",
-   "pattern": "-or → -or"
-  },
-  {
-   "word": "der Terror",
-   "english": "terror",
-   "meaning": "terror",
-   "example": "Die Menschen leben in Angst vor Terror.",
-   "translation": "People live in fear of terror.",
-   "pattern": "-or → -or"
-  },
-  {
-   "word": "der Horror",
-   "english": "horror",
-   "meaning": "horror",
-   "example": "Die Fahrt im Stau war der Horror.",
-   "translation": "The drive in the traffic jam was a horror.",
-   "pattern": "-or → -or"
-  },
-  {
-   "word": "der Indikator",
-   "english": "indicator",
-   "meaning": "indicator",
-   "example": "Die Zahl ist ein guter Indikator.",
-   "translation": "The number is a good indicator.",
-   "pattern": "-or → -or"
-  },
-  {
-   "word": "die Garage",
-   "english": "garage",
-   "meaning": "garage",
-   "example": "Das Auto steht in der Garage.",
-   "translation": "The car is in the garage.",
-   "pattern": "-age → -age"
-  },
-  {
-   "word": "die Massage",
-   "english": "massage",
-   "meaning": "massage",
-   "example": "Nach dem Sport tut eine Massage gut.",
-   "translation": "A massage feels good after sports.",
-   "pattern": "-age → -age"
-  },
-  {
-   "word": "die Passage",
-   "english": "passage",
-   "meaning": "passage",
-   "example": "Diese Passage im Text ist schwer.",
-   "translation": "This passage in the text is difficult.",
-   "pattern": "-age → -age"
-  },
-  {
-   "word": "der Computer",
-   "english": "computer",
-   "meaning": "computer",
-   "example": "Mein Computer ist sehr langsam.",
-   "translation": "My computer is very slow.",
+   "word": "der Besitzer",
+   "english": "owner",
+   "meaning": "owner",
+   "example": "Der Besitzer des Hauses wohnt in München.",
+   "translation": "The owner of the house lives in Munich.",
    "pattern": "-er → -er (people and tools)"
   },
   {
-   "word": "der Leiter",
-   "english": "leader",
-   "meaning": "head, manager",
-   "example": "Der Leiter der Abteilung ist im Urlaub.",
-   "translation": "The head of the department is on holiday.",
+   "word": "der Drucker",
+   "english": "printer",
+   "meaning": "printer",
+   "example": "Der Drucker hat kein Papier mehr.",
+   "translation": "The printer is out of paper.",
    "pattern": "-er → -er (people and tools)"
   },
   {
-   "word": "der Maler",
-   "english": "painter",
-   "meaning": "painter",
-   "example": "Der Maler streicht die Wände weiß.",
-   "translation": "The painter paints the walls white.",
+   "word": "der Finger",
+   "english": "finger",
+   "meaning": "finger",
+   "example": "Ich habe mir in den Finger geschnitten.",
+   "translation": "I cut my finger.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
+   "word": "der Partner",
+   "english": "partner",
+   "meaning": "partner",
+   "example": "Mein Partner kocht heute Abend.",
+   "translation": "My partner is cooking tonight.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
+   "word": "der Manager",
+   "english": "manager",
+   "meaning": "manager",
+   "example": "Der Manager hat viele Termine.",
+   "translation": "The manager has a lot of appointments.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
+   "word": "der Container",
+   "english": "container",
+   "meaning": "container",
+   "example": "Das Glas kommt in den Container.",
+   "translation": "The glass goes into the container.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
+   "word": "der Hammer",
+   "english": "hammer",
+   "meaning": "hammer",
+   "example": "Gib mir bitte den Hammer.",
+   "translation": "Please give me the hammer.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
+   "word": "der Winter",
+   "english": "winter",
+   "meaning": "winter",
+   "example": "Im Winter ist es hier sehr kalt.",
+   "translation": "It is very cold here in winter.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
+   "word": "der Sommer",
+   "english": "summer",
+   "meaning": "summer",
+   "example": "Im Sommer fahren wir ans Meer.",
+   "translation": "In summer we go to the sea.",
+   "pattern": "-er → -er (people and tools)"
+  },
+  {
+   "word": "der Nutzer",
+   "english": "user",
+   "meaning": "user",
+   "example": "Die App hat Millionen Nutzer.",
+   "translation": "The app has millions of users.",
    "pattern": "-er → -er (people and tools)"
   }
  ],
@@ -1455,6 +1455,52 @@
     [
      "painter",
      "der Maler"
+    ]
+   ]
+  },
+  {
+   "id": 28,
+   "pattern": "-er → -er (people and tools)",
+   "words": [
+    [
+     "owner",
+     "der Besitzer"
+    ],
+    [
+     "printer",
+     "der Drucker"
+    ],
+    [
+     "finger",
+     "der Finger"
+    ],
+    [
+     "partner",
+     "der Partner"
+    ],
+    [
+     "manager",
+     "der Manager"
+    ],
+    [
+     "container",
+     "der Container"
+    ],
+    [
+     "hammer",
+     "der Hammer"
+    ],
+    [
+     "winter",
+     "der Winter"
+    ],
+    [
+     "summer",
+     "der Sommer"
+    ],
+    [
+     "user",
+     "der Nutzer"
     ]
    ]
   }
