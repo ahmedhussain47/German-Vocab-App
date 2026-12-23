@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "der Mechanismus",
-   "english": "mechanism",
-   "meaning": "mechanism",
-   "example": "Der Mechanismus ist ganz einfach.",
-   "translation": "The mechanism is quite simple.",
-   "pattern": "-ism → -ismus"
-  },
-  {
-   "word": "der Organismus",
-   "english": "organism",
-   "meaning": "organism",
-   "example": "Der Organismus braucht Wasser.",
-   "translation": "The body needs water.",
-   "pattern": "-ism → -ismus"
-  },
-  {
-   "word": "der Nationalismus",
-   "english": "nationalism",
-   "meaning": "nationalism",
-   "example": "Der Nationalismus wird stärker.",
-   "translation": "Nationalism is getting stronger.",
-   "pattern": "-ism → -ismus"
-  },
-  {
-   "word": "der Terrorist",
-   "english": "terrorist",
-   "meaning": "terrorist",
-   "example": "Der Terrorist wurde verhaftet.",
-   "translation": "The terrorist was arrested.",
-   "pattern": "-ist → -ist (people)"
-  },
-  {
-   "word": "der Aktivist",
-   "english": "activist",
-   "meaning": "activist",
-   "example": "Die Aktivisten protestieren vor dem Rathaus.",
-   "translation": "The activists are protesting in front of the town hall.",
-   "pattern": "-ist → -ist (people)"
-  },
-  {
-   "word": "der Sozialist",
-   "english": "socialist",
-   "meaning": "socialist",
-   "example": "Er war sein Leben lang Sozialist.",
-   "translation": "He was a socialist all his life.",
-   "pattern": "-ist → -ist (people)"
-  },
-  {
-   "word": "die Kompetenz",
-   "english": "competence",
-   "meaning": "competence",
-   "example": "Sie hat viel Kompetenz in Marketing.",
-   "translation": "She has a lot of competence in marketing.",
-   "pattern": "-ence → -enz"
-  },
-  {
-   "word": "die Konsequenz",
-   "english": "consequence",
-   "meaning": "consequence",
-   "example": "Das hat Konsequenzen für alle.",
-   "translation": "That has consequences for everyone.",
-   "pattern": "-ence → -enz"
-  },
-  {
-   "word": "das Apartment",
-   "english": "apartment",
-   "meaning": "apartment",
-   "example": "Das Apartment hat zwei Zimmer.",
-   "translation": "The apartment has two rooms.",
+   "word": "das Element",
+   "english": "element",
+   "meaning": "element",
+   "example": "Wasser ist ein wichtiges Element.",
+   "translation": "Water is an important element.",
    "pattern": "-ment → -ment"
   },
   {
-   "word": "der Moment",
-   "english": "moment",
-   "meaning": "moment",
-   "example": "Einen Moment, bitte!",
-   "translation": "One moment, please!",
+   "word": "das Medikament",
+   "english": "medicament",
+   "meaning": "medicine",
+   "example": "Nimm das Medikament zweimal am Tag.",
+   "translation": "Take the medicine twice a day.",
    "pattern": "-ment → -ment"
+  },
+  {
+   "word": "die Figur",
+   "english": "figure",
+   "meaning": "figure",
+   "example": "Sie hat eine sportliche Figur.",
+   "translation": "She has an athletic figure.",
+   "pattern": "-ure → -ur"
+  },
+  {
+   "word": "die Karikatur",
+   "english": "caricature",
+   "meaning": "caricature",
+   "example": "Die Zeitung druckt jeden Tag eine Karikatur.",
+   "translation": "The newspaper prints a caricature every day.",
+   "pattern": "-ure → -ur"
+  },
+  {
+   "word": "die Physik",
+   "english": "physics",
+   "meaning": "physics",
+   "example": "Physik war in der Schule schwer.",
+   "translation": "Physics was hard at school.",
+   "pattern": "-ic(s) → -ik"
+  },
+  {
+   "word": "die Mathematik",
+   "english": "mathematics",
+   "meaning": "mathematics",
+   "example": "Mathematik ist ihr Lieblingsfach.",
+   "translation": "Mathematics is her favourite subject.",
+   "pattern": "-ic(s) → -ik"
+  },
+  {
+   "word": "die Republik",
+   "english": "republic",
+   "meaning": "republic",
+   "example": "Deutschland ist eine Bundesrepublik.",
+   "translation": "Germany is a federal republic.",
+   "pattern": "-ic(s) → -ik"
+  },
+  {
+   "word": "die Grafik",
+   "english": "graphic",
+   "meaning": "graphic",
+   "example": "Die Grafik zeigt die Ergebnisse.",
+   "translation": "The graphic shows the results.",
+   "pattern": "-ic(s) → -ik"
+  },
+  {
+   "word": "die Taktik",
+   "english": "tactic",
+   "meaning": "tactic",
+   "example": "Der Trainer ändert die Taktik.",
+   "translation": "The coach changes the tactics.",
+   "pattern": "-ic(s) → -ik"
+  },
+  {
+   "word": "die Rhetorik",
+   "english": "rhetoric",
+   "meaning": "rhetoric",
+   "example": "Gute Rhetorik hilft im Beruf.",
+   "translation": "Good rhetoric helps at work.",
+   "pattern": "-ic(s) → -ik"
   }
  ],
  "batches": [
@@ -1317,6 +1317,52 @@
     [
      "moment",
      "der Moment"
+    ]
+   ]
+  },
+  {
+   "id": 23,
+   "pattern": "-ment → -ment + -ure → -ur + -ic(s) → -ik",
+   "words": [
+    [
+     "element",
+     "das Element"
+    ],
+    [
+     "medicament",
+     "das Medikament"
+    ],
+    [
+     "figure",
+     "die Figur"
+    ],
+    [
+     "caricature",
+     "die Karikatur"
+    ],
+    [
+     "physics",
+     "die Physik"
+    ],
+    [
+     "mathematics",
+     "die Mathematik"
+    ],
+    [
+     "republic",
+     "die Republik"
+    ],
+    [
+     "graphic",
+     "die Grafik"
+    ],
+    [
+     "tactic",
+     "die Taktik"
+    ],
+    [
+     "rhetoric",
+     "die Rhetorik"
     ]
    ]
   }
