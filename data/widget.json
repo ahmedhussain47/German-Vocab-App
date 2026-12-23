@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "die Qualifikation",
-   "english": "qualification",
-   "meaning": "qualification",
-   "example": "Für die Stelle fehlt mir eine Qualifikation.",
-   "translation": "I lack one qualification for the job.",
-   "pattern": "-tion → -tion"
-  },
-  {
-   "word": "die Konzentration",
-   "english": "concentration",
-   "meaning": "concentration",
-   "example": "Diese Arbeit braucht viel Konzentration.",
-   "translation": "This work needs a lot of concentration.",
-   "pattern": "-tion → -tion"
-  },
-  {
-   "word": "die Demonstration",
-   "english": "demonstration",
-   "meaning": "demonstration",
-   "example": "Tausende kamen zur Demonstration.",
-   "translation": "Thousands came to the demonstration.",
-   "pattern": "-tion → -tion"
-  },
-  {
-   "word": "die Aktion",
-   "english": "action",
-   "meaning": "campaign, special offer",
-   "example": "Im Supermarkt gibt es diese Woche eine Aktion.",
-   "translation": "The supermarket has a special offer this week.",
-   "pattern": "-tion → -tion"
-  },
-  {
-   "word": "die Mission",
-   "english": "mission",
-   "meaning": "mission",
-   "example": "Unsere Mission ist klar.",
-   "translation": "Our mission is clear.",
-   "pattern": "-sion → -sion"
-  },
-  {
-   "word": "die Kommission",
-   "english": "commission",
-   "meaning": "commission",
-   "example": "Die Kommission prüft den Vorschlag.",
-   "translation": "The commission is examining the proposal.",
-   "pattern": "-sion → -sion"
-  },
-  {
-   "word": "die Illusion",
-   "english": "illusion",
-   "meaning": "illusion",
-   "example": "Mach dir keine Illusionen.",
-   "translation": "Don't have any illusions.",
-   "pattern": "-sion → -sion"
-  },
-  {
-   "word": "die Vision",
-   "english": "vision",
-   "meaning": "vision",
-   "example": "Die Firma hat eine klare Vision.",
-   "translation": "The company has a clear vision.",
-   "pattern": "-sion → -sion"
-  },
-  {
-   "word": "der Terrorismus",
-   "english": "terrorism",
-   "meaning": "terrorism",
-   "example": "Die Regierung kämpft gegen den Terrorismus.",
-   "translation": "The government is fighting terrorism.",
+   "word": "der Mechanismus",
+   "english": "mechanism",
+   "meaning": "mechanism",
+   "example": "Der Mechanismus ist ganz einfach.",
+   "translation": "The mechanism is quite simple.",
    "pattern": "-ism → -ismus"
   },
   {
-   "word": "der Realismus",
-   "english": "realism",
-   "meaning": "realism",
-   "example": "Etwas mehr Realismus wäre gut.",
-   "translation": "A bit more realism would be good.",
+   "word": "der Organismus",
+   "english": "organism",
+   "meaning": "organism",
+   "example": "Der Organismus braucht Wasser.",
+   "translation": "The body needs water.",
    "pattern": "-ism → -ismus"
+  },
+  {
+   "word": "der Nationalismus",
+   "english": "nationalism",
+   "meaning": "nationalism",
+   "example": "Der Nationalismus wird stärker.",
+   "translation": "Nationalism is getting stronger.",
+   "pattern": "-ism → -ismus"
+  },
+  {
+   "word": "der Terrorist",
+   "english": "terrorist",
+   "meaning": "terrorist",
+   "example": "Der Terrorist wurde verhaftet.",
+   "translation": "The terrorist was arrested.",
+   "pattern": "-ist → -ist (people)"
+  },
+  {
+   "word": "der Aktivist",
+   "english": "activist",
+   "meaning": "activist",
+   "example": "Die Aktivisten protestieren vor dem Rathaus.",
+   "translation": "The activists are protesting in front of the town hall.",
+   "pattern": "-ist → -ist (people)"
+  },
+  {
+   "word": "der Sozialist",
+   "english": "socialist",
+   "meaning": "socialist",
+   "example": "Er war sein Leben lang Sozialist.",
+   "translation": "He was a socialist all his life.",
+   "pattern": "-ist → -ist (people)"
+  },
+  {
+   "word": "die Kompetenz",
+   "english": "competence",
+   "meaning": "competence",
+   "example": "Sie hat viel Kompetenz in Marketing.",
+   "translation": "She has a lot of competence in marketing.",
+   "pattern": "-ence → -enz"
+  },
+  {
+   "word": "die Konsequenz",
+   "english": "consequence",
+   "meaning": "consequence",
+   "example": "Das hat Konsequenzen für alle.",
+   "translation": "That has consequences for everyone.",
+   "pattern": "-ence → -enz"
+  },
+  {
+   "word": "das Apartment",
+   "english": "apartment",
+   "meaning": "apartment",
+   "example": "Das Apartment hat zwei Zimmer.",
+   "translation": "The apartment has two rooms.",
+   "pattern": "-ment → -ment"
+  },
+  {
+   "word": "der Moment",
+   "english": "moment",
+   "meaning": "moment",
+   "example": "Einen Moment, bitte!",
+   "translation": "One moment, please!",
+   "pattern": "-ment → -ment"
   }
  ],
  "batches": [
@@ -1271,6 +1271,52 @@
     [
      "realism",
      "der Realismus"
+    ]
+   ]
+  },
+  {
+   "id": 20,
+   "pattern": "-ism → -ismus + -ist → -ist (people) + -ence → -enz + -ment → -ment",
+   "words": [
+    [
+     "mechanism",
+     "der Mechanismus"
+    ],
+    [
+     "organism",
+     "der Organismus"
+    ],
+    [
+     "nationalism",
+     "der Nationalismus"
+    ],
+    [
+     "terrorist",
+     "der Terrorist"
+    ],
+    [
+     "activist",
+     "der Aktivist"
+    ],
+    [
+     "socialist",
+     "der Sozialist"
+    ],
+    [
+     "competence",
+     "die Kompetenz"
+    ],
+    [
+     "consequence",
+     "die Konsequenz"
+    ],
+    [
+     "apartment",
+     "das Apartment"
+    ],
+    [
+     "moment",
+     "der Moment"
     ]
    ]
   }
