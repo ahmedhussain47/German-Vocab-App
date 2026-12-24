@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 11,
+ "today": 12,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "demzufolge",
+   "meaning": "accordingly / therefore",
+   "example": "Der Bus kam zu spät. Demzufolge verpasste ich den Zug.",
+   "translation": "The bus arrived late; accordingly, I missed the train.",
+   "hint": "",
+   "date": "2026-12-24",
+   "time": "13:37",
+   "exam": false
+  },
   {
    "word": "mittlerweile",
    "meaning": "meanwhile / by now",
@@ -392,16 +402,6 @@
    "example": "Die Arbeitswelt befindet sich im digitalen Wandel.",
    "translation": "The world of work is undergoing a digital transformation.",
    "hint": "",
-   "date": "2026-12-22",
-   "time": "10:22",
-   "exam": true
-  },
-  {
-   "word": "die Zusammensetzung",
-   "meaning": "composition / makeup",
-   "example": "Die Zusammensetzung des Teams hat sich stark verändert.",
-   "translation": "The makeup of the team has changed a lot.",
-   "hint": "Pl. die Zusammensetzungen",
    "date": "2026-12-22",
    "time": "10:22",
    "exam": true
