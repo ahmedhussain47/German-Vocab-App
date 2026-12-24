@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 10,
+ "today": 11,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "mittlerweile",
+   "meaning": "meanwhile / by now",
+   "example": "Mittlerweile nutzen mehr Menschen das Fahrrad für den Weg zur Arbeit.",
+   "translation": "Meanwhile, more people are using bicycles to get to work.",
+   "hint": "",
+   "date": "2026-12-24",
+   "time": "13:09",
+   "exam": false
+  },
   {
    "word": "nachhaltig",
    "meaning": "sustainable / enduring",
@@ -395,97 +405,87 @@
    "date": "2026-12-22",
    "time": "10:22",
    "exam": true
-  },
-  {
-   "word": "gelungen",
-   "meaning": "successful / well done",
-   "example": "Das war ein rundum gelungener Abend.",
-   "translation": "That was a thoroughly successful evening.",
-   "hint": "",
-   "date": "2026-12-22",
-   "time": "10:09",
-   "exam": true
   }
  ],
  "patterns": [
   {
-   "word": "die Feder",
-   "english": "feather",
-   "meaning": "feather",
-   "example": "Das Kissen ist voller Federn.",
-   "translation": "The pillow is full of feathers.",
-   "pattern": "th → d"
-  },
-  {
-   "word": "der Bruder",
-   "english": "brother",
-   "meaning": "brother",
-   "example": "Mein Bruder wohnt in Hamburg.",
-   "translation": "My brother lives in Hamburg.",
-   "pattern": "th → d"
-  },
-  {
-   "word": "da",
-   "english": "there",
-   "meaning": "there",
-   "example": "Da drüben ist der Bahnhof.",
-   "translation": "The station is over there.",
-   "pattern": "th → d"
-  },
-  {
-   "word": "der Dieb",
-   "english": "thief",
-   "meaning": "thief",
-   "example": "Der Dieb hat mein Fahrrad gestohlen.",
-   "translation": "The thief stole my bike.",
-   "pattern": "th → d"
-  },
-  {
-   "word": "drohen",
-   "english": "threaten",
-   "meaning": "threaten",
-   "example": "Der Chef droht mit Kündigung.",
-   "translation": "The boss threatens to fire him.",
-   "pattern": "th → d"
-  },
-  {
-   "word": "der Pfad",
-   "english": "path",
-   "meaning": "path",
-   "example": "Der Pfad führt durch den Wald.",
-   "translation": "The path leads through the forest.",
-   "pattern": "th → d"
-  },
-  {
-   "word": "das Schiff",
-   "english": "ship",
-   "meaning": "ship",
-   "example": "Das Schiff fährt nach Norwegen.",
-   "translation": "The ship is going to Norway.",
+   "word": "die Pfeife",
+   "english": "pipe",
+   "meaning": "pipe",
+   "example": "Mein Opa raucht Pfeife.",
+   "translation": "My grandpa smokes a pipe.",
    "pattern": "p → f / pf"
   },
   {
-   "word": "helfen",
-   "english": "help",
-   "meaning": "help",
-   "example": "Kannst du mir bitte helfen?",
-   "translation": "Can you please help me?",
+   "word": "die Pflanze",
+   "english": "plant",
+   "meaning": "plant",
+   "example": "Die Pflanze braucht mehr Wasser.",
+   "translation": "The plant needs more water.",
    "pattern": "p → f / pf"
   },
   {
-   "word": "der Apfel",
-   "english": "apple",
-   "meaning": "apple",
-   "example": "Jeden Tag esse ich einen Apfel.",
-   "translation": "I eat an apple every day.",
+   "word": "das Pfund",
+   "english": "pound",
+   "meaning": "pound",
+   "example": "Ein Pfund Tomaten, bitte.",
+   "translation": "A pound of tomatoes, please.",
    "pattern": "p → f / pf"
   },
   {
-   "word": "der Pfeffer",
-   "english": "pepper",
-   "meaning": "pepper",
-   "example": "Gib mir bitte Salz und Pfeffer.",
-   "translation": "Please pass me the salt and pepper.",
+   "word": "schlafen",
+   "english": "sleep",
+   "meaning": "sleep",
+   "example": "Ich schlafe am Wochenende lange.",
+   "translation": "I sleep in at the weekend.",
+   "pattern": "p → f / pf"
+  },
+  {
+   "word": "tief",
+   "english": "deep",
+   "meaning": "deep",
+   "example": "Der See ist sehr tief.",
+   "translation": "The lake is very deep.",
+   "pattern": "p → f / pf"
+  },
+  {
+   "word": "offen",
+   "english": "open",
+   "meaning": "open",
+   "example": "Der Laden ist bis acht offen.",
+   "translation": "The shop is open until eight.",
+   "pattern": "p → f / pf"
+  },
+  {
+   "word": "hoffen",
+   "english": "hope",
+   "meaning": "hope",
+   "example": "Ich hoffe, du kommst morgen.",
+   "translation": "I hope you're coming tomorrow.",
+   "pattern": "p → f / pf"
+  },
+  {
+   "word": "der Affe",
+   "english": "ape",
+   "meaning": "ape",
+   "example": "Im Zoo sehen wir einen Affen.",
+   "translation": "We see an ape at the zoo.",
+   "pattern": "p → f / pf"
+  },
+  {
+   "word": "die Pfanne",
+   "english": "pan",
+   "meaning": "pan",
+   "example": "Das Ei brät in der Pfanne.",
+   "translation": "The egg is frying in the pan.",
+   "pattern": "p → f / pf"
+  },
+  {
+   "word": "scharf",
+   "english": "sharp",
+   "meaning": "sharp",
+   "example": "Das Messer ist sehr scharf.",
+   "translation": "The knife is very sharp.",
    "pattern": "p → f / pf"
   }
  ],
@@ -2007,6 +2007,52 @@
     [
      "pepper",
      "der Pfeffer"
+    ]
+   ]
+  },
+  {
+   "id": 39,
+   "pattern": "p → f / pf",
+   "words": [
+    [
+     "pipe",
+     "die Pfeife"
+    ],
+    [
+     "plant",
+     "die Pflanze"
+    ],
+    [
+     "pound",
+     "das Pfund"
+    ],
+    [
+     "sleep",
+     "schlafen"
+    ],
+    [
+     "deep",
+     "tief"
+    ],
+    [
+     "open",
+     "offen"
+    ],
+    [
+     "hope",
+     "hoffen"
+    ],
+    [
+     "ape",
+     "der Affe"
+    ],
+    [
+     "pan",
+     "die Pfanne"
+    ],
+    [
+     "sharp",
+     "scharf"
     ]
    ]
   }
