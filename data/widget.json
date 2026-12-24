@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "das",
-   "english": "that",
-   "meaning": "that",
-   "example": "Das ist mein Auto.",
-   "translation": "That is my car.",
-   "pattern": "t → z / s"
-  },
-  {
-   "word": "was",
-   "english": "what",
-   "meaning": "what",
-   "example": "Was machst du am Wochenende?",
-   "translation": "What are you doing at the weekend?",
-   "pattern": "t → z / s"
-  },
-  {
-   "word": "aus",
-   "english": "out",
-   "meaning": "out",
-   "example": "Er geht aus dem Haus.",
-   "translation": "He goes out of the house.",
-   "pattern": "t → z / s"
-  },
-  {
-   "word": "der Tag",
-   "english": "day",
-   "meaning": "day",
-   "example": "Einen schönen Tag noch!",
-   "translation": "Have a nice day!",
+   "word": "tanzen",
+   "english": "dance",
+   "meaning": "dance",
+   "example": "Wollen wir tanzen?",
+   "translation": "Shall we dance?",
    "pattern": "d → t"
   },
   {
-   "word": "trinken",
-   "english": "drink",
-   "meaning": "drink",
-   "example": "Ich trinke morgens Tee.",
-   "translation": "I drink tea in the morning.",
+   "word": "teuer",
+   "english": "dear",
+   "meaning": "expensive (dear)",
+   "example": "Das Essen hier ist sehr teuer.",
+   "translation": "The food here is very expensive.",
    "pattern": "d → t"
   },
   {
-   "word": "das Bett",
-   "english": "bed",
-   "meaning": "bed",
-   "example": "Ich gehe früh ins Bett.",
-   "translation": "I go to bed early.",
+   "word": "die Taube",
+   "english": "dove",
+   "meaning": "dove",
+   "example": "Auf dem Platz sind viele Tauben.",
+   "translation": "There are lots of doves on the square.",
    "pattern": "d → t"
   },
   {
-   "word": "die Tür",
-   "english": "door",
-   "meaning": "door",
-   "example": "Die Tür ist offen.",
-   "translation": "The door is open.",
+   "word": "die Tat",
+   "english": "deed",
+   "meaning": "deed",
+   "example": "Das war eine gute Tat.",
+   "translation": "That was a good deed.",
    "pattern": "d → t"
   },
   {
-   "word": "träumen",
-   "english": "dream",
-   "meaning": "dream",
-   "example": "Ich träume von einem Haus am Meer.",
-   "translation": "I dream of a house by the sea.",
+   "word": "der Tropfen",
+   "english": "drop",
+   "meaning": "drop",
+   "example": "Noch ein Tropfen Milch, bitte.",
+   "translation": "One more drop of milk, please.",
    "pattern": "d → t"
   },
   {
-   "word": "tot",
-   "english": "dead",
-   "meaning": "dead",
-   "example": "Die Pflanze ist leider tot.",
-   "translation": "Sadly the plant is dead.",
+   "word": "die Mitte",
+   "english": "middle",
+   "meaning": "middle",
+   "example": "Der Tisch steht in der Mitte.",
+   "translation": "The table is in the middle.",
    "pattern": "d → t"
   },
   {
-   "word": "die Tochter",
-   "english": "daughter",
-   "meaning": "daughter",
-   "example": "Meine Tochter geht in die Schule.",
-   "translation": "My daughter goes to school.",
+   "word": "das Wort",
+   "english": "word",
+   "meaning": "word",
+   "example": "Wie heißt das Wort auf Deutsch?",
+   "translation": "What is the word in German?",
+   "pattern": "d → t"
+  },
+  {
+   "word": "das Brot",
+   "english": "bread",
+   "meaning": "bread",
+   "example": "Wir kaufen frisches Brot.",
+   "translation": "We buy fresh bread.",
+   "pattern": "d → t"
+  },
+  {
+   "word": "das Blut",
+   "english": "blood",
+   "meaning": "blood",
+   "example": "Er spendet Blut.",
+   "translation": "He donates blood.",
+   "pattern": "d → t"
+  },
+  {
+   "word": "gut",
+   "english": "good",
+   "meaning": "good",
+   "example": "Das Essen ist gut.",
+   "translation": "The food is good.",
    "pattern": "d → t"
   }
  ],
@@ -2191,6 +2191,52 @@
     [
      "daughter",
      "die Tochter"
+    ]
+   ]
+  },
+  {
+   "id": 41,
+   "pattern": "d → t",
+   "words": [
+    [
+     "dance",
+     "tanzen"
+    ],
+    [
+     "dear",
+     "teuer"
+    ],
+    [
+     "dove",
+     "die Taube"
+    ],
+    [
+     "deed",
+     "die Tat"
+    ],
+    [
+     "drop",
+     "der Tropfen"
+    ],
+    [
+     "middle",
+     "die Mitte"
+    ],
+    [
+     "word",
+     "das Wort"
+    ],
+    [
+     "bread",
+     "das Brot"
+    ],
+    [
+     "blood",
+     "das Blut"
+    ],
+    [
+     "good",
+     "gut"
     ]
    ]
   }
