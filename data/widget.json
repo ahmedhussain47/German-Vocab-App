@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "das Silber",
-   "english": "silver",
-   "meaning": "silver",
-   "example": "Die Kette ist aus Silber.",
-   "translation": "The necklace is made of silver.",
-   "pattern": "v → b"
-  },
-  {
-   "word": "das Hotel",
-   "english": "hotel",
-   "meaning": "hotel",
-   "example": "Unser Hotel liegt direkt am Strand.",
-   "translation": "Our hotel is right on the beach.",
+   "word": "das Radio",
+   "english": "radio",
+   "meaning": "radio",
+   "example": "Im Auto höre ich Radio.",
+   "translation": "I listen to the radio in the car.",
    "pattern": "Same spelling in both languages"
   },
   {
-   "word": "das Problem",
-   "english": "problem",
-   "meaning": "problem",
-   "example": "Kein Problem, ich helfe dir.",
-   "translation": "No problem, I'll help you.",
+   "word": "der Film",
+   "english": "film",
+   "meaning": "film",
+   "example": "Der Film war spannend.",
+   "translation": "The film was exciting.",
    "pattern": "Same spelling in both languages"
   },
   {
-   "word": "der Name",
-   "english": "name",
-   "meaning": "name",
-   "example": "Wie ist Ihr Name?",
-   "translation": "What is your name?",
+   "word": "das Team",
+   "english": "team",
+   "meaning": "team",
+   "example": "Unser Team ist sehr gut.",
+   "translation": "Our team is very good.",
    "pattern": "Same spelling in both languages"
   },
   {
-   "word": "die Hand",
-   "english": "hand",
-   "meaning": "hand",
-   "example": "Gib mir deine Hand.",
-   "translation": "Give me your hand.",
+   "word": "der Job",
+   "english": "job",
+   "meaning": "job",
+   "example": "Ich suche einen neuen Job.",
+   "translation": "I am looking for a new job.",
    "pattern": "Same spelling in both languages"
   },
   {
-   "word": "der Arm",
-   "english": "arm",
-   "meaning": "arm",
-   "example": "Mein Arm tut weh.",
-   "translation": "My arm hurts.",
+   "word": "der Test",
+   "english": "test",
+   "meaning": "test",
+   "example": "Morgen schreiben wir einen Test.",
+   "translation": "Tomorrow we're writing a test.",
    "pattern": "Same spelling in both languages"
   },
   {
-   "word": "warm",
-   "english": "warm",
-   "meaning": "warm",
-   "example": "Heute ist es schön warm.",
-   "translation": "It's nicely warm today.",
+   "word": "der Sport",
+   "english": "sport",
+   "meaning": "sport",
+   "example": "Sport macht mir Spaß.",
+   "translation": "I enjoy sport.",
    "pattern": "Same spelling in both languages"
   },
   {
-   "word": "der Park",
-   "english": "park",
-   "meaning": "park",
-   "example": "Wir gehen im Park spazieren.",
-   "translation": "We go for a walk in the park.",
+   "word": "der Wind",
+   "english": "wind",
+   "meaning": "wind",
+   "example": "Heute ist starker Wind.",
+   "translation": "There is a strong wind today.",
    "pattern": "Same spelling in both languages"
   },
   {
-   "word": "der Bus",
-   "english": "bus",
-   "meaning": "bus",
-   "example": "Der Bus hat Verspätung.",
-   "translation": "The bus is late.",
+   "word": "das Gold",
+   "english": "gold",
+   "meaning": "gold",
+   "example": "Der Ring ist aus Gold.",
+   "translation": "The ring is made of gold.",
    "pattern": "Same spelling in both languages"
   },
   {
-   "word": "das Taxi",
-   "english": "taxi",
-   "meaning": "taxi",
-   "example": "Wir nehmen ein Taxi zum Flughafen.",
-   "translation": "We'll take a taxi to the airport.",
+   "word": "die Butter",
+   "english": "butter",
+   "meaning": "butter",
+   "example": "Ich esse Brot mit Butter.",
+   "translation": "I eat bread with butter.",
+   "pattern": "Same spelling in both languages"
+  },
+  {
+   "word": "der Ball",
+   "english": "ball",
+   "meaning": "ball",
+   "example": "Die Kinder spielen mit dem Ball.",
+   "translation": "The children are playing with the ball.",
    "pattern": "Same spelling in both languages"
   }
  ],
@@ -2421,6 +2421,52 @@
     [
      "taxi",
      "das Taxi"
+    ]
+   ]
+  },
+  {
+   "id": 44,
+   "pattern": "Same spelling in both languages",
+   "words": [
+    [
+     "radio",
+     "das Radio"
+    ],
+    [
+     "film",
+     "der Film"
+    ],
+    [
+     "team",
+     "das Team"
+    ],
+    [
+     "job",
+     "der Job"
+    ],
+    [
+     "test",
+     "der Test"
+    ],
+    [
+     "sport",
+     "der Sport"
+    ],
+    [
+     "wind",
+     "der Wind"
+    ],
+    [
+     "gold",
+     "das Gold"
+    ],
+    [
+     "butter",
+     "die Butter"
+    ],
+    [
+     "ball",
+     "der Ball"
     ]
    ]
   }
