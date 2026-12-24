@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 7,
+ "today": 8,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Infrastruktur",
+   "meaning": "infrastructure / basic facilities",
+   "example": "Die Infrastruktur in der Stadt muss dringend modernisiert werden.",
+   "translation": "The infrastructure in the city urgently needs to be modernized.",
+   "hint": "Pl. die Infrastrukturen",
+   "date": "2026-12-24",
+   "time": "11:37",
+   "exam": false
+  },
   {
    "word": "sich kümmern um",
    "meaning": "take care of / be responsible for",
@@ -392,16 +402,6 @@
    "example": "Das Unternehmen hat im letzten Jahr 50 neue Mitarbeiter eingestellt.",
    "translation": "The company hired 50 new employees last year.",
    "hint": "Pl. die Unternehmen",
-   "date": "2026-12-22",
-   "time": "09:52",
-   "exam": true
-  },
-  {
-   "word": "das Handelsunternehmen",
-   "meaning": "trading company",
-   "example": "Sie arbeitet im Einkauf eines großen Handelsunternehmens.",
-   "translation": "She works in purchasing at a large trading company.",
-   "hint": "Pl. die Handelsunternehmen",
    "date": "2026-12-22",
    "time": "09:52",
    "exam": true
