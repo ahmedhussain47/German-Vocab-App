@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "geben",
-   "english": "give",
-   "meaning": "give",
-   "example": "Kannst du mir das Salz geben?",
-   "translation": "Can you give me the salt?",
+   "word": "das Silber",
+   "english": "silver",
+   "meaning": "silver",
+   "example": "Die Kette ist aus Silber.",
+   "translation": "The necklace is made of silver.",
    "pattern": "v → b"
   },
   {
-   "word": "sieben",
-   "english": "seven",
-   "meaning": "seven",
-   "example": "Ich stehe um sieben auf.",
-   "translation": "I get up at seven.",
-   "pattern": "v → b"
+   "word": "das Hotel",
+   "english": "hotel",
+   "meaning": "hotel",
+   "example": "Unser Hotel liegt direkt am Strand.",
+   "translation": "Our hotel is right on the beach.",
+   "pattern": "Same spelling in both languages"
   },
   {
-   "word": "leben",
-   "english": "live",
-   "meaning": "live",
-   "example": "Wir leben seit zwei Jahren hier.",
-   "translation": "We have been living here for two years.",
-   "pattern": "v → b"
+   "word": "das Problem",
+   "english": "problem",
+   "meaning": "problem",
+   "example": "Kein Problem, ich helfe dir.",
+   "translation": "No problem, I'll help you.",
+   "pattern": "Same spelling in both languages"
   },
   {
-   "word": "lieben",
-   "english": "love",
-   "meaning": "love",
-   "example": "Ich liebe meine Familie.",
-   "translation": "I love my family.",
-   "pattern": "v → b"
+   "word": "der Name",
+   "english": "name",
+   "meaning": "name",
+   "example": "Wie ist Ihr Name?",
+   "translation": "What is your name?",
+   "pattern": "Same spelling in both languages"
   },
   {
-   "word": "über",
-   "english": "over",
-   "meaning": "over",
-   "example": "Das Flugzeug fliegt über die Stadt.",
-   "translation": "The plane flies over the city.",
-   "pattern": "v → b"
+   "word": "die Hand",
+   "english": "hand",
+   "meaning": "hand",
+   "example": "Gib mir deine Hand.",
+   "translation": "Give me your hand.",
+   "pattern": "Same spelling in both languages"
   },
   {
-   "word": "eben",
-   "english": "even",
-   "meaning": "flat, just",
-   "example": "Der Weg ist ganz eben.",
-   "translation": "The path is completely even.",
-   "pattern": "v → b"
+   "word": "der Arm",
+   "english": "arm",
+   "meaning": "arm",
+   "example": "Mein Arm tut weh.",
+   "translation": "My arm hurts.",
+   "pattern": "Same spelling in both languages"
   },
   {
-   "word": "das Sieb",
-   "english": "sieve",
-   "meaning": "sieve",
-   "example": "Gieß die Nudeln durch das Sieb.",
-   "translation": "Pour the pasta through the sieve.",
-   "pattern": "v → b"
+   "word": "warm",
+   "english": "warm",
+   "meaning": "warm",
+   "example": "Heute ist es schön warm.",
+   "translation": "It's nicely warm today.",
+   "pattern": "Same spelling in both languages"
   },
   {
-   "word": "schieben",
-   "english": "shove",
-   "meaning": "push",
-   "example": "Wir schieben das Auto an.",
-   "translation": "We push-start the car.",
-   "pattern": "v → b"
+   "word": "der Park",
+   "english": "park",
+   "meaning": "park",
+   "example": "Wir gehen im Park spazieren.",
+   "translation": "We go for a walk in the park.",
+   "pattern": "Same spelling in both languages"
   },
   {
-   "word": "sterben",
-   "english": "starve",
-   "meaning": "die",
-   "example": "Die Pflanzen sterben ohne Wasser.",
-   "translation": "The plants die without water.",
-   "pattern": "v → b"
+   "word": "der Bus",
+   "english": "bus",
+   "meaning": "bus",
+   "example": "Der Bus hat Verspätung.",
+   "translation": "The bus is late.",
+   "pattern": "Same spelling in both languages"
   },
   {
-   "word": "das Grab",
-   "english": "grave",
-   "meaning": "grave",
-   "example": "Wir besuchen das Grab der Oma.",
-   "translation": "We visit grandma's grave.",
-   "pattern": "v → b"
+   "word": "das Taxi",
+   "english": "taxi",
+   "meaning": "taxi",
+   "example": "Wir nehmen ein Taxi zum Flughafen.",
+   "translation": "We'll take a taxi to the airport.",
+   "pattern": "Same spelling in both languages"
   }
  ],
  "batches": [
@@ -2375,6 +2375,52 @@
     [
      "grave",
      "das Grab"
+    ]
+   ]
+  },
+  {
+   "id": 43,
+   "pattern": "v → b + Same spelling in both languages",
+   "words": [
+    [
+     "silver",
+     "das Silber"
+    ],
+    [
+     "hotel",
+     "das Hotel"
+    ],
+    [
+     "problem",
+     "das Problem"
+    ],
+    [
+     "name",
+     "der Name"
+    ],
+    [
+     "hand",
+     "die Hand"
+    ],
+    [
+     "arm",
+     "der Arm"
+    ],
+    [
+     "warm",
+     "warm"
+    ],
+    [
+     "park",
+     "der Park"
+    ],
+    [
+     "bus",
+     "der Bus"
+    ],
+    [
+     "taxi",
+     "das Taxi"
     ]
    ]
   }
