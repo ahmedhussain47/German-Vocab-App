@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 5,
+ "today": 6,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "folglich",
+   "meaning": "consequently / therefore",
+   "example": "Die Preise steigen, folglich sparen die Verbraucher mehr.",
+   "translation": "Prices are rising; therefore, consumers are saving more.",
+   "hint": "",
+   "date": "2026-12-24",
+   "time": "10:37",
+   "exam": false
+  },
   {
    "word": "vermutlich",
    "meaning": "probably / presumably",
@@ -392,16 +402,6 @@
    "example": "Mein Cousin macht eine Ausbildung in einem Kfz-Betrieb.",
    "translation": "My cousin is doing an apprenticeship at a car repair business.",
    "hint": "Pl. die Kfz-Betriebe",
-   "date": "2026-12-22",
-   "time": "09:37",
-   "exam": true
-  },
-  {
-   "word": "die Fleischerei",
-   "meaning": "butcher's shop",
-   "example": "In der Fleischerei an der Ecke gibt es sehr gute Wurst.",
-   "translation": "The butcher's shop on the corner has very good sausage.",
-   "hint": "Pl. die Fleischereien",
    "date": "2026-12-22",
    "time": "09:37",
    "exam": true
