@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 16,
+ "today": 17,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "vorübergehend",
+   "meaning": "temporarily / for the time being",
+   "example": "Die Brücke ist vorübergehend für den Verkehr gesperrt.",
+   "translation": "The bridge is temporarily closed to traffic.",
+   "hint": "",
+   "date": "2026-12-24",
+   "time": "16:12",
+   "exam": false
+  },
   {
    "word": "dringend",
    "meaning": "urgent / pressing",
@@ -395,98 +405,88 @@
    "date": "2026-12-22",
    "time": "11:07",
    "exam": true
-  },
-  {
-   "word": "trösten",
-   "meaning": "to comfort / to console",
-   "example": "Sie tröstete ihren Freund nach der schlechten Nachricht.",
-   "translation": "She comforted her friend after the bad news.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-22",
-   "time": "10:54",
-   "exam": true
   }
  ],
  "patterns": [
   {
-   "word": "der Zahn",
-   "english": "tooth",
-   "meaning": "tooth",
-   "example": "Mein Zahn tut weh.",
-   "translation": "My tooth hurts.",
+   "word": "das",
+   "english": "that",
+   "meaning": "that",
+   "example": "Das ist mein Auto.",
+   "translation": "That is my car.",
    "pattern": "t → z / s"
   },
   {
-   "word": "das Herz",
-   "english": "heart",
-   "meaning": "heart",
-   "example": "Sie hat ein großes Herz.",
-   "translation": "She has a big heart.",
+   "word": "was",
+   "english": "what",
+   "meaning": "what",
+   "example": "Was machst du am Wochenende?",
+   "translation": "What are you doing at the weekend?",
    "pattern": "t → z / s"
   },
   {
-   "word": "das Salz",
-   "english": "salt",
-   "meaning": "salt",
-   "example": "Die Suppe braucht mehr Salz.",
-   "translation": "The soup needs more salt.",
+   "word": "aus",
+   "english": "out",
+   "meaning": "out",
+   "example": "Er geht aus dem Haus.",
+   "translation": "He goes out of the house.",
    "pattern": "t → z / s"
   },
   {
-   "word": "die Katze",
-   "english": "cat",
-   "meaning": "cat",
-   "example": "Unsere Katze schläft den ganzen Tag.",
-   "translation": "Our cat sleeps all day.",
-   "pattern": "t → z / s"
+   "word": "der Tag",
+   "english": "day",
+   "meaning": "day",
+   "example": "Einen schönen Tag noch!",
+   "translation": "Have a nice day!",
+   "pattern": "d → t"
   },
   {
-   "word": "besser",
-   "english": "better",
-   "meaning": "better",
-   "example": "Heute geht es mir besser.",
-   "translation": "I am feeling better today.",
-   "pattern": "t → z / s"
+   "word": "trinken",
+   "english": "drink",
+   "meaning": "drink",
+   "example": "Ich trinke morgens Tee.",
+   "translation": "I drink tea in the morning.",
+   "pattern": "d → t"
   },
   {
-   "word": "essen",
-   "english": "eat",
-   "meaning": "eat",
-   "example": "Was essen wir heute Abend?",
-   "translation": "What are we eating tonight?",
-   "pattern": "t → z / s"
+   "word": "das Bett",
+   "english": "bed",
+   "meaning": "bed",
+   "example": "Ich gehe früh ins Bett.",
+   "translation": "I go to bed early.",
+   "pattern": "d → t"
   },
   {
-   "word": "die Straße",
-   "english": "street",
-   "meaning": "street",
-   "example": "Wir wohnen in einer ruhigen Straße.",
-   "translation": "We live on a quiet street.",
-   "pattern": "t → z / s"
+   "word": "die Tür",
+   "english": "door",
+   "meaning": "door",
+   "example": "Die Tür ist offen.",
+   "translation": "The door is open.",
+   "pattern": "d → t"
   },
   {
-   "word": "sitzen",
-   "english": "sit",
-   "meaning": "sit",
-   "example": "Wir sitzen im Garten.",
-   "translation": "We are sitting in the garden.",
-   "pattern": "t → z / s"
+   "word": "träumen",
+   "english": "dream",
+   "meaning": "dream",
+   "example": "Ich träume von einem Haus am Meer.",
+   "translation": "I dream of a house by the sea.",
+   "pattern": "d → t"
   },
   {
-   "word": "das Netz",
-   "english": "net",
-   "meaning": "net",
-   "example": "Im Zug habe ich kein Netz.",
-   "translation": "I have no network on the train.",
-   "pattern": "t → z / s"
+   "word": "tot",
+   "english": "dead",
+   "meaning": "dead",
+   "example": "Die Pflanze ist leider tot.",
+   "translation": "Sadly the plant is dead.",
+   "pattern": "d → t"
   },
   {
-   "word": "lassen",
-   "english": "let",
-   "meaning": "let",
-   "example": "Lass mich in Ruhe!",
-   "translation": "Leave me alone!",
-   "pattern": "t → z / s"
+   "word": "die Tochter",
+   "english": "daughter",
+   "meaning": "daughter",
+   "example": "Meine Tochter geht in die Schule.",
+   "translation": "My daughter goes to school.",
+   "pattern": "d → t"
   }
  ],
  "batches": [
@@ -2145,6 +2145,52 @@
     [
      "let",
      "lassen"
+    ]
+   ]
+  },
+  {
+   "id": 40,
+   "pattern": "t → z / s + d → t",
+   "words": [
+    [
+     "that",
+     "das"
+    ],
+    [
+     "what",
+     "was"
+    ],
+    [
+     "out",
+     "aus"
+    ],
+    [
+     "day",
+     "der Tag"
+    ],
+    [
+     "drink",
+     "trinken"
+    ],
+    [
+     "bed",
+     "das Bett"
+    ],
+    [
+     "door",
+     "die Tür"
+    ],
+    [
+     "dream",
+     "träumen"
+    ],
+    [
+     "dead",
+     "tot"
+    ],
+    [
+     "daughter",
+     "die Tochter"
     ]
    ]
   }
