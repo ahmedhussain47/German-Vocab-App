@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "rot",
-   "english": "red",
-   "meaning": "red",
-   "example": "Die Ampel ist rot.",
-   "translation": "The traffic light is red.",
-   "pattern": "d → t"
-  },
-  {
-   "word": "der Gott",
-   "english": "God",
-   "meaning": "God",
-   "example": "Gott sei Dank!",
-   "translation": "Thank God!",
-   "pattern": "d → t"
-  },
-  {
-   "word": "weit",
-   "english": "wide",
-   "meaning": "far",
-   "example": "Der Weg ist sehr weit.",
-   "translation": "The way is very far.",
-   "pattern": "d → t"
-  },
-  {
-   "word": "reiten",
-   "english": "ride",
-   "meaning": "ride (a horse)",
-   "example": "Meine Schwester reitet gern.",
-   "translation": "My sister likes riding.",
-   "pattern": "d → t"
-  },
-  {
-   "word": "unter",
-   "english": "under",
-   "meaning": "under",
-   "example": "Die Katze liegt unter dem Tisch.",
-   "translation": "The cat is lying under the table.",
-   "pattern": "d → t"
-  },
-  {
-   "word": "der Teig",
-   "english": "dough",
-   "meaning": "dough",
-   "example": "Der Teig muss eine Stunde ruhen.",
-   "translation": "The dough has to rest for an hour.",
-   "pattern": "d → t"
-  },
-  {
-   "word": "die Nacht",
-   "english": "night",
-   "meaning": "night",
-   "example": "Gute Nacht und schlaf gut!",
-   "translation": "Good night and sleep well!",
+   "word": "recht",
+   "english": "right",
+   "meaning": "right (correct)",
+   "example": "Du hast recht.",
+   "translation": "You are right.",
    "pattern": "-gh(t) → -ch(t)"
   },
   {
-   "word": "das Licht",
-   "english": "light",
-   "meaning": "light",
-   "example": "Mach bitte das Licht aus.",
-   "translation": "Please turn off the light.",
+   "word": "hoch",
+   "english": "high",
+   "meaning": "high",
+   "example": "Der Berg ist sehr hoch.",
+   "translation": "The mountain is very high.",
    "pattern": "-gh(t) → -ch(t)"
   },
   {
-   "word": "lachen",
-   "english": "laugh",
-   "meaning": "laugh",
-   "example": "Wir haben viel gelacht.",
-   "translation": "We laughed a lot.",
+   "word": "gebracht",
+   "english": "brought",
+   "meaning": "brought",
+   "example": "Er hat Blumen gebracht.",
+   "translation": "He brought flowers.",
    "pattern": "-gh(t) → -ch(t)"
   },
   {
-   "word": "acht",
-   "english": "eight",
-   "meaning": "eight",
-   "example": "Der Unterricht beginnt um acht.",
-   "translation": "The lesson starts at eight.",
+   "word": "gedacht",
+   "english": "thought",
+   "meaning": "thought",
+   "example": "Das habe ich mir gedacht.",
+   "translation": "That's what I thought.",
    "pattern": "-gh(t) → -ch(t)"
+  },
+  {
+   "word": "die Macht",
+   "english": "might",
+   "meaning": "power",
+   "example": "Geld bedeutet oft Macht.",
+   "translation": "Money often means power.",
+   "pattern": "-gh(t) → -ch(t)"
+  },
+  {
+   "word": "das Gewicht",
+   "english": "weight",
+   "meaning": "weight",
+   "example": "Mein Gewicht ist stabil.",
+   "translation": "My weight is stable.",
+   "pattern": "-gh(t) → -ch(t)"
+  },
+  {
+   "word": "die Sicht",
+   "english": "sight",
+   "meaning": "view",
+   "example": "Heute ist die Sicht sehr gut.",
+   "translation": "The view is very good today.",
+   "pattern": "-gh(t) → -ch(t)"
+  },
+  {
+   "word": "die Furcht",
+   "english": "fright",
+   "meaning": "fear",
+   "example": "Er hat keine Furcht.",
+   "translation": "He has no fear.",
+   "pattern": "-gh(t) → -ch(t)"
+  },
+  {
+   "word": "schlachten",
+   "english": "slaughter",
+   "meaning": "slaughter",
+   "example": "Der Bauer schlachtet ein Schwein.",
+   "translation": "The farmer slaughters a pig.",
+   "pattern": "-gh(t) → -ch(t)"
+  },
+  {
+   "word": "haben",
+   "english": "have",
+   "meaning": "have",
+   "example": "Wir haben einen Hund.",
+   "translation": "We have a dog.",
+   "pattern": "v → b"
   }
  ],
  "batches": [
@@ -2283,6 +2283,52 @@
     [
      "eight",
      "acht"
+    ]
+   ]
+  },
+  {
+   "id": 42,
+   "pattern": "-gh(t) → -ch(t) + v → b",
+   "words": [
+    [
+     "right",
+     "recht"
+    ],
+    [
+     "high",
+     "hoch"
+    ],
+    [
+     "brought",
+     "gebracht"
+    ],
+    [
+     "thought",
+     "gedacht"
+    ],
+    [
+     "might",
+     "die Macht"
+    ],
+    [
+     "weight",
+     "das Gewicht"
+    ],
+    [
+     "sight",
+     "die Sicht"
+    ],
+    [
+     "fright",
+     "die Furcht"
+    ],
+    [
+     "slaughter",
+     "schlachten"
+    ],
+    [
+     "have",
+     "haben"
     ]
    ]
   }
