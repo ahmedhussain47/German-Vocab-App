@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 2,
+ "today": 3,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "ablehnen",
+   "meaning": "reject / turn down",
+   "example": "Der Rat hat den Vorschlag abgelehnt.",
+   "translation": "The council rejected the proposal.",
+   "hint": "",
+   "date": "2026-12-24",
+   "time": "09:07",
+   "exam": false
+  },
   {
    "word": "die Perspektive",
    "meaning": "perspective / point of view",
@@ -395,98 +405,88 @@
    "date": "2026-12-22",
    "time": "09:23",
    "exam": true
-  },
-  {
-   "word": "Zöpfchen flechten",
-   "meaning": "to braid little plaits",
-   "example": "Die Mutter flicht ihrer Tochter jeden Morgen zwei Zöpfchen.",
-   "translation": "The mother braids two little plaits for her daughter every morning.",
-   "hint": "",
-   "date": "2026-12-22",
-   "time": "09:07",
-   "exam": true
   }
  ],
  "patterns": [
   {
-   "word": "attraktiv",
-   "english": "attractive",
-   "meaning": "attractive",
-   "example": "Das Angebot ist sehr attraktiv.",
-   "translation": "The offer is very attractive.",
+   "word": "interaktiv",
+   "english": "interactive",
+   "meaning": "interactive",
+   "example": "Der Unterricht ist sehr interaktiv.",
+   "translation": "The lessons are very interactive.",
    "pattern": "-ive → -iv"
   },
   {
-   "word": "effektiv",
-   "english": "effective",
-   "meaning": "effective",
-   "example": "Die Methode ist sehr effektiv.",
-   "translation": "The method is very effective.",
+   "word": "alternativ",
+   "english": "alternative",
+   "meaning": "alternative",
+   "example": "Gibt es einen alternativen Weg?",
+   "translation": "Is there an alternative route?",
    "pattern": "-ive → -iv"
   },
   {
-   "word": "intensiv",
-   "english": "intensive",
-   "meaning": "intensive",
-   "example": "Ich mache einen intensiven Deutschkurs.",
-   "translation": "I am doing an intensive German course.",
+   "word": "defensiv",
+   "english": "defensive",
+   "meaning": "defensive",
+   "example": "Die Mannschaft spielt sehr defensiv.",
+   "translation": "The team plays very defensively.",
    "pattern": "-ive → -iv"
   },
   {
-   "word": "exklusiv",
-   "english": "exclusive",
-   "meaning": "exclusive",
-   "example": "Das Hotel ist sehr exklusiv.",
-   "translation": "The hotel is very exclusive.",
-   "pattern": "-ive → -iv"
+   "word": "nervös",
+   "english": "nervous",
+   "meaning": "nervous",
+   "example": "Vor der Prüfung bin ich nervös.",
+   "translation": "I am nervous before the exam.",
+   "pattern": "-ous → -ös"
   },
   {
-   "word": "massiv",
-   "english": "massive",
-   "meaning": "massive",
-   "example": "Es gibt massive Probleme.",
-   "translation": "There are massive problems.",
-   "pattern": "-ive → -iv"
+   "word": "religiös",
+   "english": "religious",
+   "meaning": "religious",
+   "example": "Meine Großeltern sind sehr religiös.",
+   "translation": "My grandparents are very religious.",
+   "pattern": "-ous → -ös"
   },
   {
-   "word": "naiv",
-   "english": "naive",
-   "meaning": "naive",
-   "example": "Sei nicht so naiv!",
-   "translation": "Don't be so naive!",
-   "pattern": "-ive → -iv"
+   "word": "intelligent",
+   "english": "intelligent",
+   "meaning": "intelligent",
+   "example": "Delfine sind sehr intelligent.",
+   "translation": "Dolphins are very intelligent.",
+   "pattern": "-ent / -ant → -ent / -ant"
   },
   {
-   "word": "objektiv",
-   "english": "objective",
-   "meaning": "objective",
-   "example": "Bleib bitte objektiv.",
-   "translation": "Please stay objective.",
-   "pattern": "-ive → -iv"
+   "word": "elegant",
+   "english": "elegant",
+   "meaning": "elegant",
+   "example": "Sie trägt ein elegantes Kleid.",
+   "translation": "She is wearing an elegant dress.",
+   "pattern": "-ent / -ant → -ent / -ant"
   },
   {
-   "word": "subjektiv",
-   "english": "subjective",
-   "meaning": "subjective",
-   "example": "Das ist nur meine subjektive Meinung.",
-   "translation": "That is just my subjective opinion.",
-   "pattern": "-ive → -iv"
+   "word": "arrogant",
+   "english": "arrogant",
+   "meaning": "arrogant",
+   "example": "Der neue Kollege ist etwas arrogant.",
+   "translation": "The new colleague is a bit arrogant.",
+   "pattern": "-ent / -ant → -ent / -ant"
   },
   {
-   "word": "aggressiv",
-   "english": "aggressive",
-   "meaning": "aggressive",
-   "example": "Der Hund ist nicht aggressiv.",
-   "translation": "The dog is not aggressive.",
-   "pattern": "-ive → -iv"
+   "word": "transparent",
+   "english": "transparent",
+   "meaning": "transparent",
+   "example": "Die Preise sind transparent.",
+   "translation": "The prices are transparent.",
+   "pattern": "-ent / -ant → -ent / -ant"
   },
   {
-   "word": "relativ",
-   "english": "relative",
-   "meaning": "relative",
-   "example": "Der Test war relativ einfach.",
-   "translation": "The test was relatively easy.",
-   "pattern": "-ive → -iv"
+   "word": "kompetent",
+   "english": "competent",
+   "meaning": "competent",
+   "example": "Die Ärztin ist sehr kompetent.",
+   "translation": "The doctor is very competent.",
+   "pattern": "-ent / -ant → -ent / -ant"
   }
  ],
  "batches": [
@@ -1823,6 +1823,52 @@
     [
      "relative",
      "relativ"
+    ]
+   ]
+  },
+  {
+   "id": 34,
+   "pattern": "-ive → -iv + -ous → -ös + -ent / -ant → -ent / -ant",
+   "words": [
+    [
+     "interactive",
+     "interaktiv"
+    ],
+    [
+     "alternative",
+     "alternativ"
+    ],
+    [
+     "defensive",
+     "defensiv"
+    ],
+    [
+     "nervous",
+     "nervös"
+    ],
+    [
+     "religious",
+     "religiös"
+    ],
+    [
+     "intelligent",
+     "intelligent"
+    ],
+    [
+     "elegant",
+     "elegant"
+    ],
+    [
+     "arrogant",
+     "arrogant"
+    ],
+    [
+     "transparent",
+     "transparent"
+    ],
+    [
+     "competent",
+     "kompetent"
     ]
    ]
   }
