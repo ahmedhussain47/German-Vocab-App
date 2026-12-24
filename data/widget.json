@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 0,
+ "today": 1,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "Kritik üben an",
+   "meaning": "to criticize / to find fault with",
+   "example": "Viele üben Kritik an der neuen Regelung.",
+   "translation": "Many people are criticizing the new regulation.",
+   "hint": "an + Dativ",
+   "date": "2026-12-24",
+   "time": "08:09",
+   "exam": false
+  },
   {
    "word": "sich entscheiden für",
    "meaning": "to decide on / to opt for",
@@ -395,97 +405,87 @@
    "date": "2026-12-22",
    "time": "09:07",
    "exam": true
-  },
-  {
-   "word": "im Gegensatz zu",
-   "meaning": "in contrast to / unlike",
-   "example": "Im Gegensatz zu meinem Bruder stehe ich gern früh auf.",
-   "translation": "Unlike my brother, I like getting up early.",
-   "hint": "zu + Dativ",
-   "date": "2026-12-22",
-   "time": "08:52",
-   "exam": true
   }
  ],
  "patterns": [
   {
-   "word": "erreichbar",
-   "english": "reachable",
-   "meaning": "reachable",
-   "example": "Ich bin ab acht Uhr erreichbar.",
-   "translation": "I am reachable from eight o'clock.",
-   "pattern": "-able → -abel / -bar"
-  },
-  {
-   "word": "machbar",
-   "english": "doable",
-   "meaning": "doable",
-   "example": "Das Projekt ist machbar.",
-   "translation": "The project is doable.",
-   "pattern": "-able → -abel / -bar"
-  },
-  {
-   "word": "flexibel",
-   "english": "flexible",
-   "meaning": "flexible",
-   "example": "Meine Arbeitszeit ist flexibel.",
-   "translation": "My working time is flexible.",
-   "pattern": "-ible → -ibel"
-  },
-  {
-   "word": "kompatibel",
-   "english": "compatible",
-   "meaning": "compatible",
-   "example": "Das Kabel ist nicht kompatibel.",
-   "translation": "The cable is not compatible.",
-   "pattern": "-ible → -ibel"
-  },
-  {
-   "word": "plausibel",
-   "english": "plausible",
-   "meaning": "plausible",
-   "example": "Die Erklärung klingt plausibel.",
-   "translation": "The explanation sounds plausible.",
-   "pattern": "-ible → -ibel"
-  },
-  {
-   "word": "aktiv",
-   "english": "active",
-   "meaning": "active",
-   "example": "Mein Opa ist noch sehr aktiv.",
-   "translation": "My grandpa is still very active.",
+   "word": "attraktiv",
+   "english": "attractive",
+   "meaning": "attractive",
+   "example": "Das Angebot ist sehr attraktiv.",
+   "translation": "The offer is very attractive.",
    "pattern": "-ive → -iv"
   },
   {
-   "word": "produktiv",
-   "english": "productive",
-   "meaning": "productive",
-   "example": "Heute war ein produktiver Tag.",
-   "translation": "Today was a productive day.",
+   "word": "effektiv",
+   "english": "effective",
+   "meaning": "effective",
+   "example": "Die Methode ist sehr effektiv.",
+   "translation": "The method is very effective.",
    "pattern": "-ive → -iv"
   },
   {
-   "word": "kreativ",
-   "english": "creative",
-   "meaning": "creative",
-   "example": "Unsere Tochter ist sehr kreativ.",
-   "translation": "Our daughter is very creative.",
+   "word": "intensiv",
+   "english": "intensive",
+   "meaning": "intensive",
+   "example": "Ich mache einen intensiven Deutschkurs.",
+   "translation": "I am doing an intensive German course.",
    "pattern": "-ive → -iv"
   },
   {
-   "word": "positiv",
-   "english": "positive",
-   "meaning": "positive",
-   "example": "Der Test ist positiv.",
-   "translation": "The test is positive.",
+   "word": "exklusiv",
+   "english": "exclusive",
+   "meaning": "exclusive",
+   "example": "Das Hotel ist sehr exklusiv.",
+   "translation": "The hotel is very exclusive.",
    "pattern": "-ive → -iv"
   },
   {
-   "word": "negativ",
-   "english": "negative",
-   "meaning": "negative",
-   "example": "Denk nicht so negativ!",
-   "translation": "Don't think so negatively!",
+   "word": "massiv",
+   "english": "massive",
+   "meaning": "massive",
+   "example": "Es gibt massive Probleme.",
+   "translation": "There are massive problems.",
+   "pattern": "-ive → -iv"
+  },
+  {
+   "word": "naiv",
+   "english": "naive",
+   "meaning": "naive",
+   "example": "Sei nicht so naiv!",
+   "translation": "Don't be so naive!",
+   "pattern": "-ive → -iv"
+  },
+  {
+   "word": "objektiv",
+   "english": "objective",
+   "meaning": "objective",
+   "example": "Bleib bitte objektiv.",
+   "translation": "Please stay objective.",
+   "pattern": "-ive → -iv"
+  },
+  {
+   "word": "subjektiv",
+   "english": "subjective",
+   "meaning": "subjective",
+   "example": "Das ist nur meine subjektive Meinung.",
+   "translation": "That is just my subjective opinion.",
+   "pattern": "-ive → -iv"
+  },
+  {
+   "word": "aggressiv",
+   "english": "aggressive",
+   "meaning": "aggressive",
+   "example": "Der Hund ist nicht aggressiv.",
+   "translation": "The dog is not aggressive.",
+   "pattern": "-ive → -iv"
+  },
+  {
+   "word": "relativ",
+   "english": "relative",
+   "meaning": "relative",
+   "example": "Der Test war relativ einfach.",
+   "translation": "The test was relatively easy.",
    "pattern": "-ive → -iv"
   }
  ],
@@ -1777,6 +1777,52 @@
     [
      "negative",
      "negativ"
+    ]
+   ]
+  },
+  {
+   "id": 34,
+   "pattern": "-ive → -iv",
+   "words": [
+    [
+     "attractive",
+     "attraktiv"
+    ],
+    [
+     "effective",
+     "effektiv"
+    ],
+    [
+     "intensive",
+     "intensiv"
+    ],
+    [
+     "exclusive",
+     "exklusiv"
+    ],
+    [
+     "massive",
+     "massiv"
+    ],
+    [
+     "naive",
+     "naiv"
+    ],
+    [
+     "objective",
+     "objektiv"
+    ],
+    [
+     "subjective",
+     "subjektiv"
+    ],
+    [
+     "aggressive",
+     "aggressiv"
+    ],
+    [
+     "relative",
+     "relativ"
     ]
    ]
   }
