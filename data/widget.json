@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "recht",
-   "english": "right",
-   "meaning": "right (correct)",
-   "example": "Du hast recht.",
-   "translation": "You are right.",
-   "pattern": "-gh(t) → -ch(t)"
+   "word": "geben",
+   "english": "give",
+   "meaning": "give",
+   "example": "Kannst du mir das Salz geben?",
+   "translation": "Can you give me the salt?",
+   "pattern": "v → b"
   },
   {
-   "word": "hoch",
-   "english": "high",
-   "meaning": "high",
-   "example": "Der Berg ist sehr hoch.",
-   "translation": "The mountain is very high.",
-   "pattern": "-gh(t) → -ch(t)"
+   "word": "sieben",
+   "english": "seven",
+   "meaning": "seven",
+   "example": "Ich stehe um sieben auf.",
+   "translation": "I get up at seven.",
+   "pattern": "v → b"
   },
   {
-   "word": "gebracht",
-   "english": "brought",
-   "meaning": "brought",
-   "example": "Er hat Blumen gebracht.",
-   "translation": "He brought flowers.",
-   "pattern": "-gh(t) → -ch(t)"
+   "word": "leben",
+   "english": "live",
+   "meaning": "live",
+   "example": "Wir leben seit zwei Jahren hier.",
+   "translation": "We have been living here for two years.",
+   "pattern": "v → b"
   },
   {
-   "word": "gedacht",
-   "english": "thought",
-   "meaning": "thought",
-   "example": "Das habe ich mir gedacht.",
-   "translation": "That's what I thought.",
-   "pattern": "-gh(t) → -ch(t)"
+   "word": "lieben",
+   "english": "love",
+   "meaning": "love",
+   "example": "Ich liebe meine Familie.",
+   "translation": "I love my family.",
+   "pattern": "v → b"
   },
   {
-   "word": "die Macht",
-   "english": "might",
-   "meaning": "power",
-   "example": "Geld bedeutet oft Macht.",
-   "translation": "Money often means power.",
-   "pattern": "-gh(t) → -ch(t)"
+   "word": "über",
+   "english": "over",
+   "meaning": "over",
+   "example": "Das Flugzeug fliegt über die Stadt.",
+   "translation": "The plane flies over the city.",
+   "pattern": "v → b"
   },
   {
-   "word": "das Gewicht",
-   "english": "weight",
-   "meaning": "weight",
-   "example": "Mein Gewicht ist stabil.",
-   "translation": "My weight is stable.",
-   "pattern": "-gh(t) → -ch(t)"
+   "word": "eben",
+   "english": "even",
+   "meaning": "flat, just",
+   "example": "Der Weg ist ganz eben.",
+   "translation": "The path is completely even.",
+   "pattern": "v → b"
   },
   {
-   "word": "die Sicht",
-   "english": "sight",
-   "meaning": "view",
-   "example": "Heute ist die Sicht sehr gut.",
-   "translation": "The view is very good today.",
-   "pattern": "-gh(t) → -ch(t)"
+   "word": "das Sieb",
+   "english": "sieve",
+   "meaning": "sieve",
+   "example": "Gieß die Nudeln durch das Sieb.",
+   "translation": "Pour the pasta through the sieve.",
+   "pattern": "v → b"
   },
   {
-   "word": "die Furcht",
-   "english": "fright",
-   "meaning": "fear",
-   "example": "Er hat keine Furcht.",
-   "translation": "He has no fear.",
-   "pattern": "-gh(t) → -ch(t)"
+   "word": "schieben",
+   "english": "shove",
+   "meaning": "push",
+   "example": "Wir schieben das Auto an.",
+   "translation": "We push-start the car.",
+   "pattern": "v → b"
   },
   {
-   "word": "schlachten",
-   "english": "slaughter",
-   "meaning": "slaughter",
-   "example": "Der Bauer schlachtet ein Schwein.",
-   "translation": "The farmer slaughters a pig.",
-   "pattern": "-gh(t) → -ch(t)"
+   "word": "sterben",
+   "english": "starve",
+   "meaning": "die",
+   "example": "Die Pflanzen sterben ohne Wasser.",
+   "translation": "The plants die without water.",
+   "pattern": "v → b"
   },
   {
-   "word": "haben",
-   "english": "have",
-   "meaning": "have",
-   "example": "Wir haben einen Hund.",
-   "translation": "We have a dog.",
+   "word": "das Grab",
+   "english": "grave",
+   "meaning": "grave",
+   "example": "Wir besuchen das Grab der Oma.",
+   "translation": "We visit grandma's grave.",
    "pattern": "v → b"
   }
  ],
@@ -2329,6 +2329,52 @@
     [
      "have",
      "haben"
+    ]
+   ]
+  },
+  {
+   "id": 43,
+   "pattern": "v → b",
+   "words": [
+    [
+     "give",
+     "geben"
+    ],
+    [
+     "seven",
+     "sieben"
+    ],
+    [
+     "live",
+     "leben"
+    ],
+    [
+     "love",
+     "lieben"
+    ],
+    [
+     "over",
+     "über"
+    ],
+    [
+     "even",
+     "eben"
+    ],
+    [
+     "sieve",
+     "das Sieb"
+    ],
+    [
+     "shove",
+     "schieben"
+    ],
+    [
+     "starve",
+     "sterben"
+    ],
+    [
+     "grave",
+     "das Grab"
     ]
    ]
   }
