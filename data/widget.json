@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 18,
+ "today": 19,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "sich verlassen auf",
+   "meaning": "to rely on / to depend on",
+   "example": "Wir verlassen uns auf Ihre Unterstützung beim Projekt.",
+   "translation": "We are relying on your support with the project.",
+   "hint": "auf + Akkusativ",
+   "date": "2026-12-24",
+   "time": "17:42",
+   "exam": false
+  },
   {
    "word": "somit",
    "meaning": "therefore / thus / consequently",
@@ -394,16 +404,6 @@
    "hint": "+ Akkusativ",
    "date": "2026-12-22",
    "time": "11:22",
-   "exam": true
-  },
-  {
-   "word": "vergrößern",
-   "meaning": "to enlarge / to increase",
-   "example": "Können Sie das Foto für mich vergrößern?",
-   "translation": "Can you enlarge the photo for me?",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-22",
-   "time": "11:07",
    "exam": true
   }
  ],
