@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 1,
+ "today": 2,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Perspektive",
+   "meaning": "perspective / point of view",
+   "example": "Aus wirtschaftlicher Perspektive ist das Projekt nicht sinnvoll.",
+   "translation": "From an economic perspective, the project is not sensible.",
+   "hint": "Pl. die Perspektiven",
+   "date": "2026-12-24",
+   "time": "08:37",
+   "exam": false
+  },
   {
    "word": "Kritik üben an",
    "meaning": "to criticize / to find fault with",
@@ -392,16 +402,6 @@
    "example": "Die Mutter flicht ihrer Tochter jeden Morgen zwei Zöpfchen.",
    "translation": "The mother braids two little plaits for her daughter every morning.",
    "hint": "",
-   "date": "2026-12-22",
-   "time": "09:07",
-   "exam": true
-  },
-  {
-   "word": "aufgrund",
-   "meaning": "due to / because of",
-   "example": "Aufgrund des Streiks fallen heute viele Züge aus.",
-   "translation": "Due to the strike, many trains are cancelled today.",
-   "hint": "+ Genitiv",
    "date": "2026-12-22",
    "time": "09:07",
    "exam": true
