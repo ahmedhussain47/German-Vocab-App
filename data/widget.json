@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 15,
+ "today": 16,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "dringend",
+   "meaning": "urgent / pressing",
+   "example": "Es besteht dringender Handlungsbedarf bei der Verkehrswende.",
+   "translation": "There is an urgent need for action regarding the transport transition.",
+   "hint": "",
+   "date": "2026-12-24",
+   "time": "15:37",
+   "exam": false
+  },
   {
    "word": "behaupten",
    "meaning": "to claim / to assert / to maintain",
@@ -391,16 +401,6 @@
    "meaning": "to comfort / to console",
    "example": "Sie tröstete ihren Freund nach der schlechten Nachricht.",
    "translation": "She comforted her friend after the bad news.",
-   "hint": "+ Akkusativ",
-   "date": "2026-12-22",
-   "time": "10:54",
-   "exam": true
-  },
-  {
-   "word": "ausdrücken",
-   "meaning": "to express",
-   "example": "Es fällt mir schwer, meine Gefühle auf Deutsch auszudrücken.",
-   "translation": "I find it hard to express my feelings in German.",
    "hint": "+ Akkusativ",
    "date": "2026-12-22",
    "time": "10:54",
