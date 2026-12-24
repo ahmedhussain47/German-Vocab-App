@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 14,
+ "today": 15,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "behaupten",
+   "meaning": "to claim / to assert / to maintain",
+   "example": "Er behauptet, dass das Projekt zu teuer ist.",
+   "translation": "He claims that the project is too expensive.",
+   "hint": "",
+   "date": "2026-12-24",
+   "time": "15:07",
+   "exam": false
+  },
   {
    "word": "die Folge",
    "meaning": "consequence / result / outcome",
@@ -395,97 +405,87 @@
    "date": "2026-12-22",
    "time": "10:54",
    "exam": true
-  },
-  {
-   "word": "samt",
-   "meaning": "together with / including",
-   "example": "Er kam samt seiner ganzen Familie zur Feier.",
-   "translation": "He came to the party together with his whole family.",
-   "hint": "+ Dativ",
-   "date": "2026-12-22",
-   "time": "10:37",
-   "exam": true
   }
  ],
  "patterns": [
   {
-   "word": "greifen",
-   "english": "grip",
-   "meaning": "grip",
-   "example": "Er greift nach der Tasse.",
-   "translation": "He grips the cup.",
-   "pattern": "p → f / pf"
-  },
-  {
-   "word": "reif",
-   "english": "ripe",
-   "meaning": "ripe",
-   "example": "Die Bananen sind noch nicht reif.",
-   "translation": "The bananas aren't ripe yet.",
-   "pattern": "p → f / pf"
-  },
-  {
-   "word": "das Kupfer",
-   "english": "copper",
-   "meaning": "copper",
-   "example": "Das Kabel ist aus Kupfer.",
-   "translation": "The cable is made of copper.",
-   "pattern": "p → f / pf"
-  },
-  {
-   "word": "die Waffe",
-   "english": "weapon",
-   "meaning": "weapon",
-   "example": "Die Polizei fand eine Waffe.",
-   "translation": "The police found a weapon.",
-   "pattern": "p → f / pf"
-  },
-  {
-   "word": "zehn",
-   "english": "ten",
-   "meaning": "ten",
-   "example": "Der Zug kommt in zehn Minuten.",
-   "translation": "The train is coming in ten minutes.",
+   "word": "der Zahn",
+   "english": "tooth",
+   "meaning": "tooth",
+   "example": "Mein Zahn tut weh.",
+   "translation": "My tooth hurts.",
    "pattern": "t → z / s"
   },
   {
-   "word": "zwei",
-   "english": "two",
-   "meaning": "two",
-   "example": "Ich hätte gern zwei Kaffee.",
-   "translation": "I'd like two coffees.",
+   "word": "das Herz",
+   "english": "heart",
+   "meaning": "heart",
+   "example": "Sie hat ein großes Herz.",
+   "translation": "She has a big heart.",
    "pattern": "t → z / s"
   },
   {
-   "word": "das Wasser",
-   "english": "water",
-   "meaning": "water",
-   "example": "Ein Glas Wasser, bitte.",
-   "translation": "A glass of water, please.",
+   "word": "das Salz",
+   "english": "salt",
+   "meaning": "salt",
+   "example": "Die Suppe braucht mehr Salz.",
+   "translation": "The soup needs more salt.",
    "pattern": "t → z / s"
   },
   {
-   "word": "die Zeit",
-   "english": "time",
-   "meaning": "time",
-   "example": "Hast du heute Zeit?",
-   "translation": "Do you have time today?",
+   "word": "die Katze",
+   "english": "cat",
+   "meaning": "cat",
+   "example": "Unsere Katze schläft den ganzen Tag.",
+   "translation": "Our cat sleeps all day.",
    "pattern": "t → z / s"
   },
   {
-   "word": "die Zunge",
-   "english": "tongue",
-   "meaning": "tongue",
-   "example": "Ich habe mir auf die Zunge gebissen.",
-   "translation": "I bit my tongue.",
+   "word": "besser",
+   "english": "better",
+   "meaning": "better",
+   "example": "Heute geht es mir besser.",
+   "translation": "I am feeling better today.",
    "pattern": "t → z / s"
   },
   {
-   "word": "zu",
-   "english": "to",
-   "meaning": "to",
-   "example": "Ich gehe zu meiner Freundin.",
-   "translation": "I am going to my friend's.",
+   "word": "essen",
+   "english": "eat",
+   "meaning": "eat",
+   "example": "Was essen wir heute Abend?",
+   "translation": "What are we eating tonight?",
+   "pattern": "t → z / s"
+  },
+  {
+   "word": "die Straße",
+   "english": "street",
+   "meaning": "street",
+   "example": "Wir wohnen in einer ruhigen Straße.",
+   "translation": "We live on a quiet street.",
+   "pattern": "t → z / s"
+  },
+  {
+   "word": "sitzen",
+   "english": "sit",
+   "meaning": "sit",
+   "example": "Wir sitzen im Garten.",
+   "translation": "We are sitting in the garden.",
+   "pattern": "t → z / s"
+  },
+  {
+   "word": "das Netz",
+   "english": "net",
+   "meaning": "net",
+   "example": "Im Zug habe ich kein Netz.",
+   "translation": "I have no network on the train.",
+   "pattern": "t → z / s"
+  },
+  {
+   "word": "lassen",
+   "english": "let",
+   "meaning": "let",
+   "example": "Lass mich in Ruhe!",
+   "translation": "Leave me alone!",
    "pattern": "t → z / s"
   }
  ],
@@ -2099,6 +2099,52 @@
     [
      "to",
      "zu"
+    ]
+   ]
+  },
+  {
+   "id": 40,
+   "pattern": "t → z / s",
+   "words": [
+    [
+     "tooth",
+     "der Zahn"
+    ],
+    [
+     "heart",
+     "das Herz"
+    ],
+    [
+     "salt",
+     "das Salz"
+    ],
+    [
+     "cat",
+     "die Katze"
+    ],
+    [
+     "better",
+     "besser"
+    ],
+    [
+     "eat",
+     "essen"
+    ],
+    [
+     "street",
+     "die Straße"
+    ],
+    [
+     "sit",
+     "sitzen"
+    ],
+    [
+     "net",
+     "das Netz"
+    ],
+    [
+     "let",
+     "lassen"
     ]
    ]
   }
