@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "tanzen",
-   "english": "dance",
-   "meaning": "dance",
-   "example": "Wollen wir tanzen?",
-   "translation": "Shall we dance?",
+   "word": "rot",
+   "english": "red",
+   "meaning": "red",
+   "example": "Die Ampel ist rot.",
+   "translation": "The traffic light is red.",
    "pattern": "d → t"
   },
   {
-   "word": "teuer",
-   "english": "dear",
-   "meaning": "expensive (dear)",
-   "example": "Das Essen hier ist sehr teuer.",
-   "translation": "The food here is very expensive.",
+   "word": "der Gott",
+   "english": "God",
+   "meaning": "God",
+   "example": "Gott sei Dank!",
+   "translation": "Thank God!",
    "pattern": "d → t"
   },
   {
-   "word": "die Taube",
-   "english": "dove",
-   "meaning": "dove",
-   "example": "Auf dem Platz sind viele Tauben.",
-   "translation": "There are lots of doves on the square.",
+   "word": "weit",
+   "english": "wide",
+   "meaning": "far",
+   "example": "Der Weg ist sehr weit.",
+   "translation": "The way is very far.",
    "pattern": "d → t"
   },
   {
-   "word": "die Tat",
-   "english": "deed",
-   "meaning": "deed",
-   "example": "Das war eine gute Tat.",
-   "translation": "That was a good deed.",
+   "word": "reiten",
+   "english": "ride",
+   "meaning": "ride (a horse)",
+   "example": "Meine Schwester reitet gern.",
+   "translation": "My sister likes riding.",
    "pattern": "d → t"
   },
   {
-   "word": "der Tropfen",
-   "english": "drop",
-   "meaning": "drop",
-   "example": "Noch ein Tropfen Milch, bitte.",
-   "translation": "One more drop of milk, please.",
+   "word": "unter",
+   "english": "under",
+   "meaning": "under",
+   "example": "Die Katze liegt unter dem Tisch.",
+   "translation": "The cat is lying under the table.",
    "pattern": "d → t"
   },
   {
-   "word": "die Mitte",
-   "english": "middle",
-   "meaning": "middle",
-   "example": "Der Tisch steht in der Mitte.",
-   "translation": "The table is in the middle.",
+   "word": "der Teig",
+   "english": "dough",
+   "meaning": "dough",
+   "example": "Der Teig muss eine Stunde ruhen.",
+   "translation": "The dough has to rest for an hour.",
    "pattern": "d → t"
   },
   {
-   "word": "das Wort",
-   "english": "word",
-   "meaning": "word",
-   "example": "Wie heißt das Wort auf Deutsch?",
-   "translation": "What is the word in German?",
-   "pattern": "d → t"
+   "word": "die Nacht",
+   "english": "night",
+   "meaning": "night",
+   "example": "Gute Nacht und schlaf gut!",
+   "translation": "Good night and sleep well!",
+   "pattern": "-gh(t) → -ch(t)"
   },
   {
-   "word": "das Brot",
-   "english": "bread",
-   "meaning": "bread",
-   "example": "Wir kaufen frisches Brot.",
-   "translation": "We buy fresh bread.",
-   "pattern": "d → t"
+   "word": "das Licht",
+   "english": "light",
+   "meaning": "light",
+   "example": "Mach bitte das Licht aus.",
+   "translation": "Please turn off the light.",
+   "pattern": "-gh(t) → -ch(t)"
   },
   {
-   "word": "das Blut",
-   "english": "blood",
-   "meaning": "blood",
-   "example": "Er spendet Blut.",
-   "translation": "He donates blood.",
-   "pattern": "d → t"
+   "word": "lachen",
+   "english": "laugh",
+   "meaning": "laugh",
+   "example": "Wir haben viel gelacht.",
+   "translation": "We laughed a lot.",
+   "pattern": "-gh(t) → -ch(t)"
   },
   {
-   "word": "gut",
-   "english": "good",
-   "meaning": "good",
-   "example": "Das Essen ist gut.",
-   "translation": "The food is good.",
-   "pattern": "d → t"
+   "word": "acht",
+   "english": "eight",
+   "meaning": "eight",
+   "example": "Der Unterricht beginnt um acht.",
+   "translation": "The lesson starts at eight.",
+   "pattern": "-gh(t) → -ch(t)"
   }
  ],
  "batches": [
@@ -2237,6 +2237,52 @@
     [
      "good",
      "gut"
+    ]
+   ]
+  },
+  {
+   "id": 41,
+   "pattern": "d → t + -gh(t) → -ch(t)",
+   "words": [
+    [
+     "red",
+     "rot"
+    ],
+    [
+     "God",
+     "der Gott"
+    ],
+    [
+     "wide",
+     "weit"
+    ],
+    [
+     "ride",
+     "reiten"
+    ],
+    [
+     "under",
+     "unter"
+    ],
+    [
+     "dough",
+     "der Teig"
+    ],
+    [
+     "night",
+     "die Nacht"
+    ],
+    [
+     "light",
+     "das Licht"
+    ],
+    [
+     "laugh",
+     "lachen"
+    ],
+    [
+     "eight",
+     "acht"
     ]
    ]
   }
