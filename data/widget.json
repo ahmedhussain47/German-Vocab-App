@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 17,
+ "today": 18,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "somit",
+   "meaning": "therefore / thus / consequently",
+   "example": "Somit ist die neue Regelung sofort wirksam.",
+   "translation": "Therefore, the new regulation is effective immediately.",
+   "hint": "",
+   "date": "2026-12-24",
+   "time": "16:57",
+   "exam": false
+  },
   {
    "word": "vorübergehend",
    "meaning": "temporarily / for the time being",
@@ -392,16 +402,6 @@
    "example": "Können Sie das Foto für mich vergrößern?",
    "translation": "Can you enlarge the photo for me?",
    "hint": "+ Akkusativ",
-   "date": "2026-12-22",
-   "time": "11:07",
-   "exam": true
-  },
-  {
-   "word": "singen",
-   "meaning": "to sing",
-   "example": "Im Chor singen wir jeden Donnerstag deutsche Volkslieder.",
-   "translation": "In the choir we sing German folk songs every Thursday.",
-   "hint": "",
    "date": "2026-12-22",
    "time": "11:07",
    "exam": true
