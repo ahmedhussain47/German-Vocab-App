@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 8,
+ "today": 9,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "umleiten",
+   "meaning": "divert / reroute",
+   "example": "Die Polizei leitet den Verkehr wegen des Unfalls um.",
+   "translation": "The police are diverting traffic because of the accident.",
+   "hint": "",
+   "date": "2026-12-24",
+   "time": "12:07",
+   "exam": false
+  },
   {
    "word": "die Infrastruktur",
    "meaning": "infrastructure / basic facilities",
@@ -395,98 +405,88 @@
    "date": "2026-12-22",
    "time": "10:09",
    "exam": true
-  },
-  {
-   "word": "das Unternehmen",
-   "meaning": "company / business; undertaking",
-   "example": "Das Unternehmen hat im letzten Jahr 50 neue Mitarbeiter eingestellt.",
-   "translation": "The company hired 50 new employees last year.",
-   "hint": "Pl. die Unternehmen",
-   "date": "2026-12-22",
-   "time": "09:52",
-   "exam": true
   }
  ],
  "patterns": [
   {
-   "word": "dünn",
-   "english": "thin",
-   "meaning": "thin",
-   "example": "Die Wände sind sehr dünn.",
-   "translation": "The walls are very thin.",
+   "word": "die Feder",
+   "english": "feather",
+   "meaning": "feather",
+   "example": "Das Kissen ist voller Federn.",
+   "translation": "The pillow is full of feathers.",
    "pattern": "th → d"
   },
   {
-   "word": "tausend",
-   "english": "thousand",
-   "meaning": "thousand",
-   "example": "Das Auto kostet zehntausend Euro.",
-   "translation": "The car costs ten thousand euros.",
+   "word": "der Bruder",
+   "english": "brother",
+   "meaning": "brother",
+   "example": "Mein Bruder wohnt in Hamburg.",
+   "translation": "My brother lives in Hamburg.",
    "pattern": "th → d"
   },
   {
-   "word": "drei",
-   "english": "three",
-   "meaning": "three",
-   "example": "Ich habe drei Geschwister.",
-   "translation": "I have three siblings.",
+   "word": "da",
+   "english": "there",
+   "meaning": "there",
+   "example": "Da drüben ist der Bahnhof.",
+   "translation": "The station is over there.",
    "pattern": "th → d"
   },
   {
-   "word": "der Durst",
-   "english": "thirst",
-   "meaning": "thirst",
-   "example": "Nach dem Sport habe ich großen Durst.",
-   "translation": "After sports I am very thirsty.",
+   "word": "der Dieb",
+   "english": "thief",
+   "meaning": "thief",
+   "example": "Der Dieb hat mein Fahrrad gestohlen.",
+   "translation": "The thief stole my bike.",
    "pattern": "th → d"
   },
   {
-   "word": "durch",
-   "english": "through",
-   "meaning": "through",
-   "example": "Wir fahren durch den Tunnel.",
-   "translation": "We drive through the tunnel.",
+   "word": "drohen",
+   "english": "threaten",
+   "meaning": "threaten",
+   "example": "Der Chef droht mit Kündigung.",
+   "translation": "The boss threatens to fire him.",
    "pattern": "th → d"
   },
   {
-   "word": "der Donner",
-   "english": "thunder",
-   "meaning": "thunder",
-   "example": "Nach dem Blitz kommt der Donner.",
-   "translation": "After the lightning comes the thunder.",
+   "word": "der Pfad",
+   "english": "path",
+   "meaning": "path",
+   "example": "Der Pfad führt durch den Wald.",
+   "translation": "The path leads through the forest.",
    "pattern": "th → d"
   },
   {
-   "word": "der Dorn",
-   "english": "thorn",
-   "meaning": "thorn",
-   "example": "Die Rose hat viele Dornen.",
-   "translation": "The rose has many thorns.",
-   "pattern": "th → d"
+   "word": "das Schiff",
+   "english": "ship",
+   "meaning": "ship",
+   "example": "Das Schiff fährt nach Norwegen.",
+   "translation": "The ship is going to Norway.",
+   "pattern": "p → f / pf"
   },
   {
-   "word": "dass",
-   "english": "that",
-   "meaning": "that",
-   "example": "Ich weiß, dass du recht hast.",
-   "translation": "I know that you are right.",
-   "pattern": "th → d"
+   "word": "helfen",
+   "english": "help",
+   "meaning": "help",
+   "example": "Kannst du mir bitte helfen?",
+   "translation": "Can you please help me?",
+   "pattern": "p → f / pf"
   },
   {
-   "word": "das Bad",
-   "english": "bath",
-   "meaning": "bath",
-   "example": "Das Bad ist gleich links.",
-   "translation": "The bathroom is right on the left.",
-   "pattern": "th → d"
+   "word": "der Apfel",
+   "english": "apple",
+   "meaning": "apple",
+   "example": "Jeden Tag esse ich einen Apfel.",
+   "translation": "I eat an apple every day.",
+   "pattern": "p → f / pf"
   },
   {
-   "word": "die Erde",
-   "english": "earth",
-   "meaning": "earth",
-   "example": "Die Erde dreht sich um die Sonne.",
-   "translation": "The Earth turns around the sun.",
-   "pattern": "th → d"
+   "word": "der Pfeffer",
+   "english": "pepper",
+   "meaning": "pepper",
+   "example": "Gib mir bitte Salz und Pfeffer.",
+   "translation": "Please pass me the salt and pepper.",
+   "pattern": "p → f / pf"
   }
  ],
  "batches": [
@@ -1961,6 +1961,52 @@
     [
      "earth",
      "die Erde"
+    ]
+   ]
+  },
+  {
+   "id": 38,
+   "pattern": "th → d + p → f / pf",
+   "words": [
+    [
+     "feather",
+     "die Feder"
+    ],
+    [
+     "brother",
+     "der Bruder"
+    ],
+    [
+     "there",
+     "da"
+    ],
+    [
+     "thief",
+     "der Dieb"
+    ],
+    [
+     "threaten",
+     "drohen"
+    ],
+    [
+     "path",
+     "der Pfad"
+    ],
+    [
+     "ship",
+     "das Schiff"
+    ],
+    [
+     "help",
+     "helfen"
+    ],
+    [
+     "apple",
+     "der Apfel"
+    ],
+    [
+     "pepper",
+     "der Pfeffer"
     ]
    ]
   }
