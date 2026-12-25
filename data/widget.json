@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 6,
+ "today": 7,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "der Fortschritt",
+   "meaning": "progress / advancement",
+   "example": "Der technische Fortschritt verändert unseren Arbeitsalltag rapide.",
+   "translation": "Technical progress is rapidly changing our daily working life.",
+   "hint": "Pl. Fortschritte",
+   "date": "2026-12-25",
+   "time": "11:07",
+   "exam": false
+  },
   {
    "word": "Gefallen finden an",
    "meaning": "take a liking to / grow fond of",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-23",
    "time": "09:42",
-   "exam": false
-  },
-  {
-   "word": "entsprechend",
-   "meaning": "corresponding / appropriate",
-   "example": "Bitte senden Sie die entsprechenden Unterlagen bis Freitag an uns.",
-   "translation": "Please send us the corresponding documents by Friday.",
-   "hint": "",
-   "date": "2026-12-23",
-   "time": "09:07",
    "exam": false
   }
  ],
