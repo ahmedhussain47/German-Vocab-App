@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "die Schokolade",
-   "english": "chocolate",
-   "meaning": "chocolate",
-   "example": "Ich esse zu viel Schokolade.",
-   "translation": "I eat too much chocolate.",
+   "word": "die Küche",
+   "english": "kitchen",
+   "meaning": "kitchen",
+   "example": "Wir essen in der Küche.",
+   "translation": "We eat in the kitchen.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "die Banane",
-   "english": "banana",
-   "meaning": "banana",
-   "example": "Die Banane ist schon braun.",
-   "translation": "The banana is already brown.",
+   "word": "der Monat",
+   "english": "month",
+   "meaning": "month",
+   "example": "Die Miete zahle ich jeden Monat.",
+   "translation": "I pay the rent every month.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "die Tomate",
-   "english": "tomato",
-   "meaning": "tomato",
-   "example": "Die Tomaten sind rot und reif.",
-   "translation": "The tomatoes are red and ripe.",
+   "word": "die Nummer",
+   "english": "number",
+   "meaning": "number",
+   "example": "Wie ist deine Nummer?",
+   "translation": "What is your number?",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "die Suppe",
-   "english": "soup",
-   "meaning": "soup",
-   "example": "Die Suppe ist sehr heiß.",
-   "translation": "The soup is very hot.",
+   "word": "die Adresse",
+   "english": "address",
+   "meaning": "address",
+   "example": "Schreib mir deine Adresse auf.",
+   "translation": "Write down your address for me.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "der Wein",
-   "english": "wine",
-   "meaning": "wine",
-   "example": "Ein Glas Wein, bitte.",
-   "translation": "A glass of wine, please.",
+   "word": "die E-Mail",
+   "english": "email",
+   "meaning": "email",
+   "example": "Ich schreibe dir eine E-Mail.",
+   "translation": "I'll write you an email.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "das Bier",
-   "english": "beer",
-   "meaning": "beer",
-   "example": "Er trinkt ein Bier.",
-   "translation": "He is drinking a beer.",
+   "word": "die Jacke",
+   "english": "jacket",
+   "meaning": "jacket",
+   "example": "Nimm eine Jacke mit!",
+   "translation": "Take a jacket with you!",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "das Glas",
-   "english": "glass",
-   "meaning": "glass",
-   "example": "Das Glas ist leer.",
-   "translation": "The glass is empty.",
+   "word": "das Haar",
+   "english": "hair",
+   "meaning": "hair",
+   "example": "Sie hat lange Haare.",
+   "translation": "She has long hair.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "die Schule",
-   "english": "school",
-   "meaning": "school",
-   "example": "Die Schule beginnt um acht.",
-   "translation": "School starts at eight.",
+   "word": "die Nase",
+   "english": "nose",
+   "meaning": "nose",
+   "example": "Meine Nase läuft.",
+   "translation": "My nose is running.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "die Klasse",
-   "english": "class",
-   "meaning": "class",
-   "example": "Unsere Klasse hat zwanzig Schüler.",
-   "translation": "Our class has twenty pupils.",
+   "word": "das Knie",
+   "english": "knee",
+   "meaning": "knee",
+   "example": "Mein Knie tut beim Laufen weh.",
+   "translation": "My knee hurts when I run.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "das Ticket",
-   "english": "ticket",
-   "meaning": "ticket",
-   "example": "Hast du schon ein Ticket?",
-   "translation": "Do you already have a ticket?",
+   "word": "die Schulter",
+   "english": "shoulder",
+   "meaning": "shoulder",
+   "example": "Ich habe Schmerzen in der Schulter.",
+   "translation": "I have pain in my shoulder.",
    "pattern": "Almost the same spelling"
   }
  ],
@@ -2651,6 +2651,52 @@
     [
      "ticket",
      "das Ticket"
+    ]
+   ]
+  },
+  {
+   "id": 45,
+   "pattern": "Almost the same spelling",
+   "words": [
+    [
+     "kitchen",
+     "die Küche"
+    ],
+    [
+     "month",
+     "der Monat"
+    ],
+    [
+     "number",
+     "die Nummer"
+    ],
+    [
+     "address",
+     "die Adresse"
+    ],
+    [
+     "email",
+     "die E-Mail"
+    ],
+    [
+     "jacket",
+     "die Jacke"
+    ],
+    [
+     "hair",
+     "das Haar"
+    ],
+    [
+     "nose",
+     "die Nase"
+    ],
+    [
+     "knee",
+     "das Knie"
+    ],
+    [
+     "shoulder",
+     "die Schulter"
     ]
    ]
   }
