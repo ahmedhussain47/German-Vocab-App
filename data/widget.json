@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "beginnen",
-   "english": "begin",
-   "meaning": "begin",
-   "example": "Der Kurs beginnt im Mai.",
-   "translation": "The course begins in May.",
-   "pattern": "Almost the same spelling"
-  },
-  {
-   "word": "schwimmen",
-   "english": "swim",
-   "meaning": "swim",
-   "example": "Im Sommer schwimmen wir im See.",
-   "translation": "In summer we swim in the lake.",
-   "pattern": "Almost the same spelling"
-  },
-  {
-   "word": "lernen",
-   "english": "learn",
-   "meaning": "learn",
-   "example": "Ich lerne jeden Tag Deutsch.",
-   "translation": "I learn German every day.",
-   "pattern": "Almost the same spelling"
-  },
-  {
-   "word": "waschen",
-   "english": "wash",
-   "meaning": "wash",
-   "example": "Ich wasche das Auto.",
-   "translation": "I'm washing the car.",
-   "pattern": "Almost the same spelling"
-  },
-  {
-   "word": "senden",
-   "english": "send",
-   "meaning": "send",
-   "example": "Ich sende dir die Datei.",
-   "translation": "I'll send you the file.",
-   "pattern": "Almost the same spelling"
-  },
-  {
-   "word": "fallen",
-   "english": "fall",
-   "meaning": "fall",
-   "example": "Pass auf, nicht fallen!",
-   "translation": "Careful, don't fall!",
-   "pattern": "Almost the same spelling"
-  },
-  {
-   "word": "küssen",
-   "english": "kiss",
-   "meaning": "kiss",
-   "example": "Sie küsst ihr Baby.",
-   "translation": "She kisses her baby.",
-   "pattern": "Almost the same spelling"
-  },
-  {
-   "word": "der Laptop",
-   "english": "laptop",
-   "meaning": "laptop",
-   "example": "Ich arbeite am Laptop.",
-   "translation": "I work on the laptop.",
+   "word": "die Software",
+   "english": "software",
+   "meaning": "software",
+   "example": "Die Software braucht ein Update.",
+   "translation": "The software needs an update.",
    "pattern": "International words: science and technology"
   },
   {
-   "word": "das Smartphone",
-   "english": "smartphone",
-   "meaning": "smartphone",
-   "example": "Mein Smartphone ist kaputt.",
-   "translation": "My smartphone is broken.",
+   "word": "das Update",
+   "english": "update",
+   "meaning": "update",
+   "example": "Das Update dauert zehn Minuten.",
+   "translation": "The update takes ten minutes.",
    "pattern": "International words: science and technology"
   },
   {
-   "word": "die App",
-   "english": "app",
-   "meaning": "app",
-   "example": "Lade dir die App herunter.",
-   "translation": "Download the app.",
+   "word": "online",
+   "english": "online",
+   "meaning": "online",
+   "example": "Ich kaufe viel online.",
+   "translation": "I buy a lot online.",
+   "pattern": "International words: science and technology"
+  },
+  {
+   "word": "der Download",
+   "english": "download",
+   "meaning": "download",
+   "example": "Der Download ist fertig.",
+   "translation": "The download is finished.",
+   "pattern": "International words: science and technology"
+  },
+  {
+   "word": "das Passwort",
+   "english": "password",
+   "meaning": "password",
+   "example": "Ich habe mein Passwort vergessen.",
+   "translation": "I forgot my password.",
+   "pattern": "International words: science and technology"
+  },
+  {
+   "word": "der Bildschirm",
+   "english": "screen",
+   "meaning": "screen",
+   "example": "Der Bildschirm ist zu dunkel.",
+   "translation": "The screen is too dark.",
+   "pattern": "International words: science and technology"
+  },
+  {
+   "word": "die Tastatur",
+   "english": "keyboard",
+   "meaning": "keyboard",
+   "example": "Die Tastatur ist deutsch.",
+   "translation": "The keyboard is German.",
+   "pattern": "International words: science and technology"
+  },
+  {
+   "word": "die Maus",
+   "english": "mouse",
+   "meaning": "mouse",
+   "example": "Die Maus funktioniert nicht.",
+   "translation": "The mouse doesn't work.",
+   "pattern": "International words: science and technology"
+  },
+  {
+   "word": "die Datei",
+   "english": "file",
+   "meaning": "file",
+   "example": "Speicher bitte die Datei.",
+   "translation": "Please save the file.",
+   "pattern": "International words: science and technology"
+  },
+  {
+   "word": "die Webseite",
+   "english": "website",
+   "meaning": "website",
+   "example": "Die Webseite ist sehr übersichtlich.",
+   "translation": "The website is very clear.",
    "pattern": "International words: science and technology"
   }
  ],
@@ -2789,6 +2789,52 @@
     [
      "app",
      "die App"
+    ]
+   ]
+  },
+  {
+   "id": 46,
+   "pattern": "International words: science and technology",
+   "words": [
+    [
+     "software",
+     "die Software"
+    ],
+    [
+     "update",
+     "das Update"
+    ],
+    [
+     "online",
+     "online"
+    ],
+    [
+     "download",
+     "der Download"
+    ],
+    [
+     "password",
+     "das Passwort"
+    ],
+    [
+     "screen",
+     "der Bildschirm"
+    ],
+    [
+     "keyboard",
+     "die Tastatur"
+    ],
+    [
+     "mouse",
+     "die Maus"
+    ],
+    [
+     "file",
+     "die Datei"
+    ],
+    [
+     "website",
+     "die Webseite"
     ]
    ]
   }
