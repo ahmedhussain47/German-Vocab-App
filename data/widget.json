@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "das Beispiel",
-   "english": "example",
-   "meaning": "example",
-   "example": "Kannst du ein Beispiel geben?",
-   "translation": "Can you give an example?",
-   "pattern": "Prefix be-"
-  },
-  {
-   "word": "verkaufen",
-   "english": "sell",
-   "meaning": "sell",
-   "example": "Wir verkaufen unser altes Auto.",
-   "translation": "We're selling our old car.",
+   "word": "verbessern",
+   "english": "improve",
+   "meaning": "improve",
+   "example": "Ich will mein Deutsch verbessern.",
+   "translation": "I want to improve my German.",
    "pattern": "Prefix ver-"
   },
   {
-   "word": "verschlafen",
-   "english": "oversleep",
-   "meaning": "oversleep",
-   "example": "Heute habe ich verschlafen.",
-   "translation": "I overslept today.",
+   "word": "vermieten",
+   "english": "rent out",
+   "meaning": "rent out",
+   "example": "Sie vermietet ein Zimmer.",
+   "translation": "She rents out a room.",
    "pattern": "Prefix ver-"
   },
   {
-   "word": "verbrauchen",
-   "english": "use up",
-   "meaning": "use up",
-   "example": "Das Auto verbraucht wenig Benzin.",
-   "translation": "The car uses little petrol.",
+   "word": "vermissen",
+   "english": "miss (a person)",
+   "meaning": "miss (a person)",
+   "example": "Ich vermisse dich.",
+   "translation": "I miss you.",
    "pattern": "Prefix ver-"
   },
   {
-   "word": "verstehen",
-   "english": "understand",
-   "meaning": "understand",
-   "example": "Ich verstehe die Frage nicht.",
-   "translation": "I don't understand the question.",
+   "word": "versuchen",
+   "english": "try",
+   "meaning": "try",
+   "example": "Versuch es noch einmal!",
+   "translation": "Try again!",
    "pattern": "Prefix ver-"
   },
   {
-   "word": "vergessen",
-   "english": "forget",
-   "meaning": "forget",
-   "example": "Ich habe meinen Schlüssel vergessen.",
-   "translation": "I forgot my key.",
+   "word": "versprechen",
+   "english": "promise",
+   "meaning": "promise",
+   "example": "Ich verspreche, ich komme pünktlich.",
+   "translation": "I promise I'll come on time.",
    "pattern": "Prefix ver-"
   },
   {
-   "word": "verlieren",
-   "english": "lose",
-   "meaning": "lose",
-   "example": "Ich habe mein Handy verloren.",
-   "translation": "I lost my phone.",
+   "word": "verbringen",
+   "english": "spend (time)",
+   "meaning": "spend (time)",
+   "example": "Wir verbringen den Urlaub am Meer.",
+   "translation": "We spend the holiday by the sea.",
    "pattern": "Prefix ver-"
   },
   {
-   "word": "verdienen",
-   "english": "earn",
-   "meaning": "earn",
-   "example": "Er verdient gut.",
-   "translation": "He earns well.",
+   "word": "verstecken",
+   "english": "hide",
+   "meaning": "hide",
+   "example": "Die Kinder verstecken sich im Garten.",
+   "translation": "The children hide in the garden.",
    "pattern": "Prefix ver-"
   },
   {
-   "word": "vergleichen",
-   "english": "compare",
-   "meaning": "compare",
-   "example": "Vergleich mal die Preise!",
-   "translation": "Compare the prices!",
+   "word": "verletzen",
+   "english": "injure",
+   "meaning": "injure",
+   "example": "Er hat sich beim Sport verletzt.",
+   "translation": "He got injured doing sports.",
    "pattern": "Prefix ver-"
   },
   {
-   "word": "verlassen",
-   "english": "leave",
-   "meaning": "leave",
-   "example": "Er verlässt um sieben das Haus.",
-   "translation": "He leaves the house at seven.",
+   "word": "verlieben",
+   "english": "fall in love",
+   "meaning": "fall in love",
+   "example": "Sie hat sich in ihn verliebt.",
+   "translation": "She fell in love with him.",
+   "pattern": "Prefix ver-"
+  },
+  {
+   "word": "verspätet",
+   "english": "late",
+   "meaning": "delayed",
+   "example": "Der Zug ist verspätet.",
+   "translation": "The train is delayed.",
    "pattern": "Prefix ver-"
   }
  ],
@@ -3111,6 +3111,52 @@
     [
      "leave",
      "verlassen"
+    ]
+   ]
+  },
+  {
+   "id": 49,
+   "pattern": "Prefix ver-",
+   "words": [
+    [
+     "improve",
+     "verbessern"
+    ],
+    [
+     "rent out",
+     "vermieten"
+    ],
+    [
+     "miss (a person)",
+     "vermissen"
+    ],
+    [
+     "try",
+     "versuchen"
+    ],
+    [
+     "promise",
+     "versprechen"
+    ],
+    [
+     "spend (time)",
+     "verbringen"
+    ],
+    [
+     "hide",
+     "verstecken"
+    ],
+    [
+     "injure",
+     "verletzen"
+    ],
+    [
+     "fall in love",
+     "verlieben"
+    ],
+    [
+     "late",
+     "verspätet"
     ]
    ]
   }
