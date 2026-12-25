@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "ungewöhnlich",
-   "english": "unusual",
-   "meaning": "unusual",
-   "example": "Das ist ein ungewöhnlicher Name.",
-   "translation": "That is an unusual name.",
-   "pattern": "Prefix un-"
-  },
-  {
-   "word": "ungeduldig",
-   "english": "impatient",
-   "meaning": "impatient",
-   "example": "Sei nicht so ungeduldig!",
-   "translation": "Don't be so impatient!",
-   "pattern": "Prefix un-"
-  },
-  {
-   "word": "unglaublich",
-   "english": "unbelievable",
-   "meaning": "unbelievable",
-   "example": "Das ist unglaublich!",
-   "translation": "That's unbelievable!",
-   "pattern": "Prefix un-"
-  },
-  {
-   "word": "unsicher",
-   "english": "uncertain",
-   "meaning": "uncertain",
-   "example": "Ich bin mir noch unsicher.",
-   "translation": "I'm still uncertain.",
-   "pattern": "Prefix un-"
-  },
-  {
-   "word": "unangenehm",
-   "english": "unpleasant",
-   "meaning": "unpleasant",
-   "example": "Die Situation war unangenehm.",
-   "translation": "The situation was unpleasant.",
-   "pattern": "Prefix un-"
-  },
-  {
-   "word": "der Unfall",
-   "english": "accident",
-   "meaning": "accident",
-   "example": "Auf der Autobahn gab es einen Unfall.",
-   "translation": "There was an accident on the motorway.",
-   "pattern": "Prefix un-"
-  },
-  {
-   "word": "unbegrenzt",
-   "english": "unlimited",
-   "meaning": "unlimited",
-   "example": "Der Tarif hat unbegrenzte Daten.",
-   "translation": "The plan has unlimited data.",
-   "pattern": "Prefix un-"
-  },
-  {
-   "word": "die Unruhe",
-   "english": "unrest",
-   "meaning": "unrest",
-   "example": "In der Stadt herrscht Unruhe.",
-   "translation": "There is unrest in the city.",
-   "pattern": "Prefix un-"
-  },
-  {
-   "word": "beantworten",
-   "english": "answer (a question)",
-   "meaning": "answer (a question)",
-   "example": "Bitte beantworten Sie alle Fragen.",
-   "translation": "Please answer all the questions.",
+   "word": "bezahlen",
+   "english": "pay",
+   "meaning": "pay",
+   "example": "Kann ich mit Karte bezahlen?",
+   "translation": "Can I pay by card?",
    "pattern": "Prefix be-"
   },
   {
-   "word": "besuchen",
-   "english": "visit",
-   "meaning": "visit",
-   "example": "Am Sonntag besuchen wir Oma.",
-   "translation": "On Sunday we visit grandma.",
+   "word": "beschreiben",
+   "english": "describe",
+   "meaning": "describe",
+   "example": "Kannst du den Mann beschreiben?",
+   "translation": "Can you describe the man?",
+   "pattern": "Prefix be-"
+  },
+  {
+   "word": "bestellen",
+   "english": "order",
+   "meaning": "order",
+   "example": "Ich bestelle eine Pizza.",
+   "translation": "I'm ordering a pizza.",
+   "pattern": "Prefix be-"
+  },
+  {
+   "word": "bekommen",
+   "english": "receive",
+   "meaning": "receive",
+   "example": "Ich habe deinen Brief bekommen.",
+   "translation": "I received your letter.",
+   "pattern": "Prefix be-"
+  },
+  {
+   "word": "begreifen",
+   "english": "grasp",
+   "meaning": "grasp",
+   "example": "Ich begreife das nicht.",
+   "translation": "I don't grasp that.",
+   "pattern": "Prefix be-"
+  },
+  {
+   "word": "bestätigen",
+   "english": "confirm",
+   "meaning": "confirm",
+   "example": "Bitte bestätigen Sie den Termin.",
+   "translation": "Please confirm the appointment.",
+   "pattern": "Prefix be-"
+  },
+  {
+   "word": "beraten",
+   "english": "advise",
+   "meaning": "advise",
+   "example": "Die Verkäuferin berät mich.",
+   "translation": "The saleswoman advises me.",
+   "pattern": "Prefix be-"
+  },
+  {
+   "word": "berichten",
+   "english": "report",
+   "meaning": "report",
+   "example": "Die Zeitung berichtet über den Unfall.",
+   "translation": "The newspaper reports on the accident.",
+   "pattern": "Prefix be-"
+  },
+  {
+   "word": "bewerten",
+   "english": "evaluate",
+   "meaning": "evaluate",
+   "example": "Bitte bewerten Sie unseren Service.",
+   "translation": "Please rate our service.",
+   "pattern": "Prefix be-"
+  },
+  {
+   "word": "bewerben",
+   "english": "apply",
+   "meaning": "apply",
+   "example": "Ich bewerbe mich um die Stelle.",
+   "translation": "I'm applying for the job.",
    "pattern": "Prefix be-"
   }
  ],
@@ -2973,6 +2973,52 @@
     [
      "visit",
      "besuchen"
+    ]
+   ]
+  },
+  {
+   "id": 48,
+   "pattern": "Prefix be-",
+   "words": [
+    [
+     "pay",
+     "bezahlen"
+    ],
+    [
+     "describe",
+     "beschreiben"
+    ],
+    [
+     "order",
+     "bestellen"
+    ],
+    [
+     "receive",
+     "bekommen"
+    ],
+    [
+     "grasp",
+     "begreifen"
+    ],
+    [
+     "confirm",
+     "bestätigen"
+    ],
+    [
+     "advise",
+     "beraten"
+    ],
+    [
+     "report",
+     "berichten"
+    ],
+    [
+     "evaluate",
+     "bewerten"
+    ],
+    [
+     "apply",
+     "bewerben"
     ]
    ]
   }
