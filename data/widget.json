@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 7,
+ "today": 8,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "bezweifeln",
+   "meaning": "to doubt / to question",
+   "example": "Ich bezweifle, dass das Projekt termingerecht abgeschlossen wird.",
+   "translation": "I doubt that the project will be completed on time.",
+   "hint": "",
+   "date": "2026-12-25",
+   "time": "11:37",
+   "exam": false
+  },
   {
    "word": "der Fortschritt",
    "meaning": "progress / advancement",
@@ -394,16 +404,6 @@
    "hint": "auf + Akkusativ",
    "date": "2026-12-23",
    "time": "10:39",
-   "exam": false
-  },
-  {
-   "word": "infolgedessen",
-   "meaning": "therefore / consequently",
-   "example": "Die Preise sind gestiegen. Infolgedessen kaufen weniger Menschen Bio-Produkte.",
-   "translation": "Prices have risen. Consequently, fewer people buy organic products.",
-   "hint": "",
-   "date": "2026-12-23",
-   "time": "09:42",
    "exam": false
   }
  ],
