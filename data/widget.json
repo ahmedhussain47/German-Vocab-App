@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "beschützen",
-   "english": "protect",
-   "meaning": "protect",
-   "example": "Der Hund beschützt das Haus.",
-   "translation": "The dog protects the house.",
+   "word": "das Beispiel",
+   "english": "example",
+   "meaning": "example",
+   "example": "Kannst du ein Beispiel geben?",
+   "translation": "Can you give an example?",
    "pattern": "Prefix be-"
   },
   {
-   "word": "behandeln",
-   "english": "treat",
-   "meaning": "treat",
-   "example": "Der Arzt behandelt den Patienten.",
-   "translation": "The doctor treats the patient.",
-   "pattern": "Prefix be-"
+   "word": "verkaufen",
+   "english": "sell",
+   "meaning": "sell",
+   "example": "Wir verkaufen unser altes Auto.",
+   "translation": "We're selling our old car.",
+   "pattern": "Prefix ver-"
   },
   {
-   "word": "behalten",
-   "english": "keep",
-   "meaning": "keep",
-   "example": "Du kannst das Buch behalten.",
-   "translation": "You can keep the book.",
-   "pattern": "Prefix be-"
+   "word": "verschlafen",
+   "english": "oversleep",
+   "meaning": "oversleep",
+   "example": "Heute habe ich verschlafen.",
+   "translation": "I overslept today.",
+   "pattern": "Prefix ver-"
   },
   {
-   "word": "beschließen",
-   "english": "decide",
-   "meaning": "decide",
-   "example": "Wir haben beschlossen umzuziehen.",
-   "translation": "We've decided to move.",
-   "pattern": "Prefix be-"
+   "word": "verbrauchen",
+   "english": "use up",
+   "meaning": "use up",
+   "example": "Das Auto verbraucht wenig Benzin.",
+   "translation": "The car uses little petrol.",
+   "pattern": "Prefix ver-"
   },
   {
-   "word": "beschäftigt",
-   "english": "busy",
-   "meaning": "busy",
-   "example": "Ich bin gerade sehr beschäftigt.",
-   "translation": "I'm very busy right now.",
-   "pattern": "Prefix be-"
+   "word": "verstehen",
+   "english": "understand",
+   "meaning": "understand",
+   "example": "Ich verstehe die Frage nicht.",
+   "translation": "I don't understand the question.",
+   "pattern": "Prefix ver-"
   },
   {
-   "word": "bekannt",
-   "english": "famous",
-   "meaning": "known, famous",
-   "example": "Der Sänger ist sehr bekannt.",
-   "translation": "The singer is very famous.",
-   "pattern": "Prefix be-"
+   "word": "vergessen",
+   "english": "forget",
+   "meaning": "forget",
+   "example": "Ich habe meinen Schlüssel vergessen.",
+   "translation": "I forgot my key.",
+   "pattern": "Prefix ver-"
   },
   {
-   "word": "bequem",
-   "english": "comfortable",
-   "meaning": "comfortable",
-   "example": "Die Schuhe sind bequem.",
-   "translation": "The shoes are comfortable.",
-   "pattern": "Prefix be-"
+   "word": "verlieren",
+   "english": "lose",
+   "meaning": "lose",
+   "example": "Ich habe mein Handy verloren.",
+   "translation": "I lost my phone.",
+   "pattern": "Prefix ver-"
   },
   {
-   "word": "die Bedingung",
-   "english": "condition",
-   "meaning": "condition",
-   "example": "Unter einer Bedingung: du hilfst mir.",
-   "translation": "On one condition: you help me.",
-   "pattern": "Prefix be-"
+   "word": "verdienen",
+   "english": "earn",
+   "meaning": "earn",
+   "example": "Er verdient gut.",
+   "translation": "He earns well.",
+   "pattern": "Prefix ver-"
   },
   {
-   "word": "die Bedeutung",
-   "english": "meaning",
-   "meaning": "meaning",
-   "example": "Was ist die Bedeutung dieses Wortes?",
-   "translation": "What is the meaning of this word?",
-   "pattern": "Prefix be-"
+   "word": "vergleichen",
+   "english": "compare",
+   "meaning": "compare",
+   "example": "Vergleich mal die Preise!",
+   "translation": "Compare the prices!",
+   "pattern": "Prefix ver-"
   },
   {
-   "word": "der Beruf",
-   "english": "job, profession",
-   "meaning": "job, profession",
-   "example": "Mein Beruf macht mir Spaß.",
-   "translation": "I enjoy my job.",
-   "pattern": "Prefix be-"
+   "word": "verlassen",
+   "english": "leave",
+   "meaning": "leave",
+   "example": "Er verlässt um sieben das Haus.",
+   "translation": "He leaves the house at seven.",
+   "pattern": "Prefix ver-"
   }
  ],
  "batches": [
@@ -3065,6 +3065,52 @@
     [
      "job, profession",
      "der Beruf"
+    ]
+   ]
+  },
+  {
+   "id": 48,
+   "pattern": "Prefix be- + Prefix ver-",
+   "words": [
+    [
+     "example",
+     "das Beispiel"
+    ],
+    [
+     "sell",
+     "verkaufen"
+    ],
+    [
+     "oversleep",
+     "verschlafen"
+    ],
+    [
+     "use up",
+     "verbrauchen"
+    ],
+    [
+     "understand",
+     "verstehen"
+    ],
+    [
+     "forget",
+     "vergessen"
+    ],
+    [
+     "lose",
+     "verlieren"
+    ],
+    [
+     "earn",
+     "verdienen"
+    ],
+    [
+     "compare",
+     "vergleichen"
+    ],
+    [
+     "leave",
+     "verlassen"
     ]
    ]
   }
