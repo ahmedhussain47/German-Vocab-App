@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 12,
+ "today": 13,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Komponente",
+   "meaning": "component / ingredient",
+   "example": "Jede Mahlzeit sollte verschiedene Komponenten enthalten.",
+   "translation": "Every meal should contain various components.",
+   "hint": "Pl. die Komponenten",
+   "date": "2026-12-25",
+   "time": "14:22",
+   "exam": false
+  },
   {
    "word": "jemandem auf den Zahn fühlen",
    "meaning": "to question someone closely",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-23",
    "time": "13:23",
-   "exam": false
-  },
-  {
-   "word": "verbindlich",
-   "meaning": "binding / obligatory",
-   "example": "Ihre Zusage ist für uns rechtlich verbindlich.",
-   "translation": "Your commitment is legally binding for us.",
-   "hint": "",
-   "date": "2026-12-23",
-   "time": "12:37",
    "exam": false
   }
  ],
