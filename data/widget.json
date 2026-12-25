@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 4,
+ "today": 5,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "achten auf",
+   "meaning": "pay attention to",
+   "example": "Achten Sie auf die aktuellen Sicherheitsbestimmungen.",
+   "translation": "Pay attention to the current safety regulations.",
+   "hint": "auf + Akkusativ",
+   "date": "2026-12-25",
+   "time": "10:07",
+   "exam": false
+  },
   {
    "word": "hingegen",
    "meaning": "on the other hand / however",
@@ -395,97 +405,87 @@
    "date": "2026-12-23",
    "time": "08:37",
    "exam": false
-  },
-  {
-   "word": "die Einschränkung",
-   "meaning": "restriction / limitation",
-   "example": "Die neuen Einschränkungen im Restaurantbetrieb treffen viele Betriebe hart.",
-   "translation": "The new restrictions in restaurant operations hit many businesses hard.",
-   "hint": "Pl. die Einschränkungen",
-   "date": "2026-12-23",
-   "time": "08:07",
-   "exam": false
   }
  ],
  "patterns": [
   {
-   "word": "das Haus",
-   "english": "house",
-   "meaning": "house",
-   "example": "Das Haus hat einen Garten.",
-   "translation": "The house has a garden.",
+   "word": "die Schokolade",
+   "english": "chocolate",
+   "meaning": "chocolate",
+   "example": "Ich esse zu viel Schokolade.",
+   "translation": "I eat too much chocolate.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "der Garten",
-   "english": "garden",
-   "meaning": "garden",
-   "example": "Im Garten wachsen Tomaten.",
-   "translation": "Tomatoes grow in the garden.",
+   "word": "die Banane",
+   "english": "banana",
+   "meaning": "banana",
+   "example": "Die Banane ist schon braun.",
+   "translation": "The banana is already brown.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "das Foto",
-   "english": "photo",
-   "meaning": "photo",
-   "example": "Kannst du ein Foto von uns machen?",
-   "translation": "Can you take a photo of us?",
+   "word": "die Tomate",
+   "english": "tomato",
+   "meaning": "tomato",
+   "example": "Die Tomaten sind rot und reif.",
+   "translation": "The tomatoes are red and ripe.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "das Telefon",
-   "english": "telephone",
-   "meaning": "telephone",
-   "example": "Das Telefon klingelt.",
-   "translation": "The phone is ringing.",
+   "word": "die Suppe",
+   "english": "soup",
+   "meaning": "soup",
+   "example": "Die Suppe ist sehr heiß.",
+   "translation": "The soup is very hot.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "der Freund",
-   "english": "friend",
-   "meaning": "friend",
-   "example": "Mein Freund wohnt in Köln.",
-   "translation": "My friend lives in Cologne.",
+   "word": "der Wein",
+   "english": "wine",
+   "meaning": "wine",
+   "example": "Ein Glas Wein, bitte.",
+   "translation": "A glass of wine, please.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "die Mutter",
-   "english": "mother",
-   "meaning": "mother",
-   "example": "Meine Mutter kocht sehr gut.",
-   "translation": "My mother cooks very well.",
+   "word": "das Bier",
+   "english": "beer",
+   "meaning": "beer",
+   "example": "Er trinkt ein Bier.",
+   "translation": "He is drinking a beer.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "der Vater",
-   "english": "father",
-   "meaning": "father",
-   "example": "Mein Vater arbeitet als Ingenieur.",
-   "translation": "My father works as an engineer.",
+   "word": "das Glas",
+   "english": "glass",
+   "meaning": "glass",
+   "example": "Das Glas ist leer.",
+   "translation": "The glass is empty.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "die Schwester",
-   "english": "sister",
-   "meaning": "sister",
-   "example": "Meine Schwester studiert in Berlin.",
-   "translation": "My sister studies in Berlin.",
+   "word": "die Schule",
+   "english": "school",
+   "meaning": "school",
+   "example": "Die Schule beginnt um acht.",
+   "translation": "School starts at eight.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "die Milch",
-   "english": "milk",
-   "meaning": "milk",
-   "example": "Ich trinke Kaffee mit Milch.",
-   "translation": "I drink coffee with milk.",
+   "word": "die Klasse",
+   "english": "class",
+   "meaning": "class",
+   "example": "Unsere Klasse hat zwanzig Schüler.",
+   "translation": "Our class has twenty pupils.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "der Salat",
-   "english": "salad",
-   "meaning": "salad",
-   "example": "Zum Essen gibt es Salat.",
-   "translation": "There's salad with the meal.",
+   "word": "das Ticket",
+   "english": "ticket",
+   "meaning": "ticket",
+   "example": "Hast du schon ein Ticket?",
+   "translation": "Do you already have a ticket?",
    "pattern": "Almost the same spelling"
   }
  ],
@@ -2605,6 +2605,52 @@
     [
      "salad",
      "der Salat"
+    ]
+   ]
+  },
+  {
+   "id": 45,
+   "pattern": "Almost the same spelling",
+   "words": [
+    [
+     "chocolate",
+     "die Schokolade"
+    ],
+    [
+     "banana",
+     "die Banane"
+    ],
+    [
+     "tomato",
+     "die Tomate"
+    ],
+    [
+     "soup",
+     "die Suppe"
+    ],
+    [
+     "wine",
+     "der Wein"
+    ],
+    [
+     "beer",
+     "das Bier"
+    ],
+    [
+     "glass",
+     "das Glas"
+    ],
+    [
+     "school",
+     "die Schule"
+    ],
+    [
+     "class",
+     "die Klasse"
+    ],
+    [
+     "ticket",
+     "das Ticket"
     ]
    ]
   }
