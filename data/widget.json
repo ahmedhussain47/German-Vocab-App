@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "verbessern",
-   "english": "improve",
-   "meaning": "improve",
-   "example": "Ich will mein Deutsch verbessern.",
-   "translation": "I want to improve my German.",
+   "word": "verheiratet",
+   "english": "married",
+   "meaning": "married",
+   "example": "Sind Sie verheiratet?",
+   "translation": "Are you married?",
    "pattern": "Prefix ver-"
   },
   {
-   "word": "vermieten",
-   "english": "rent out",
-   "meaning": "rent out",
-   "example": "Sie vermietet ein Zimmer.",
-   "translation": "She rents out a room.",
+   "word": "verschieden",
+   "english": "different",
+   "meaning": "different",
+   "example": "Wir haben verschiedene Meinungen.",
+   "translation": "We have different opinions.",
    "pattern": "Prefix ver-"
   },
   {
-   "word": "vermissen",
-   "english": "miss (a person)",
-   "meaning": "miss (a person)",
-   "example": "Ich vermisse dich.",
-   "translation": "I miss you.",
+   "word": "verantwortlich",
+   "english": "responsible",
+   "meaning": "responsible",
+   "example": "Ich bin für das Projekt verantwortlich.",
+   "translation": "I'm responsible for the project.",
    "pattern": "Prefix ver-"
   },
   {
-   "word": "versuchen",
-   "english": "try",
-   "meaning": "try",
-   "example": "Versuch es noch einmal!",
-   "translation": "Try again!",
+   "word": "der Verkehr",
+   "english": "traffic",
+   "meaning": "traffic",
+   "example": "Um acht ist viel Verkehr.",
+   "translation": "At eight there's a lot of traffic.",
    "pattern": "Prefix ver-"
   },
   {
-   "word": "versprechen",
-   "english": "promise",
-   "meaning": "promise",
-   "example": "Ich verspreche, ich komme pünktlich.",
-   "translation": "I promise I'll come on time.",
+   "word": "der Vertrag",
+   "english": "contract",
+   "meaning": "contract",
+   "example": "Ich unterschreibe den Vertrag.",
+   "translation": "I'm signing the contract.",
    "pattern": "Prefix ver-"
   },
   {
-   "word": "verbringen",
-   "english": "spend (time)",
-   "meaning": "spend (time)",
-   "example": "Wir verbringen den Urlaub am Meer.",
-   "translation": "We spend the holiday by the sea.",
+   "word": "die Verspätung",
+   "english": "delay",
+   "meaning": "delay",
+   "example": "Der Bus hat zehn Minuten Verspätung.",
+   "translation": "The bus is ten minutes late.",
    "pattern": "Prefix ver-"
   },
   {
-   "word": "verstecken",
-   "english": "hide",
-   "meaning": "hide",
-   "example": "Die Kinder verstecken sich im Garten.",
-   "translation": "The children hide in the garden.",
+   "word": "das Verhältnis",
+   "english": "relationship",
+   "meaning": "relationship",
+   "example": "Ich habe ein gutes Verhältnis zu meinen Eltern.",
+   "translation": "I have a good relationship with my parents.",
    "pattern": "Prefix ver-"
   },
   {
-   "word": "verletzen",
-   "english": "injure",
-   "meaning": "injure",
-   "example": "Er hat sich beim Sport verletzt.",
-   "translation": "He got injured doing sports.",
-   "pattern": "Prefix ver-"
+   "word": "entfernen",
+   "english": "remove",
+   "meaning": "remove",
+   "example": "Bitte entfernen Sie das Etikett.",
+   "translation": "Please remove the label.",
+   "pattern": "Prefix ent-"
   },
   {
-   "word": "verlieben",
-   "english": "fall in love",
-   "meaning": "fall in love",
-   "example": "Sie hat sich in ihn verliebt.",
-   "translation": "She fell in love with him.",
-   "pattern": "Prefix ver-"
+   "word": "entdecken",
+   "english": "discover",
+   "meaning": "discover",
+   "example": "Wir haben ein tolles Café entdeckt.",
+   "translation": "We discovered a great café.",
+   "pattern": "Prefix ent-"
   },
   {
-   "word": "verspätet",
-   "english": "late",
-   "meaning": "delayed",
-   "example": "Der Zug ist verspätet.",
-   "translation": "The train is delayed.",
-   "pattern": "Prefix ver-"
+   "word": "entscheiden",
+   "english": "decide",
+   "meaning": "decide",
+   "example": "Ich kann mich nicht entscheiden.",
+   "translation": "I can't decide.",
+   "pattern": "Prefix ent-"
   }
  ],
  "batches": [
@@ -3157,6 +3157,52 @@
     [
      "late",
      "verspätet"
+    ]
+   ]
+  },
+  {
+   "id": 49,
+   "pattern": "Prefix ver- + Prefix ent-",
+   "words": [
+    [
+     "married",
+     "verheiratet"
+    ],
+    [
+     "different",
+     "verschieden"
+    ],
+    [
+     "responsible",
+     "verantwortlich"
+    ],
+    [
+     "traffic",
+     "der Verkehr"
+    ],
+    [
+     "contract",
+     "der Vertrag"
+    ],
+    [
+     "delay",
+     "die Verspätung"
+    ],
+    [
+     "relationship",
+     "das Verhältnis"
+    ],
+    [
+     "remove",
+     "entfernen"
+    ],
+    [
+     "discover",
+     "entdecken"
+    ],
+    [
+     "decide",
+     "entscheiden"
     ]
    ]
   }
