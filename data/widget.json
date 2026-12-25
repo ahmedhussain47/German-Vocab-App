@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 17,
+ "today": 18,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "sich eignen für",
+   "meaning": "to be suitable for",
+   "example": "Dieses Rezept eignet sich für Anfänger.",
+   "translation": "This recipe is suitable for beginners.",
+   "hint": "für + Akkusativ",
+   "date": "2026-12-25",
+   "time": "17:07",
+   "exam": false
+  },
   {
    "word": "demnach",
    "meaning": "accordingly / therefore",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-23",
    "time": "15:52",
-   "exam": false
-  },
-  {
-   "word": "relevant",
-   "meaning": "relevant / pertinent",
-   "example": "Das ist für die Entscheidung nicht relevant.",
-   "translation": "That is not relevant for the decision.",
-   "hint": "",
-   "date": "2026-12-23",
-   "time": "15:22",
    "exam": false
   }
  ],
