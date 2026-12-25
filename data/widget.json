@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 13,
+ "today": 14,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "darlegen",
+   "meaning": "to set out / to explain",
+   "example": "Der Minister wird die Pläne morgen darlegen.",
+   "translation": "The minister will set out the plans tomorrow.",
+   "hint": "",
+   "date": "2026-12-25",
+   "time": "14:52",
+   "exam": false
+  },
   {
    "word": "die Komponente",
    "meaning": "component / ingredient",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-23",
    "time": "13:52",
-   "exam": false
-  },
-  {
-   "word": "insbesondere",
-   "meaning": "especially / in particular",
-   "example": "Wir sollten insbesondere auf erneuerbare Energien setzen.",
-   "translation": "We should especially focus on renewable energies.",
-   "hint": "",
-   "date": "2026-12-23",
-   "time": "13:23",
    "exam": false
   }
  ],
