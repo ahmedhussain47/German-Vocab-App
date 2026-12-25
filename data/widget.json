@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "die Küche",
-   "english": "kitchen",
-   "meaning": "kitchen",
-   "example": "Wir essen in der Küche.",
-   "translation": "We eat in the kitchen.",
+   "word": "der Sturm",
+   "english": "storm",
+   "meaning": "storm",
+   "example": "Der Sturm war sehr stark.",
+   "translation": "The storm was very strong.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "der Monat",
-   "english": "month",
-   "meaning": "month",
-   "example": "Die Miete zahle ich jeden Monat.",
-   "translation": "I pay the rent every month.",
+   "word": "das Wetter",
+   "english": "weather",
+   "meaning": "weather",
+   "example": "Das Wetter ist heute schön.",
+   "translation": "The weather is nice today.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "die Nummer",
-   "english": "number",
-   "meaning": "number",
-   "example": "Wie ist deine Nummer?",
-   "translation": "What is your number?",
+   "word": "frei",
+   "english": "free",
+   "meaning": "free",
+   "example": "Ist der Platz frei?",
+   "translation": "Is this seat free?",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "die Adresse",
-   "english": "address",
-   "meaning": "address",
-   "example": "Schreib mir deine Adresse auf.",
-   "translation": "Write down your address for me.",
+   "word": "neu",
+   "english": "new",
+   "meaning": "new",
+   "example": "Ich habe ein neues Handy.",
+   "translation": "I have a new phone.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "die E-Mail",
-   "english": "email",
-   "meaning": "email",
-   "example": "Ich schreibe dir eine E-Mail.",
-   "translation": "I'll write you an email.",
+   "word": "jung",
+   "english": "young",
+   "meaning": "young",
+   "example": "Meine Eltern sind noch jung.",
+   "translation": "My parents are still young.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "die Jacke",
-   "english": "jacket",
-   "meaning": "jacket",
-   "example": "Nimm eine Jacke mit!",
-   "translation": "Take a jacket with you!",
+   "word": "lang",
+   "english": "long",
+   "meaning": "long",
+   "example": "Die Reise war lang.",
+   "translation": "The journey was long.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "das Haar",
-   "english": "hair",
-   "meaning": "hair",
-   "example": "Sie hat lange Haare.",
-   "translation": "She has long hair.",
+   "word": "hart",
+   "english": "hard",
+   "meaning": "hard",
+   "example": "Das Brot ist hart.",
+   "translation": "The bread is hard.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "die Nase",
-   "english": "nose",
-   "meaning": "nose",
-   "example": "Meine Nase läuft.",
-   "translation": "My nose is running.",
+   "word": "kommen",
+   "english": "come",
+   "meaning": "come",
+   "example": "Kommst du morgen mit?",
+   "translation": "Are you coming along tomorrow?",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "das Knie",
-   "english": "knee",
-   "meaning": "knee",
-   "example": "Mein Knie tut beim Laufen weh.",
-   "translation": "My knee hurts when I run.",
+   "word": "finden",
+   "english": "find",
+   "meaning": "find",
+   "example": "Ich kann meinen Schlüssel nicht finden.",
+   "translation": "I can't find my key.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "die Schulter",
-   "english": "shoulder",
-   "meaning": "shoulder",
-   "example": "Ich habe Schmerzen in der Schulter.",
-   "translation": "I have pain in my shoulder.",
+   "word": "bringen",
+   "english": "bring",
+   "meaning": "bring",
+   "example": "Bring bitte Brot mit.",
+   "translation": "Please bring some bread.",
    "pattern": "Almost the same spelling"
   }
  ],
@@ -2697,6 +2697,52 @@
     [
      "shoulder",
      "die Schulter"
+    ]
+   ]
+  },
+  {
+   "id": 45,
+   "pattern": "Almost the same spelling",
+   "words": [
+    [
+     "storm",
+     "der Sturm"
+    ],
+    [
+     "weather",
+     "das Wetter"
+    ],
+    [
+     "free",
+     "frei"
+    ],
+    [
+     "new",
+     "neu"
+    ],
+    [
+     "young",
+     "jung"
+    ],
+    [
+     "long",
+     "lang"
+    ],
+    [
+     "hard",
+     "hart"
+    ],
+    [
+     "come",
+     "kommen"
+    ],
+    [
+     "find",
+     "finden"
+    ],
+    [
+     "bring",
+     "bringen"
     ]
    ]
   }
