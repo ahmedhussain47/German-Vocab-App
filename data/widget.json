@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "verheiratet",
-   "english": "married",
-   "meaning": "married",
-   "example": "Sind Sie verheiratet?",
-   "translation": "Are you married?",
-   "pattern": "Prefix ver-"
-  },
-  {
-   "word": "verschieden",
-   "english": "different",
-   "meaning": "different",
-   "example": "Wir haben verschiedene Meinungen.",
-   "translation": "We have different opinions.",
-   "pattern": "Prefix ver-"
-  },
-  {
-   "word": "verantwortlich",
-   "english": "responsible",
-   "meaning": "responsible",
-   "example": "Ich bin für das Projekt verantwortlich.",
-   "translation": "I'm responsible for the project.",
-   "pattern": "Prefix ver-"
-  },
-  {
-   "word": "der Verkehr",
-   "english": "traffic",
-   "meaning": "traffic",
-   "example": "Um acht ist viel Verkehr.",
-   "translation": "At eight there's a lot of traffic.",
-   "pattern": "Prefix ver-"
-  },
-  {
-   "word": "der Vertrag",
-   "english": "contract",
-   "meaning": "contract",
-   "example": "Ich unterschreibe den Vertrag.",
-   "translation": "I'm signing the contract.",
-   "pattern": "Prefix ver-"
-  },
-  {
-   "word": "die Verspätung",
-   "english": "delay",
-   "meaning": "delay",
-   "example": "Der Bus hat zehn Minuten Verspätung.",
-   "translation": "The bus is ten minutes late.",
-   "pattern": "Prefix ver-"
-  },
-  {
-   "word": "das Verhältnis",
-   "english": "relationship",
-   "meaning": "relationship",
-   "example": "Ich habe ein gutes Verhältnis zu meinen Eltern.",
-   "translation": "I have a good relationship with my parents.",
-   "pattern": "Prefix ver-"
-  },
-  {
-   "word": "entfernen",
-   "english": "remove",
-   "meaning": "remove",
-   "example": "Bitte entfernen Sie das Etikett.",
-   "translation": "Please remove the label.",
+   "word": "entwickeln",
+   "english": "develop",
+   "meaning": "develop",
+   "example": "Die Firma entwickelt neue Produkte.",
+   "translation": "The company develops new products.",
    "pattern": "Prefix ent-"
   },
   {
-   "word": "entdecken",
-   "english": "discover",
-   "meaning": "discover",
-   "example": "Wir haben ein tolles Café entdeckt.",
-   "translation": "We discovered a great café.",
+   "word": "entschuldigen",
+   "english": "apologise",
+   "meaning": "apologise",
+   "example": "Entschuldigen Sie bitte!",
+   "translation": "Excuse me, please!",
    "pattern": "Prefix ent-"
   },
   {
-   "word": "entscheiden",
-   "english": "decide",
-   "meaning": "decide",
-   "example": "Ich kann mich nicht entscheiden.",
-   "translation": "I can't decide.",
+   "word": "entspannen",
+   "english": "relax",
+   "meaning": "relax",
+   "example": "Am Wochenende entspanne ich.",
+   "translation": "At the weekend I relax.",
+   "pattern": "Prefix ent-"
+  },
+  {
+   "word": "enttäuschen",
+   "english": "disappoint",
+   "meaning": "disappoint",
+   "example": "Der Film hat mich enttäuscht.",
+   "translation": "The film disappointed me.",
+   "pattern": "Prefix ent-"
+  },
+  {
+   "word": "entstehen",
+   "english": "arise",
+   "meaning": "arise",
+   "example": "Hier entsteht ein neues Haus.",
+   "translation": "A new house is being built here.",
+   "pattern": "Prefix ent-"
+  },
+  {
+   "word": "enthalten",
+   "english": "contain",
+   "meaning": "contain",
+   "example": "Das Essen enthält Nüsse.",
+   "translation": "The food contains nuts.",
+   "pattern": "Prefix ent-"
+  },
+  {
+   "word": "entlassen",
+   "english": "dismiss",
+   "meaning": "dismiss",
+   "example": "Die Firma entlässt hundert Mitarbeiter.",
+   "translation": "The company is dismissing a hundred employees.",
+   "pattern": "Prefix ent-"
+  },
+  {
+   "word": "entkommen",
+   "english": "escape",
+   "meaning": "escape",
+   "example": "Der Dieb ist entkommen.",
+   "translation": "The thief escaped.",
+   "pattern": "Prefix ent-"
+  },
+  {
+   "word": "entsprechen",
+   "english": "correspond",
+   "meaning": "correspond",
+   "example": "Das entspricht nicht der Wahrheit.",
+   "translation": "That doesn't correspond to the truth.",
+   "pattern": "Prefix ent-"
+  },
+  {
+   "word": "die Entfernung",
+   "english": "distance",
+   "meaning": "distance",
+   "example": "Die Entfernung ist zu groß.",
+   "translation": "The distance is too big.",
    "pattern": "Prefix ent-"
   }
  ],
@@ -3203,6 +3203,52 @@
     [
      "decide",
      "entscheiden"
+    ]
+   ]
+  },
+  {
+   "id": 50,
+   "pattern": "Prefix ent-",
+   "words": [
+    [
+     "develop",
+     "entwickeln"
+    ],
+    [
+     "apologise",
+     "entschuldigen"
+    ],
+    [
+     "relax",
+     "entspannen"
+    ],
+    [
+     "disappoint",
+     "enttäuschen"
+    ],
+    [
+     "arise",
+     "entstehen"
+    ],
+    [
+     "contain",
+     "enthalten"
+    ],
+    [
+     "dismiss",
+     "entlassen"
+    ],
+    [
+     "escape",
+     "entkommen"
+    ],
+    [
+     "correspond",
+     "entsprechen"
+    ],
+    [
+     "distance",
+     "die Entfernung"
     ]
    ]
   }
