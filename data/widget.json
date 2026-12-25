@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 11,
+ "today": 12,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "jemandem auf den Zahn fühlen",
+   "meaning": "to question someone closely",
+   "example": "Im Vorstellungsgespräch wollte der Chef ihn auf den Zahn fühlen.",
+   "translation": "In the job interview, the boss wanted to question him closely.",
+   "hint": "",
+   "date": "2026-12-25",
+   "time": "13:52",
+   "exam": false
+  },
   {
    "word": "sich an etwas gewöhnen",
    "meaning": "to get used to something",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-23",
    "time": "12:37",
-   "exam": false
-  },
-  {
-   "word": "reduzieren",
-   "meaning": "to reduce / to cut down",
-   "example": "Wir müssen den Energieverbrauch drastisch reduzieren.",
-   "translation": "We must drastically reduce energy consumption.",
-   "hint": "",
-   "date": "2026-12-23",
-   "time": "12:07",
    "exam": false
   }
  ],
