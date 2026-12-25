@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 2,
+ "today": 3,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "ausgebucht",
+   "meaning": "fully booked / reserved",
+   "example": "Das Hotel ist in den Ferien komplett ausgebucht.",
+   "translation": "The hotel is completely booked out during the holidays.",
+   "hint": "",
+   "date": "2026-12-25",
+   "time": "09:07",
+   "exam": false
+  },
   {
    "word": "genehmigen",
    "meaning": "approve / authorize",
@@ -395,97 +405,87 @@
    "date": "2026-12-22",
    "time": "11:39",
    "exam": true
-  },
-  {
-   "word": "hinzufügen",
-   "meaning": "to add",
-   "example": "Fügen Sie dem Teig zum Schluss etwas Zucker hinzu.",
-   "translation": "Finally, add a little sugar to the dough.",
-   "hint": "+ Dativ + Akkusativ",
-   "date": "2026-12-22",
-   "time": "11:39",
-   "exam": true
   }
  ],
  "patterns": [
   {
-   "word": "der Ring",
-   "english": "ring",
-   "meaning": "ring",
-   "example": "Er schenkt ihr einen Ring.",
-   "translation": "He gives her a ring.",
-   "pattern": "Same spelling in both languages"
-  },
-  {
-   "word": "das Tennis",
-   "english": "tennis",
-   "meaning": "tennis",
-   "example": "Am Samstag spiele ich Tennis.",
-   "translation": "I play tennis on Saturday.",
-   "pattern": "Same spelling in both languages"
-  },
-  {
-   "word": "der Euro",
-   "english": "Euro",
-   "meaning": "Euro",
-   "example": "Das kostet fünf Euro.",
-   "translation": "That costs five euros.",
-   "pattern": "Same spelling in both languages"
-  },
-  {
-   "word": "der August",
-   "english": "August",
-   "meaning": "August",
-   "example": "Im August haben wir Urlaub.",
-   "translation": "We're on holiday in August.",
-   "pattern": "Same spelling in both languages"
-  },
-  {
-   "word": "der September",
-   "english": "September",
-   "meaning": "September",
-   "example": "Die Schule beginnt im September.",
-   "translation": "School starts in September.",
-   "pattern": "Same spelling in both languages"
-  },
-  {
-   "word": "blind",
-   "english": "blind",
-   "meaning": "blind",
-   "example": "Der Mann ist blind.",
-   "translation": "The man is blind.",
-   "pattern": "Same spelling in both languages"
-  },
-  {
-   "word": "wild",
-   "english": "wild",
-   "meaning": "wild",
-   "example": "Die Kinder sind heute sehr wild.",
-   "translation": "The children are very wild today.",
-   "pattern": "Same spelling in both languages"
-  },
-  {
-   "word": "modern",
-   "english": "modern",
-   "meaning": "modern",
-   "example": "Die Küche ist sehr modern.",
-   "translation": "The kitchen is very modern.",
-   "pattern": "Same spelling in both languages"
-  },
-  {
-   "word": "der Kaffee",
-   "english": "coffee",
-   "meaning": "coffee",
-   "example": "Möchtest du einen Kaffee?",
-   "translation": "Would you like a coffee?",
+   "word": "das Haus",
+   "english": "house",
+   "meaning": "house",
+   "example": "Das Haus hat einen Garten.",
+   "translation": "The house has a garden.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "der Tee",
-   "english": "tea",
-   "meaning": "tea",
-   "example": "Ich trinke abends gern Tee.",
-   "translation": "I like drinking tea in the evening.",
+   "word": "der Garten",
+   "english": "garden",
+   "meaning": "garden",
+   "example": "Im Garten wachsen Tomaten.",
+   "translation": "Tomatoes grow in the garden.",
+   "pattern": "Almost the same spelling"
+  },
+  {
+   "word": "das Foto",
+   "english": "photo",
+   "meaning": "photo",
+   "example": "Kannst du ein Foto von uns machen?",
+   "translation": "Can you take a photo of us?",
+   "pattern": "Almost the same spelling"
+  },
+  {
+   "word": "das Telefon",
+   "english": "telephone",
+   "meaning": "telephone",
+   "example": "Das Telefon klingelt.",
+   "translation": "The phone is ringing.",
+   "pattern": "Almost the same spelling"
+  },
+  {
+   "word": "der Freund",
+   "english": "friend",
+   "meaning": "friend",
+   "example": "Mein Freund wohnt in Köln.",
+   "translation": "My friend lives in Cologne.",
+   "pattern": "Almost the same spelling"
+  },
+  {
+   "word": "die Mutter",
+   "english": "mother",
+   "meaning": "mother",
+   "example": "Meine Mutter kocht sehr gut.",
+   "translation": "My mother cooks very well.",
+   "pattern": "Almost the same spelling"
+  },
+  {
+   "word": "der Vater",
+   "english": "father",
+   "meaning": "father",
+   "example": "Mein Vater arbeitet als Ingenieur.",
+   "translation": "My father works as an engineer.",
+   "pattern": "Almost the same spelling"
+  },
+  {
+   "word": "die Schwester",
+   "english": "sister",
+   "meaning": "sister",
+   "example": "Meine Schwester studiert in Berlin.",
+   "translation": "My sister studies in Berlin.",
+   "pattern": "Almost the same spelling"
+  },
+  {
+   "word": "die Milch",
+   "english": "milk",
+   "meaning": "milk",
+   "example": "Ich trinke Kaffee mit Milch.",
+   "translation": "I drink coffee with milk.",
+   "pattern": "Almost the same spelling"
+  },
+  {
+   "word": "der Salat",
+   "english": "salad",
+   "meaning": "salad",
+   "example": "Zum Essen gibt es Salat.",
+   "translation": "There's salad with the meal.",
    "pattern": "Almost the same spelling"
   }
  ],
@@ -2559,6 +2559,52 @@
     [
      "tea",
      "der Tee"
+    ]
+   ]
+  },
+  {
+   "id": 45,
+   "pattern": "Almost the same spelling",
+   "words": [
+    [
+     "house",
+     "das Haus"
+    ],
+    [
+     "garden",
+     "der Garten"
+    ],
+    [
+     "photo",
+     "das Foto"
+    ],
+    [
+     "telephone",
+     "das Telefon"
+    ],
+    [
+     "friend",
+     "der Freund"
+    ],
+    [
+     "mother",
+     "die Mutter"
+    ],
+    [
+     "father",
+     "der Vater"
+    ],
+    [
+     "sister",
+     "die Schwester"
+    ],
+    [
+     "milk",
+     "die Milch"
+    ],
+    [
+     "salad",
+     "der Salat"
     ]
    ]
   }
