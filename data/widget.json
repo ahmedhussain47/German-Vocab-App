@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 3,
+ "today": 4,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "hingegen",
+   "meaning": "on the other hand / however",
+   "example": "Hingegen ist die Nachfrage in den letzten Monaten gesunken.",
+   "translation": "On the other hand, demand has fallen in recent months.",
+   "hint": "",
+   "date": "2026-12-25",
+   "time": "09:38",
+   "exam": false
+  },
   {
    "word": "ausgebucht",
    "meaning": "fully booked / reserved",
@@ -395,16 +405,6 @@
    "date": "2026-12-23",
    "time": "08:07",
    "exam": false
-  },
-  {
-   "word": "anhängen",
-   "meaning": "to append / to attach",
-   "example": "Ich hänge Ihnen die Rechnung als PDF an.",
-   "translation": "I am attaching the invoice as a PDF for you.",
-   "hint": "+ Dativ + Akkusativ",
-   "date": "2026-12-22",
-   "time": "11:39",
-   "exam": true
   }
  ],
  "patterns": [
