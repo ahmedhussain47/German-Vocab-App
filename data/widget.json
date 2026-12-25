@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "der Sturm",
-   "english": "storm",
-   "meaning": "storm",
-   "example": "Der Sturm war sehr stark.",
-   "translation": "The storm was very strong.",
+   "word": "beginnen",
+   "english": "begin",
+   "meaning": "begin",
+   "example": "Der Kurs beginnt im Mai.",
+   "translation": "The course begins in May.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "das Wetter",
-   "english": "weather",
-   "meaning": "weather",
-   "example": "Das Wetter ist heute schön.",
-   "translation": "The weather is nice today.",
+   "word": "schwimmen",
+   "english": "swim",
+   "meaning": "swim",
+   "example": "Im Sommer schwimmen wir im See.",
+   "translation": "In summer we swim in the lake.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "frei",
-   "english": "free",
-   "meaning": "free",
-   "example": "Ist der Platz frei?",
-   "translation": "Is this seat free?",
+   "word": "lernen",
+   "english": "learn",
+   "meaning": "learn",
+   "example": "Ich lerne jeden Tag Deutsch.",
+   "translation": "I learn German every day.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "neu",
-   "english": "new",
-   "meaning": "new",
-   "example": "Ich habe ein neues Handy.",
-   "translation": "I have a new phone.",
+   "word": "waschen",
+   "english": "wash",
+   "meaning": "wash",
+   "example": "Ich wasche das Auto.",
+   "translation": "I'm washing the car.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "jung",
-   "english": "young",
-   "meaning": "young",
-   "example": "Meine Eltern sind noch jung.",
-   "translation": "My parents are still young.",
+   "word": "senden",
+   "english": "send",
+   "meaning": "send",
+   "example": "Ich sende dir die Datei.",
+   "translation": "I'll send you the file.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "lang",
-   "english": "long",
-   "meaning": "long",
-   "example": "Die Reise war lang.",
-   "translation": "The journey was long.",
+   "word": "fallen",
+   "english": "fall",
+   "meaning": "fall",
+   "example": "Pass auf, nicht fallen!",
+   "translation": "Careful, don't fall!",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "hart",
-   "english": "hard",
-   "meaning": "hard",
-   "example": "Das Brot ist hart.",
-   "translation": "The bread is hard.",
+   "word": "küssen",
+   "english": "kiss",
+   "meaning": "kiss",
+   "example": "Sie küsst ihr Baby.",
+   "translation": "She kisses her baby.",
    "pattern": "Almost the same spelling"
   },
   {
-   "word": "kommen",
-   "english": "come",
-   "meaning": "come",
-   "example": "Kommst du morgen mit?",
-   "translation": "Are you coming along tomorrow?",
-   "pattern": "Almost the same spelling"
+   "word": "der Laptop",
+   "english": "laptop",
+   "meaning": "laptop",
+   "example": "Ich arbeite am Laptop.",
+   "translation": "I work on the laptop.",
+   "pattern": "International words: science and technology"
   },
   {
-   "word": "finden",
-   "english": "find",
-   "meaning": "find",
-   "example": "Ich kann meinen Schlüssel nicht finden.",
-   "translation": "I can't find my key.",
-   "pattern": "Almost the same spelling"
+   "word": "das Smartphone",
+   "english": "smartphone",
+   "meaning": "smartphone",
+   "example": "Mein Smartphone ist kaputt.",
+   "translation": "My smartphone is broken.",
+   "pattern": "International words: science and technology"
   },
   {
-   "word": "bringen",
-   "english": "bring",
-   "meaning": "bring",
-   "example": "Bring bitte Brot mit.",
-   "translation": "Please bring some bread.",
-   "pattern": "Almost the same spelling"
+   "word": "die App",
+   "english": "app",
+   "meaning": "app",
+   "example": "Lade dir die App herunter.",
+   "translation": "Download the app.",
+   "pattern": "International words: science and technology"
   }
  ],
  "batches": [
@@ -2743,6 +2743,52 @@
     [
      "bring",
      "bringen"
+    ]
+   ]
+  },
+  {
+   "id": 45,
+   "pattern": "Almost the same spelling + International words: science and technology",
+   "words": [
+    [
+     "begin",
+     "beginnen"
+    ],
+    [
+     "swim",
+     "schwimmen"
+    ],
+    [
+     "learn",
+     "lernen"
+    ],
+    [
+     "wash",
+     "waschen"
+    ],
+    [
+     "send",
+     "senden"
+    ],
+    [
+     "fall",
+     "fallen"
+    ],
+    [
+     "kiss",
+     "küssen"
+    ],
+    [
+     "laptop",
+     "der Laptop"
+    ],
+    [
+     "smartphone",
+     "das Smartphone"
+    ],
+    [
+     "app",
+     "die App"
     ]
    ]
   }
