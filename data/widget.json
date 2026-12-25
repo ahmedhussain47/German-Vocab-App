@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 9,
+ "today": 10,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "zugleich",
+   "meaning": "at the same time / meanwhile",
+   "example": "Zugleich müssen wir die Umweltauswirkungen berücksichtigen.",
+   "translation": "At the same time, we must consider the environmental impact.",
+   "hint": "",
+   "date": "2026-12-25",
+   "time": "12:38",
+   "exam": false
+  },
   {
    "word": "überzeugend",
    "meaning": "convincing / persuasive",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-23",
    "time": "11:37",
-   "exam": false
-  },
-  {
-   "word": "in Frage kommen",
-   "meaning": "be an option / be possible",
-   "example": "Für diese Stelle kommen nur Bewerber mit Erfahrung in Frage.",
-   "translation": "Only applicants with experience are being considered for this position.",
-   "hint": "",
-   "date": "2026-12-23",
-   "time": "11:07",
    "exam": false
   }
  ],
