@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 1,
+ "today": 2,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "genehmigen",
+   "meaning": "approve / authorize",
+   "example": "Die Behörde hat den Bauantrag genehmigt.",
+   "translation": "The authority approved the building application.",
+   "hint": "",
+   "date": "2026-12-25",
+   "time": "08:37",
+   "exam": false
+  },
   {
    "word": "die Datenlage",
    "meaning": "data situation / data availability",
@@ -394,16 +404,6 @@
    "hint": "+ Dativ + Akkusativ",
    "date": "2026-12-22",
    "time": "11:39",
-   "exam": true
-  },
-  {
-   "word": "geführt",
-   "meaning": "led / managed / guided",
-   "example": "Wir haben an einer geführten Tour durch das Museum teilgenommen.",
-   "translation": "We took part in a guided tour of the museum.",
-   "hint": "",
-   "date": "2026-12-22",
-   "time": "11:22",
    "exam": true
   }
  ],
