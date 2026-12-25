@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "bezahlen",
-   "english": "pay",
-   "meaning": "pay",
-   "example": "Kann ich mit Karte bezahlen?",
-   "translation": "Can I pay by card?",
+   "word": "beschützen",
+   "english": "protect",
+   "meaning": "protect",
+   "example": "Der Hund beschützt das Haus.",
+   "translation": "The dog protects the house.",
    "pattern": "Prefix be-"
   },
   {
-   "word": "beschreiben",
-   "english": "describe",
-   "meaning": "describe",
-   "example": "Kannst du den Mann beschreiben?",
-   "translation": "Can you describe the man?",
+   "word": "behandeln",
+   "english": "treat",
+   "meaning": "treat",
+   "example": "Der Arzt behandelt den Patienten.",
+   "translation": "The doctor treats the patient.",
    "pattern": "Prefix be-"
   },
   {
-   "word": "bestellen",
-   "english": "order",
-   "meaning": "order",
-   "example": "Ich bestelle eine Pizza.",
-   "translation": "I'm ordering a pizza.",
+   "word": "behalten",
+   "english": "keep",
+   "meaning": "keep",
+   "example": "Du kannst das Buch behalten.",
+   "translation": "You can keep the book.",
    "pattern": "Prefix be-"
   },
   {
-   "word": "bekommen",
-   "english": "receive",
-   "meaning": "receive",
-   "example": "Ich habe deinen Brief bekommen.",
-   "translation": "I received your letter.",
+   "word": "beschließen",
+   "english": "decide",
+   "meaning": "decide",
+   "example": "Wir haben beschlossen umzuziehen.",
+   "translation": "We've decided to move.",
    "pattern": "Prefix be-"
   },
   {
-   "word": "begreifen",
-   "english": "grasp",
-   "meaning": "grasp",
-   "example": "Ich begreife das nicht.",
-   "translation": "I don't grasp that.",
+   "word": "beschäftigt",
+   "english": "busy",
+   "meaning": "busy",
+   "example": "Ich bin gerade sehr beschäftigt.",
+   "translation": "I'm very busy right now.",
    "pattern": "Prefix be-"
   },
   {
-   "word": "bestätigen",
-   "english": "confirm",
-   "meaning": "confirm",
-   "example": "Bitte bestätigen Sie den Termin.",
-   "translation": "Please confirm the appointment.",
+   "word": "bekannt",
+   "english": "famous",
+   "meaning": "known, famous",
+   "example": "Der Sänger ist sehr bekannt.",
+   "translation": "The singer is very famous.",
    "pattern": "Prefix be-"
   },
   {
-   "word": "beraten",
-   "english": "advise",
-   "meaning": "advise",
-   "example": "Die Verkäuferin berät mich.",
-   "translation": "The saleswoman advises me.",
+   "word": "bequem",
+   "english": "comfortable",
+   "meaning": "comfortable",
+   "example": "Die Schuhe sind bequem.",
+   "translation": "The shoes are comfortable.",
    "pattern": "Prefix be-"
   },
   {
-   "word": "berichten",
-   "english": "report",
-   "meaning": "report",
-   "example": "Die Zeitung berichtet über den Unfall.",
-   "translation": "The newspaper reports on the accident.",
+   "word": "die Bedingung",
+   "english": "condition",
+   "meaning": "condition",
+   "example": "Unter einer Bedingung: du hilfst mir.",
+   "translation": "On one condition: you help me.",
    "pattern": "Prefix be-"
   },
   {
-   "word": "bewerten",
-   "english": "evaluate",
-   "meaning": "evaluate",
-   "example": "Bitte bewerten Sie unseren Service.",
-   "translation": "Please rate our service.",
+   "word": "die Bedeutung",
+   "english": "meaning",
+   "meaning": "meaning",
+   "example": "Was ist die Bedeutung dieses Wortes?",
+   "translation": "What is the meaning of this word?",
    "pattern": "Prefix be-"
   },
   {
-   "word": "bewerben",
-   "english": "apply",
-   "meaning": "apply",
-   "example": "Ich bewerbe mich um die Stelle.",
-   "translation": "I'm applying for the job.",
+   "word": "der Beruf",
+   "english": "job, profession",
+   "meaning": "job, profession",
+   "example": "Mein Beruf macht mir Spaß.",
+   "translation": "I enjoy my job.",
    "pattern": "Prefix be-"
   }
  ],
@@ -3019,6 +3019,52 @@
     [
      "apply",
      "bewerben"
+    ]
+   ]
+  },
+  {
+   "id": 48,
+   "pattern": "Prefix be-",
+   "words": [
+    [
+     "protect",
+     "beschützen"
+    ],
+    [
+     "treat",
+     "behandeln"
+    ],
+    [
+     "keep",
+     "behalten"
+    ],
+    [
+     "decide",
+     "beschließen"
+    ],
+    [
+     "busy",
+     "beschäftigt"
+    ],
+    [
+     "famous",
+     "bekannt"
+    ],
+    [
+     "comfortable",
+     "bequem"
+    ],
+    [
+     "condition",
+     "die Bedingung"
+    ],
+    [
+     "meaning",
+     "die Bedeutung"
+    ],
+    [
+     "job, profession",
+     "der Beruf"
     ]
    ]
   }
