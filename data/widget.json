@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 16,
+ "today": 17,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "demnach",
+   "meaning": "accordingly / therefore",
+   "example": "Das Wetter war schlecht; demnach blieben wir zu Hause.",
+   "translation": "The weather was bad; accordingly, we stayed at home.",
+   "hint": "",
+   "date": "2026-12-25",
+   "time": "16:37",
+   "exam": false
+  },
   {
    "word": "vorzugsweise",
    "meaning": "preferably",
@@ -395,98 +405,88 @@
    "date": "2026-12-23",
    "time": "15:22",
    "exam": false
-  },
-  {
-   "word": "die Kontroverse",
-   "meaning": "controversy / dispute",
-   "example": "Die Kontroverse um das neue Gesetz dauert schon Wochen an.",
-   "translation": "The controversy surrounding the new law has been going on for weeks.",
-   "hint": "Pl. die Kontroversen",
-   "date": "2026-12-23",
-   "time": "14:52",
-   "exam": false
   }
  ],
  "patterns": [
   {
-   "word": "der Akku",
-   "english": "battery",
-   "meaning": "battery",
-   "example": "Mein Akku ist fast leer.",
-   "translation": "My battery is almost empty.",
+   "word": "das Streaming",
+   "english": "streaming",
+   "meaning": "streaming",
+   "example": "Streaming ist billiger als Kino.",
+   "translation": "Streaming is cheaper than the cinema.",
    "pattern": "International words: science and technology"
   },
   {
-   "word": "das Video",
-   "english": "video",
-   "meaning": "video",
-   "example": "Hast du das Video gesehen?",
-   "translation": "Have you seen the video?",
+   "word": "die Mikrowelle",
+   "english": "microwave",
+   "meaning": "microwave",
+   "example": "Ich mache das Essen in der Mikrowelle warm.",
+   "translation": "I heat the food in the microwave.",
    "pattern": "International words: science and technology"
   },
   {
-   "word": "die Kamera",
-   "english": "camera",
-   "meaning": "camera",
-   "example": "Die Kamera macht tolle Fotos.",
-   "translation": "The camera takes great photos.",
+   "word": "das Navi",
+   "english": "navigation",
+   "meaning": "satnav",
+   "example": "Das Navi zeigt den Weg.",
+   "translation": "The satnav shows the way.",
    "pattern": "International words: science and technology"
   },
   {
-   "word": "der Roboter",
-   "english": "robot",
-   "meaning": "robot",
-   "example": "Der Roboter putzt den Boden.",
-   "translation": "The robot cleans the floor.",
-   "pattern": "International words: science and technology"
+   "word": "unklar",
+   "english": "unclear",
+   "meaning": "unclear",
+   "example": "Mir ist das noch unklar.",
+   "translation": "That is still unclear to me.",
+   "pattern": "Prefix un-"
   },
   {
-   "word": "die Digitalisierung",
-   "english": "digitalisation",
-   "meaning": "digitalisation",
-   "example": "Die Digitalisierung verändert die Arbeit.",
-   "translation": "Digitalisation is changing work.",
-   "pattern": "International words: science and technology"
+   "word": "unmöglich",
+   "english": "impossible",
+   "meaning": "impossible",
+   "example": "Das ist unmöglich!",
+   "translation": "That's impossible!",
+   "pattern": "Prefix un-"
   },
   {
-   "word": "die Daten",
-   "english": "data",
-   "meaning": "data",
-   "example": "Die Daten sind sicher gespeichert.",
-   "translation": "The data is stored safely.",
-   "pattern": "International words: science and technology"
+   "word": "unglücklich",
+   "english": "unhappy",
+   "meaning": "unhappy",
+   "example": "Er ist mit dem Job unglücklich.",
+   "translation": "He is unhappy with the job.",
+   "pattern": "Prefix un-"
   },
   {
-   "word": "das Netzwerk",
-   "english": "network",
-   "meaning": "network",
-   "example": "Das Netzwerk ist gerade langsam.",
-   "translation": "The network is slow right now.",
-   "pattern": "International words: science and technology"
+   "word": "unbekannt",
+   "english": "unknown",
+   "meaning": "unknown",
+   "example": "Der Täter ist noch unbekannt.",
+   "translation": "The culprit is still unknown.",
+   "pattern": "Prefix un-"
   },
   {
-   "word": "der Link",
-   "english": "link",
-   "meaning": "link",
-   "example": "Ich schicke dir den Link.",
-   "translation": "I'll send you the link.",
-   "pattern": "International words: science and technology"
+   "word": "unwichtig",
+   "english": "unimportant",
+   "meaning": "unimportant",
+   "example": "Das ist jetzt unwichtig.",
+   "translation": "That's unimportant now.",
+   "pattern": "Prefix un-"
   },
   {
-   "word": "der Chat",
-   "english": "chat",
-   "meaning": "chat",
-   "example": "Wir schreiben im Chat.",
-   "translation": "We're writing in the chat.",
-   "pattern": "International words: science and technology"
+   "word": "unfair",
+   "english": "unfair",
+   "meaning": "unfair",
+   "example": "Das ist total unfair!",
+   "translation": "That's totally unfair!",
+   "pattern": "Prefix un-"
   },
   {
-   "word": "das Konto",
-   "english": "account",
-   "meaning": "account",
-   "example": "Ich habe ein neues Konto erstellt.",
-   "translation": "I created a new account.",
-   "pattern": "International words: science and technology"
+   "word": "unabhängig",
+   "english": "independent",
+   "meaning": "independent",
+   "example": "Er möchte unabhängig sein.",
+   "translation": "He wants to be independent.",
+   "pattern": "Prefix un-"
   }
  ],
  "batches": [
@@ -2881,6 +2881,52 @@
     [
      "account",
      "das Konto"
+    ]
+   ]
+  },
+  {
+   "id": 46,
+   "pattern": "International words: science and technology + Prefix un-",
+   "words": [
+    [
+     "streaming",
+     "das Streaming"
+    ],
+    [
+     "microwave",
+     "die Mikrowelle"
+    ],
+    [
+     "navigation",
+     "das Navi"
+    ],
+    [
+     "unclear",
+     "unklar"
+    ],
+    [
+     "impossible",
+     "unmöglich"
+    ],
+    [
+     "unhappy",
+     "unglücklich"
+    ],
+    [
+     "unknown",
+     "unbekannt"
+    ],
+    [
+     "unimportant",
+     "unwichtig"
+    ],
+    [
+     "unfair",
+     "unfair"
+    ],
+    [
+     "independent",
+     "unabhängig"
     ]
    ]
   }
