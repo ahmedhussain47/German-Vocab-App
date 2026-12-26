@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 5,
+ "today": 6,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Unverträglichkeit",
+   "meaning": "intolerance / sensitivity",
+   "example": "Ich habe eine Laktoseunverträglichkeit und vertrage keine Milchprodukte.",
+   "translation": "I have lactose intolerance and cannot tolerate dairy products.",
+   "hint": "Pl. Unverträglichkeiten",
+   "date": "2026-12-26",
+   "time": "10:37",
+   "exam": false
+  },
   {
    "word": "Aufmerksamkeit schenken",
    "meaning": "to pay attention",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-24",
    "time": "10:09",
-   "exam": false
-  },
-  {
-   "word": "ausgewogen",
-   "meaning": "balanced / well-balanced",
-   "example": "Eine ausgewogene Ernährung beugt vielen Krankheiten vor.",
-   "translation": "A balanced diet prevents many diseases.",
-   "hint": "",
-   "date": "2026-12-24",
-   "time": "09:37",
    "exam": false
   }
  ],
