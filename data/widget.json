@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "überall",
-   "english": "everywhere",
-   "meaning": "everywhere",
-   "example": "Überall liegt Schnee.",
-   "translation": "There's snow everywhere.",
-   "pattern": "Prefix über-"
+   "word": "unterscheiden",
+   "english": "distinguish",
+   "meaning": "distinguish",
+   "example": "Die Zwillinge kann ich nicht unterscheiden.",
+   "translation": "I can't tell the twins apart.",
+   "pattern": "Prefix unter-"
   },
   {
-   "word": "überhaupt",
-   "english": "at all",
-   "meaning": "at all",
-   "example": "Ich habe überhaupt keine Zeit.",
-   "translation": "I have no time at all.",
-   "pattern": "Prefix über-"
+   "word": "unterschätzen",
+   "english": "underestimate",
+   "meaning": "underestimate",
+   "example": "Unterschätz ihn nicht!",
+   "translation": "Don't underestimate him!",
+   "pattern": "Prefix unter-"
   },
   {
-   "word": "überzeugt",
-   "english": "convinced",
-   "meaning": "convinced",
-   "example": "Ich bin davon überzeugt.",
-   "translation": "I'm convinced of it.",
-   "pattern": "Prefix über-"
+   "word": "der Unterschied",
+   "english": "difference",
+   "meaning": "difference",
+   "example": "Es gibt einen großen Unterschied.",
+   "translation": "There's a big difference.",
+   "pattern": "Prefix unter-"
   },
   {
-   "word": "übermorgen",
-   "english": "day after tomorrow",
-   "meaning": "day after tomorrow",
-   "example": "Übermorgen fliege ich nach Rom.",
-   "translation": "The day after tomorrow I'm flying to Rome.",
-   "pattern": "Prefix über-"
+   "word": "der Unterricht",
+   "english": "lesson, teaching",
+   "meaning": "lesson, teaching",
+   "example": "Der Unterricht beginnt um acht.",
+   "translation": "Lessons start at eight.",
+   "pattern": "Prefix unter-"
   },
   {
-   "word": "unterstützen",
+   "word": "die Unterschrift",
+   "english": "signature",
+   "meaning": "signature",
+   "example": "Hier fehlt Ihre Unterschrift.",
+   "translation": "Your signature is missing here.",
+   "pattern": "Prefix unter-"
+  },
+  {
+   "word": "die Unterstützung",
    "english": "support",
    "meaning": "support",
-   "example": "Meine Eltern unterstützen mich.",
-   "translation": "My parents support me.",
+   "example": "Danke für deine Unterstützung!",
+   "translation": "Thanks for your support!",
    "pattern": "Prefix unter-"
   },
   {
-   "word": "unterbrechen",
-   "english": "interrupt",
-   "meaning": "interrupt",
-   "example": "Bitte unterbrich mich nicht.",
-   "translation": "Please don't interrupt me.",
+   "word": "die Untersuchung",
+   "english": "examination",
+   "meaning": "examination",
+   "example": "Die Untersuchung dauert nicht lange.",
+   "translation": "The examination doesn't take long.",
    "pattern": "Prefix unter-"
   },
   {
-   "word": "unterschreiben",
-   "english": "sign",
-   "meaning": "sign",
-   "example": "Bitte unterschreiben Sie hier.",
-   "translation": "Please sign here.",
+   "word": "die Unterkunft",
+   "english": "accommodation",
+   "meaning": "accommodation",
+   "example": "Wir suchen eine günstige Unterkunft.",
+   "translation": "We're looking for cheap accommodation.",
    "pattern": "Prefix unter-"
   },
   {
-   "word": "untersuchen",
-   "english": "examine",
-   "meaning": "examine",
-   "example": "Der Arzt untersucht mich.",
-   "translation": "The doctor examines me.",
+   "word": "die Unterlagen",
+   "english": "documents",
+   "meaning": "documents",
+   "example": "Bringen Sie bitte alle Unterlagen mit.",
+   "translation": "Please bring all the documents.",
    "pattern": "Prefix unter-"
   },
   {
-   "word": "unterrichten",
-   "english": "teach",
-   "meaning": "teach",
-   "example": "Sie unterrichtet Deutsch.",
-   "translation": "She teaches German.",
-   "pattern": "Prefix unter-"
-  },
-  {
-   "word": "unterhalten",
-   "english": "talk, chat",
-   "meaning": "talk, chat",
-   "example": "Wir unterhalten uns über Fußball.",
-   "translation": "We're talking about football.",
+   "word": "die Unterhaltung",
+   "english": "conversation, entertainment",
+   "meaning": "conversation, entertainment",
+   "example": "Danke für die nette Unterhaltung.",
+   "translation": "Thanks for the nice conversation.",
    "pattern": "Prefix unter-"
   }
  ],
@@ -3617,6 +3617,52 @@
     [
      "talk, chat",
      "unterhalten"
+    ]
+   ]
+  },
+  {
+   "id": 56,
+   "pattern": "Prefix unter-",
+   "words": [
+    [
+     "distinguish",
+     "unterscheiden"
+    ],
+    [
+     "underestimate",
+     "unterschätzen"
+    ],
+    [
+     "difference",
+     "der Unterschied"
+    ],
+    [
+     "lesson, teaching",
+     "der Unterricht"
+    ],
+    [
+     "signature",
+     "die Unterschrift"
+    ],
+    [
+     "support",
+     "die Unterstützung"
+    ],
+    [
+     "examination",
+     "die Untersuchung"
+    ],
+    [
+     "accommodation",
+     "die Unterkunft"
+    ],
+    [
+     "documents",
+     "die Unterlagen"
+    ],
+    [
+     "conversation, entertainment",
+     "die Unterhaltung"
     ]
    ]
   }
