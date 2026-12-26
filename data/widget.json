@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "vorhersagen",
-   "english": "predict",
-   "meaning": "predict",
-   "example": "Für morgen ist Regen vorhergesagt.",
-   "translation": "Rain is predicted for tomorrow.",
+   "word": "vorgestern",
+   "english": "day before yesterday",
+   "meaning": "day before yesterday",
+   "example": "Vorgestern war ich krank.",
+   "translation": "The day before yesterday I was ill.",
    "pattern": "Prefix vor-"
   },
   {
-   "word": "der Vorschlag",
-   "english": "proposal",
-   "meaning": "proposal",
-   "example": "Das ist ein guter Vorschlag.",
-   "translation": "That's a good suggestion.",
+   "word": "vorher",
+   "english": "before, earlier",
+   "meaning": "before, earlier",
+   "example": "Ruf mich vorher an.",
+   "translation": "Call me beforehand.",
    "pattern": "Prefix vor-"
   },
   {
-   "word": "die Vorbereitung",
-   "english": "preparation",
-   "meaning": "preparation",
-   "example": "Die Vorbereitung dauert eine Stunde.",
-   "translation": "The preparation takes an hour.",
+   "word": "vorläufig",
+   "english": "temporary",
+   "meaning": "temporary",
+   "example": "Das ist nur eine vorläufige Lösung.",
+   "translation": "That's only a temporary solution.",
    "pattern": "Prefix vor-"
   },
   {
-   "word": "das Vorurteil",
-   "english": "prejudice",
-   "meaning": "prejudice",
-   "example": "Wir müssen gegen Vorurteile kämpfen.",
-   "translation": "We must fight against prejudice.",
+   "word": "vorbei",
+   "english": "past",
+   "meaning": "over",
+   "example": "Der Sommer ist vorbei.",
+   "translation": "Summer is over.",
    "pattern": "Prefix vor-"
   },
   {
-   "word": "der Vorname",
-   "english": "first name",
-   "meaning": "first name",
-   "example": "Wie ist Ihr Vorname?",
-   "translation": "What is your first name?",
-   "pattern": "Prefix vor-"
+   "word": "nachdenken",
+   "english": "think about",
+   "meaning": "think about",
+   "example": "Ich muss darüber nachdenken.",
+   "translation": "I have to think about it.",
+   "pattern": "Prefix nach-"
   },
   {
-   "word": "die Vorlesung",
-   "english": "lecture",
-   "meaning": "lecture",
-   "example": "Die Vorlesung beginnt um zehn.",
-   "translation": "The lecture begins at ten.",
-   "pattern": "Prefix vor-"
+   "word": "nachfragen",
+   "english": "ask again",
+   "meaning": "ask again",
+   "example": "Ich frage morgen noch mal nach.",
+   "translation": "I'll ask again tomorrow.",
+   "pattern": "Prefix nach-"
   },
   {
-   "word": "die Vorstellung",
-   "english": "idea, imagination",
-   "meaning": "idea, imagination",
-   "example": "Ich habe keine Vorstellung davon.",
-   "translation": "I have no idea about it.",
-   "pattern": "Prefix vor-"
+   "word": "nachweisen",
+   "english": "prove",
+   "meaning": "prove",
+   "example": "Das kann man nicht nachweisen.",
+   "translation": "That can't be proven.",
+   "pattern": "Prefix nach-"
   },
   {
-   "word": "die Vorschrift",
-   "english": "regulation",
-   "meaning": "regulation",
-   "example": "Das ist gegen die Vorschrift.",
-   "translation": "That's against the regulation.",
-   "pattern": "Prefix vor-"
+   "word": "der Nachmittag",
+   "english": "afternoon",
+   "meaning": "afternoon",
+   "example": "Am Nachmittag gehe ich schwimmen.",
+   "translation": "In the afternoon I go swimming.",
+   "pattern": "Prefix nach-"
   },
   {
-   "word": "der Vorrat",
-   "english": "supply, stock",
-   "meaning": "supply, stock",
-   "example": "Wir haben genug Vorrat für eine Woche.",
-   "translation": "We have enough supplies for a week.",
-   "pattern": "Prefix vor-"
+   "word": "der Nachbar",
+   "english": "neighbour",
+   "meaning": "neighbour",
+   "example": "Unser Nachbar ist sehr nett.",
+   "translation": "Our neighbour is very nice.",
+   "pattern": "Prefix nach-"
   },
   {
-   "word": "vorsichtig",
-   "english": "careful",
-   "meaning": "careful",
-   "example": "Fahr bitte vorsichtig!",
-   "translation": "Please drive carefully!",
-   "pattern": "Prefix vor-"
+   "word": "die Nachricht",
+   "english": "message, news",
+   "meaning": "message, news",
+   "example": "Hast du meine Nachricht gelesen?",
+   "translation": "Did you read my message?",
+   "pattern": "Prefix nach-"
   }
  ],
  "batches": [
@@ -3755,6 +3755,52 @@
     [
      "careful",
      "vorsichtig"
+    ]
+   ]
+  },
+  {
+   "id": 57,
+   "pattern": "Prefix vor- + Prefix nach-",
+   "words": [
+    [
+     "day before yesterday",
+     "vorgestern"
+    ],
+    [
+     "before, earlier",
+     "vorher"
+    ],
+    [
+     "temporary",
+     "vorläufig"
+    ],
+    [
+     "past",
+     "vorbei"
+    ],
+    [
+     "think about",
+     "nachdenken"
+    ],
+    [
+     "ask again",
+     "nachfragen"
+    ],
+    [
+     "prove",
+     "nachweisen"
+    ],
+    [
+     "afternoon",
+     "der Nachmittag"
+    ],
+    [
+     "neighbour",
+     "der Nachbar"
+    ],
+    [
+     "message, news",
+     "die Nachricht"
     ]
    ]
   }
