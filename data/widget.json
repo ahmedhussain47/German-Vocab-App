@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 9,
+ "today": 10,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "zunächst",
+   "meaning": "first / to begin with",
+   "example": "Zunächst sollten wir die Ursachen des Problems analysieren.",
+   "translation": "First, we should analyze the causes of the problem.",
+   "hint": "",
+   "date": "2026-12-26",
+   "time": "12:37",
+   "exam": false
+  },
   {
    "word": "zudem",
    "meaning": "furthermore / in addition",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-24",
    "time": "12:07",
-   "exam": false
-  },
-  {
-   "word": "die Infrastruktur",
-   "meaning": "infrastructure / basic facilities",
-   "example": "Die Infrastruktur in der Stadt muss dringend modernisiert werden.",
-   "translation": "The infrastructure in the city urgently needs to be modernized.",
-   "hint": "Pl. die Infrastrukturen",
-   "date": "2026-12-24",
-   "time": "11:37",
    "exam": false
   }
  ],
