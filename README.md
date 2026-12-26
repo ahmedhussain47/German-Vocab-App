@@ -138,7 +138,7 @@ so the queue and history survive between runs.
 3. Optional: override the defaults under **Settings → Secrets and variables → Actions →
    Variables**: `LLM_MODEL`, `LLM_FALLBACK_MODELS`, `DAILY_START_TIME`, `DAILY_END_TIME`,
    `DAILY_WORD_LIMIT`, `REVIEW_END_TIME`, `REVIEW_INTERVAL_MINUTES`. Without variables, the
-   workflow uses the model chain from [Model choice](#model-choice), new words 08:00–17:40,
+   workflow uses the model chain from [Model choice](#model-choice), new words 08:00–14:10,
    20 per day, and repeats every 15 minutes until 00:00. If you set `LLM_MODEL` as a variable
    earlier, update or delete it, otherwise it overrides the new default.
 4. Check **Settings → Actions → General → Workflow permissions** allows "Read and write
@@ -176,8 +176,8 @@ The app filters the ticks itself:
 
 | Berlin time | What is sent |
 |---|---|
-| 08:00 – 17:40 (`DAILY_START_TIME`–`DAILY_END_TIME`) | A **new word** every 30 minutes (at least 25 minutes apart) until `DAILY_WORD_LIMIT` (20) is reached: 08:07, 08:37, … 17:37 |
-| After the 20th word (or after 17:40) until 00:00 (`REVIEW_END_TIME`) | A **repeat** of one of today's words every 15 minutes (`REVIEW_INTERVAL_MINUTES`): 17:52, 18:07, … 23:52 |
+| 08:00 – 14:10 (`DAILY_START_TIME`–`DAILY_END_TIME`) | A **new word** every 30 minutes (at least 25 minutes apart) until `DAILY_WORD_LIMIT` (13) is reached: 08:07, 08:37, … 14:07 |
+| After the 13th word (or after 14:10) until 00:00 (`REVIEW_END_TIME`) | A **repeat** of one of today's words every 15 minutes (`REVIEW_INTERVAL_MINUTES`): 14:22, 14:37, … 23:52 |
 
 Repeats are marked "🔁 Wiederholung". They go through today's words, least repeated first,
 so all 20 come back once (about 25 repeats per evening) before any comes back twice. Repeats

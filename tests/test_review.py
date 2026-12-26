@@ -60,6 +60,23 @@ def test_full_day_20_new_words_then_reviews_every_15_minutes_until_midnight(rcfg
     assert all(r.exit_code == 0 for _, r in results)
 
 
+def test_13_new_words_every_30_minutes_then_reviews_rest_of_the_day(rcfg, db):
+    cfg = rcfg.model_copy(update={"daily_word_limit": 13, "daily_end_time": "14:10"})
+    fill(db, 50)
+    agent, clock, _ = make_agent(cfg, db)
+    results = run_day(agent, clock)
+    sent = [(t, r) for t, r in results if r.action == "sent"]
+    new = [t for t, r in sent if not r.reason.startswith("review")]
+    reviews = [t for t, r in sent if r.reason.startswith("review")]
+    assert len(new) == 13
+    assert {b - a for a, b in itertools.pairwise(new)} == {timedelta(minutes=30)}
+    assert (new[0].strftime("%H:%M"), new[-1].strftime("%H:%M")) == ("08:07", "14:07")
+    assert reviews[0].strftime("%H:%M") == "14:22"
+    assert reviews[-1].strftime("%H:%M") == "23:52"
+    assert {b - a for a, b in itertools.pairwise(reviews)} == {timedelta(minutes=15)}
+    assert len(reviews) == 39
+
+
 def test_reviews_cover_every_word_of_today_before_repeating_any(rcfg, db):
     fill(db, 50)
     agent, clock, _ = make_agent(rcfg, db)
