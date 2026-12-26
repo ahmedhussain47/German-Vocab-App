@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 6,
+ "today": 7,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "sich beschweren über",
+   "meaning": "complain about",
+   "example": "Er beschwert sich ständig über die schlechte Qualität des Essens.",
+   "translation": "He constantly complains about the poor quality of the food.",
+   "hint": "über + Akkusativ",
+   "date": "2026-12-26",
+   "time": "11:07",
+   "exam": false
+  },
   {
    "word": "die Unverträglichkeit",
    "meaning": "intolerance / sensitivity",
@@ -395,97 +405,87 @@
    "date": "2026-12-24",
    "time": "10:37",
    "exam": false
-  },
-  {
-   "word": "vermutlich",
-   "meaning": "probably / presumably",
-   "example": "Vermutlich kommt der Zug wegen des Schnees zu spät.",
-   "translation": "Presumably, the train is late because of the snow.",
-   "hint": "",
-   "date": "2026-12-24",
-   "time": "10:09",
-   "exam": false
   }
  ],
  "patterns": [
   {
-   "word": "die Erkältung",
-   "english": "cold",
-   "meaning": "cold",
-   "example": "Ich habe eine Erkältung.",
-   "translation": "I have a cold.",
-   "pattern": "Prefix er-"
-  },
-  {
-   "word": "der Erwachsene",
-   "english": "adult",
-   "meaning": "adult",
-   "example": "Der Eintritt für Erwachsene kostet zehn Euro.",
-   "translation": "Admission for adults costs ten euros.",
-   "pattern": "Prefix er-"
-  },
-  {
-   "word": "erfolgreich",
-   "english": "successful",
-   "meaning": "successful",
-   "example": "Das Projekt war erfolgreich.",
-   "translation": "The project was successful.",
-   "pattern": "Prefix er-"
-  },
-  {
-   "word": "zerstören",
-   "english": "destroy",
-   "meaning": "destroy",
-   "example": "Der Sturm hat das Dach zerstört.",
-   "translation": "The storm destroyed the roof.",
-   "pattern": "Prefix zer-"
-  },
-  {
-   "word": "zerbrechen",
-   "english": "break (into pieces)",
-   "meaning": "break (into pieces)",
-   "example": "Das Glas ist zerbrochen.",
-   "translation": "The glass broke.",
-   "pattern": "Prefix zer-"
-  },
-  {
-   "word": "die Zerstörung",
-   "english": "destruction",
-   "meaning": "destruction",
-   "example": "Die Zerstörung der Natur ist schlimm.",
-   "translation": "The destruction of nature is terrible.",
-   "pattern": "Prefix zer-"
-  },
-  {
-   "word": "das Gebäude",
-   "english": "building",
-   "meaning": "building",
-   "example": "Das Gebäude hat zehn Etagen.",
-   "translation": "The building has ten floors.",
+   "word": "das Geschenk",
+   "english": "gift",
+   "meaning": "gift",
+   "example": "Das Geschenk ist für dich.",
+   "translation": "The gift is for you.",
    "pattern": "Prefix ge-"
   },
   {
-   "word": "gehören",
-   "english": "belong",
-   "meaning": "belong",
-   "example": "Wem gehört die Tasche?",
-   "translation": "Whose bag is this?",
+   "word": "das Geschäft",
+   "english": "shop, business",
+   "meaning": "shop, business",
+   "example": "Das Geschäft öffnet um neun.",
+   "translation": "The shop opens at nine.",
    "pattern": "Prefix ge-"
   },
   {
-   "word": "gefallen",
-   "english": "like, please",
-   "meaning": "like, please",
-   "example": "Das Kleid gefällt mir.",
-   "translation": "I like the dress.",
+   "word": "die Geschichte",
+   "english": "story, history",
+   "meaning": "story, history",
+   "example": "Erzähl mir eine Geschichte.",
+   "translation": "Tell me a story.",
    "pattern": "Prefix ge-"
   },
   {
-   "word": "der Geburtstag",
-   "english": "birthday",
-   "meaning": "birthday",
-   "example": "Alles Gute zum Geburtstag!",
-   "translation": "Happy birthday!",
+   "word": "das Gespräch",
+   "english": "conversation",
+   "meaning": "conversation",
+   "example": "Wir hatten ein langes Gespräch.",
+   "translation": "We had a long conversation.",
+   "pattern": "Prefix ge-"
+  },
+  {
+   "word": "das Gericht",
+   "english": "dish, meal",
+   "meaning": "dish, meal",
+   "example": "Das Gericht ist sehr scharf.",
+   "translation": "The dish is very spicy.",
+   "pattern": "Prefix ge-"
+  },
+  {
+   "word": "das Gemüse",
+   "english": "vegetables",
+   "meaning": "vegetables",
+   "example": "Ich esse viel Gemüse.",
+   "translation": "I eat a lot of vegetables.",
+   "pattern": "Prefix ge-"
+  },
+  {
+   "word": "das Getränk",
+   "english": "drink",
+   "meaning": "drink",
+   "example": "Getränke sind im Preis enthalten.",
+   "translation": "Drinks are included in the price.",
+   "pattern": "Prefix ge-"
+  },
+  {
+   "word": "das Gepäck",
+   "english": "luggage",
+   "meaning": "luggage",
+   "example": "Mein Gepäck ist zu schwer.",
+   "translation": "My luggage is too heavy.",
+   "pattern": "Prefix ge-"
+  },
+  {
+   "word": "die Gefahr",
+   "english": "danger",
+   "meaning": "danger",
+   "example": "Hier besteht Lebensgefahr.",
+   "translation": "There is danger to life here.",
+   "pattern": "Prefix ge-"
+  },
+  {
+   "word": "die Gesellschaft",
+   "english": "society",
+   "meaning": "society",
+   "example": "Wir leben in einer offenen Gesellschaft.",
+   "translation": "We live in an open society.",
    "pattern": "Prefix ge-"
   }
  ],
@@ -3387,6 +3387,52 @@
     [
      "birthday",
      "der Geburtstag"
+    ]
+   ]
+  },
+  {
+   "id": 53,
+   "pattern": "Prefix ge-",
+   "words": [
+    [
+     "gift",
+     "das Geschenk"
+    ],
+    [
+     "shop, business",
+     "das Geschäft"
+    ],
+    [
+     "story, history",
+     "die Geschichte"
+    ],
+    [
+     "conversation",
+     "das Gespräch"
+    ],
+    [
+     "dish, meal",
+     "das Gericht"
+    ],
+    [
+     "vegetables",
+     "das Gemüse"
+    ],
+    [
+     "drink",
+     "das Getränk"
+    ],
+    [
+     "luggage",
+     "das Gepäck"
+    ],
+    [
+     "danger",
+     "die Gefahr"
+    ],
+    [
+     "society",
+     "die Gesellschaft"
     ]
    ]
   }
