@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 12,
+ "today": 13,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "befürchten",
+   "meaning": "fear / be afraid that",
+   "example": "Viele befürchten, dass die Steuern nächstes Jahr steigen.",
+   "translation": "Many fear that taxes will rise next year.",
+   "hint": "",
+   "date": "2026-12-26",
+   "time": "14:07",
+   "exam": false
+  },
   {
    "word": "der Engpass",
    "meaning": "bottleneck / shortage",
@@ -395,97 +405,87 @@
    "date": "2026-12-24",
    "time": "13:37",
    "exam": false
-  },
-  {
-   "word": "mittlerweile",
-   "meaning": "meanwhile / by now",
-   "example": "Mittlerweile nutzen mehr Menschen das Fahrrad für den Weg zur Arbeit.",
-   "translation": "Meanwhile, more people are using bicycles to get to work.",
-   "hint": "",
-   "date": "2026-12-24",
-   "time": "13:09",
-   "exam": false
   }
  ],
  "patterns": [
   {
-   "word": "gemeinsam",
-   "english": "together",
-   "meaning": "together",
-   "example": "Wir kochen gemeinsam.",
-   "translation": "We cook together.",
-   "pattern": "Prefix ge-"
-  },
-  {
-   "word": "das Missverständnis",
-   "english": "misunderstanding",
-   "meaning": "misunderstanding",
-   "example": "Das war ein Missverständnis.",
-   "translation": "That was a misunderstanding.",
-   "pattern": "Prefix miss-"
-  },
-  {
-   "word": "der Missbrauch",
-   "english": "abuse",
-   "meaning": "abuse",
-   "example": "Der Missbrauch von Daten ist verboten.",
-   "translation": "The misuse of data is forbidden.",
-   "pattern": "Prefix miss-"
-  },
-  {
-   "word": "das Misstrauen",
-   "english": "distrust",
-   "meaning": "distrust",
-   "example": "Er hat großes Misstrauen.",
-   "translation": "He has great distrust.",
-   "pattern": "Prefix miss-"
-  },
-  {
-   "word": "misstrauisch",
-   "english": "distrustful",
-   "meaning": "distrustful",
-   "example": "Die Katze ist misstrauisch.",
-   "translation": "The cat is distrustful.",
-   "pattern": "Prefix miss-"
-  },
-  {
-   "word": "missbrauchen",
-   "english": "misuse",
-   "meaning": "misuse",
-   "example": "Er hat ihr Vertrauen missbraucht.",
-   "translation": "He abused her trust.",
-   "pattern": "Prefix miss-"
-  },
-  {
-   "word": "übersetzen",
-   "english": "translate",
-   "meaning": "translate",
-   "example": "Kannst du den Text übersetzen?",
-   "translation": "Can you translate the text?",
+   "word": "überlegen",
+   "english": "consider",
+   "meaning": "consider",
+   "example": "Ich muss mir das überlegen.",
+   "translation": "I have to think about it.",
    "pattern": "Prefix über-"
   },
   {
-   "word": "überzeugen",
-   "english": "convince",
-   "meaning": "convince",
-   "example": "Seine Argumente überzeugen mich.",
-   "translation": "His arguments convince me.",
+   "word": "überweisen",
+   "english": "transfer (money)",
+   "meaning": "transfer (money)",
+   "example": "Ich überweise dir das Geld.",
+   "translation": "I'll transfer the money to you.",
    "pattern": "Prefix über-"
   },
   {
-   "word": "überraschen",
+   "word": "übernehmen",
+   "english": "take over",
+   "meaning": "take over",
+   "example": "Sie übernimmt die Leitung.",
+   "translation": "She takes over the management.",
+   "pattern": "Prefix über-"
+  },
+  {
+   "word": "übernachten",
+   "english": "spend the night",
+   "meaning": "spend the night",
+   "example": "Wir übernachten im Hotel.",
+   "translation": "We spend the night in the hotel.",
+   "pattern": "Prefix über-"
+  },
+  {
+   "word": "überleben",
+   "english": "survive",
+   "meaning": "survive",
+   "example": "Alle haben den Unfall überlebt.",
+   "translation": "Everyone survived the accident.",
+   "pattern": "Prefix über-"
+  },
+  {
+   "word": "übertreiben",
+   "english": "exaggerate",
+   "meaning": "exaggerate",
+   "example": "Jetzt übertreibst du!",
+   "translation": "Now you're exaggerating!",
+   "pattern": "Prefix über-"
+  },
+  {
+   "word": "die Überstunde",
+   "english": "overtime",
+   "meaning": "overtime",
+   "example": "Ich mache heute zwei Überstunden.",
+   "translation": "I'm doing two hours of overtime today.",
+   "pattern": "Prefix über-"
+  },
+  {
+   "word": "die Überraschung",
    "english": "surprise",
    "meaning": "surprise",
-   "example": "Wir wollen sie überraschen.",
-   "translation": "We want to surprise her.",
+   "example": "Das ist eine schöne Überraschung!",
+   "translation": "That's a nice surprise!",
    "pattern": "Prefix über-"
   },
   {
-   "word": "überprüfen",
-   "english": "check",
-   "meaning": "check",
-   "example": "Bitte überprüfen Sie Ihre Daten.",
-   "translation": "Please check your details.",
+   "word": "die Übersetzung",
+   "english": "translation",
+   "meaning": "translation",
+   "example": "Die Übersetzung ist sehr gut.",
+   "translation": "The translation is very good.",
+   "pattern": "Prefix über-"
+  },
+  {
+   "word": "die Überweisung",
+   "english": "transfer",
+   "meaning": "transfer",
+   "example": "Die Überweisung dauert einen Tag.",
+   "translation": "The transfer takes one day.",
    "pattern": "Prefix über-"
   }
  ],
@@ -3525,6 +3525,52 @@
     [
      "check",
      "überprüfen"
+    ]
+   ]
+  },
+  {
+   "id": 55,
+   "pattern": "Prefix über-",
+   "words": [
+    [
+     "consider",
+     "überlegen"
+    ],
+    [
+     "transfer (money)",
+     "überweisen"
+    ],
+    [
+     "take over",
+     "übernehmen"
+    ],
+    [
+     "spend the night",
+     "übernachten"
+    ],
+    [
+     "survive",
+     "überleben"
+    ],
+    [
+     "exaggerate",
+     "übertreiben"
+    ],
+    [
+     "overtime",
+     "die Überstunde"
+    ],
+    [
+     "surprise",
+     "die Überraschung"
+    ],
+    [
+     "translation",
+     "die Übersetzung"
+    ],
+    [
+     "transfer",
+     "die Überweisung"
     ]
    ]
   }
