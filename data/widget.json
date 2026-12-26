@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "unterscheiden",
-   "english": "distinguish",
-   "meaning": "distinguish",
-   "example": "Die Zwillinge kann ich nicht unterscheiden.",
-   "translation": "I can't tell the twins apart.",
+   "word": "die Unterwäsche",
+   "english": "underwear",
+   "meaning": "underwear",
+   "example": "Die Unterwäsche liegt im Schrank.",
+   "translation": "The underwear is in the wardrobe.",
    "pattern": "Prefix unter-"
   },
   {
-   "word": "unterschätzen",
-   "english": "underestimate",
-   "meaning": "underestimate",
-   "example": "Unterschätz ihn nicht!",
-   "translation": "Don't underestimate him!",
+   "word": "unterwegs",
+   "english": "on the way",
+   "meaning": "on the way",
+   "example": "Ich bin gerade unterwegs.",
+   "translation": "I'm on the way right now.",
    "pattern": "Prefix unter-"
   },
   {
-   "word": "der Unterschied",
-   "english": "difference",
-   "meaning": "difference",
-   "example": "Es gibt einen großen Unterschied.",
-   "translation": "There's a big difference.",
+   "word": "unterschiedlich",
+   "english": "different",
+   "meaning": "different",
+   "example": "Wir haben unterschiedliche Meinungen.",
+   "translation": "We have different opinions.",
    "pattern": "Prefix unter-"
   },
   {
-   "word": "der Unterricht",
-   "english": "lesson, teaching",
-   "meaning": "lesson, teaching",
-   "example": "Der Unterricht beginnt um acht.",
-   "translation": "Lessons start at eight.",
-   "pattern": "Prefix unter-"
+   "word": "vorbereiten",
+   "english": "prepare",
+   "meaning": "prepare",
+   "example": "Ich bereite das Essen vor.",
+   "translation": "I'm preparing the food.",
+   "pattern": "Prefix vor-"
   },
   {
-   "word": "die Unterschrift",
-   "english": "signature",
-   "meaning": "signature",
-   "example": "Hier fehlt Ihre Unterschrift.",
-   "translation": "Your signature is missing here.",
-   "pattern": "Prefix unter-"
+   "word": "der Vorteil",
+   "english": "advantage",
+   "meaning": "advantage",
+   "example": "Das hat viele Vorteile.",
+   "translation": "That has many advantages.",
+   "pattern": "Prefix vor-"
   },
   {
-   "word": "die Unterstützung",
-   "english": "support",
-   "meaning": "support",
-   "example": "Danke für deine Unterstützung!",
-   "translation": "Thanks for your support!",
-   "pattern": "Prefix unter-"
+   "word": "vorstellen",
+   "english": "introduce",
+   "meaning": "introduce",
+   "example": "Darf ich mich vorstellen?",
+   "translation": "May I introduce myself?",
+   "pattern": "Prefix vor-"
   },
   {
-   "word": "die Untersuchung",
-   "english": "examination",
-   "meaning": "examination",
-   "example": "Die Untersuchung dauert nicht lange.",
-   "translation": "The examination doesn't take long.",
-   "pattern": "Prefix unter-"
+   "word": "vorschlagen",
+   "english": "suggest",
+   "meaning": "suggest",
+   "example": "Ich schlage einen Spaziergang vor.",
+   "translation": "I suggest a walk.",
+   "pattern": "Prefix vor-"
   },
   {
-   "word": "die Unterkunft",
-   "english": "accommodation",
-   "meaning": "accommodation",
-   "example": "Wir suchen eine günstige Unterkunft.",
-   "translation": "We're looking for cheap accommodation.",
-   "pattern": "Prefix unter-"
+   "word": "vorlesen",
+   "english": "read aloud",
+   "meaning": "read aloud",
+   "example": "Papa liest eine Geschichte vor.",
+   "translation": "Dad reads a story aloud.",
+   "pattern": "Prefix vor-"
   },
   {
-   "word": "die Unterlagen",
-   "english": "documents",
-   "meaning": "documents",
-   "example": "Bringen Sie bitte alle Unterlagen mit.",
-   "translation": "Please bring all the documents.",
-   "pattern": "Prefix unter-"
+   "word": "vorhaben",
+   "english": "intend",
+   "meaning": "plan",
+   "example": "Was hast du heute vor?",
+   "translation": "What are you planning today?",
+   "pattern": "Prefix vor-"
   },
   {
-   "word": "die Unterhaltung",
-   "english": "conversation, entertainment",
-   "meaning": "conversation, entertainment",
-   "example": "Danke für die nette Unterhaltung.",
-   "translation": "Thanks for the nice conversation.",
-   "pattern": "Prefix unter-"
+   "word": "vorkommen",
+   "english": "happen",
+   "meaning": "happen",
+   "example": "Das kommt oft vor.",
+   "translation": "That happens often.",
+   "pattern": "Prefix vor-"
   }
  ],
  "batches": [
@@ -3663,6 +3663,52 @@
     [
      "conversation, entertainment",
      "die Unterhaltung"
+    ]
+   ]
+  },
+  {
+   "id": 56,
+   "pattern": "Prefix unter- + Prefix vor-",
+   "words": [
+    [
+     "underwear",
+     "die Unterwäsche"
+    ],
+    [
+     "on the way",
+     "unterwegs"
+    ],
+    [
+     "different",
+     "unterschiedlich"
+    ],
+    [
+     "prepare",
+     "vorbereiten"
+    ],
+    [
+     "advantage",
+     "der Vorteil"
+    ],
+    [
+     "introduce",
+     "vorstellen"
+    ],
+    [
+     "suggest",
+     "vorschlagen"
+    ],
+    [
+     "read aloud",
+     "vorlesen"
+    ],
+    [
+     "intend",
+     "vorhaben"
+    ],
+    [
+     "happen",
+     "vorkommen"
     ]
    ]
   }
