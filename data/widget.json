@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "die Unterwäsche",
-   "english": "underwear",
-   "meaning": "underwear",
-   "example": "Die Unterwäsche liegt im Schrank.",
-   "translation": "The underwear is in the wardrobe.",
-   "pattern": "Prefix unter-"
-  },
-  {
-   "word": "unterwegs",
-   "english": "on the way",
-   "meaning": "on the way",
-   "example": "Ich bin gerade unterwegs.",
-   "translation": "I'm on the way right now.",
-   "pattern": "Prefix unter-"
-  },
-  {
-   "word": "unterschiedlich",
-   "english": "different",
-   "meaning": "different",
-   "example": "Wir haben unterschiedliche Meinungen.",
-   "translation": "We have different opinions.",
-   "pattern": "Prefix unter-"
-  },
-  {
-   "word": "vorbereiten",
-   "english": "prepare",
-   "meaning": "prepare",
-   "example": "Ich bereite das Essen vor.",
-   "translation": "I'm preparing the food.",
+   "word": "vorhersagen",
+   "english": "predict",
+   "meaning": "predict",
+   "example": "Für morgen ist Regen vorhergesagt.",
+   "translation": "Rain is predicted for tomorrow.",
    "pattern": "Prefix vor-"
   },
   {
-   "word": "der Vorteil",
-   "english": "advantage",
-   "meaning": "advantage",
-   "example": "Das hat viele Vorteile.",
-   "translation": "That has many advantages.",
+   "word": "der Vorschlag",
+   "english": "proposal",
+   "meaning": "proposal",
+   "example": "Das ist ein guter Vorschlag.",
+   "translation": "That's a good suggestion.",
    "pattern": "Prefix vor-"
   },
   {
-   "word": "vorstellen",
-   "english": "introduce",
-   "meaning": "introduce",
-   "example": "Darf ich mich vorstellen?",
-   "translation": "May I introduce myself?",
+   "word": "die Vorbereitung",
+   "english": "preparation",
+   "meaning": "preparation",
+   "example": "Die Vorbereitung dauert eine Stunde.",
+   "translation": "The preparation takes an hour.",
    "pattern": "Prefix vor-"
   },
   {
-   "word": "vorschlagen",
-   "english": "suggest",
-   "meaning": "suggest",
-   "example": "Ich schlage einen Spaziergang vor.",
-   "translation": "I suggest a walk.",
+   "word": "das Vorurteil",
+   "english": "prejudice",
+   "meaning": "prejudice",
+   "example": "Wir müssen gegen Vorurteile kämpfen.",
+   "translation": "We must fight against prejudice.",
    "pattern": "Prefix vor-"
   },
   {
-   "word": "vorlesen",
-   "english": "read aloud",
-   "meaning": "read aloud",
-   "example": "Papa liest eine Geschichte vor.",
-   "translation": "Dad reads a story aloud.",
+   "word": "der Vorname",
+   "english": "first name",
+   "meaning": "first name",
+   "example": "Wie ist Ihr Vorname?",
+   "translation": "What is your first name?",
    "pattern": "Prefix vor-"
   },
   {
-   "word": "vorhaben",
-   "english": "intend",
-   "meaning": "plan",
-   "example": "Was hast du heute vor?",
-   "translation": "What are you planning today?",
+   "word": "die Vorlesung",
+   "english": "lecture",
+   "meaning": "lecture",
+   "example": "Die Vorlesung beginnt um zehn.",
+   "translation": "The lecture begins at ten.",
    "pattern": "Prefix vor-"
   },
   {
-   "word": "vorkommen",
-   "english": "happen",
-   "meaning": "happen",
-   "example": "Das kommt oft vor.",
-   "translation": "That happens often.",
+   "word": "die Vorstellung",
+   "english": "idea, imagination",
+   "meaning": "idea, imagination",
+   "example": "Ich habe keine Vorstellung davon.",
+   "translation": "I have no idea about it.",
+   "pattern": "Prefix vor-"
+  },
+  {
+   "word": "die Vorschrift",
+   "english": "regulation",
+   "meaning": "regulation",
+   "example": "Das ist gegen die Vorschrift.",
+   "translation": "That's against the regulation.",
+   "pattern": "Prefix vor-"
+  },
+  {
+   "word": "der Vorrat",
+   "english": "supply, stock",
+   "meaning": "supply, stock",
+   "example": "Wir haben genug Vorrat für eine Woche.",
+   "translation": "We have enough supplies for a week.",
+   "pattern": "Prefix vor-"
+  },
+  {
+   "word": "vorsichtig",
+   "english": "careful",
+   "meaning": "careful",
+   "example": "Fahr bitte vorsichtig!",
+   "translation": "Please drive carefully!",
    "pattern": "Prefix vor-"
   }
  ],
@@ -3709,6 +3709,52 @@
     [
      "happen",
      "vorkommen"
+    ]
+   ]
+  },
+  {
+   "id": 57,
+   "pattern": "Prefix vor-",
+   "words": [
+    [
+     "predict",
+     "vorhersagen"
+    ],
+    [
+     "proposal",
+     "der Vorschlag"
+    ],
+    [
+     "preparation",
+     "die Vorbereitung"
+    ],
+    [
+     "prejudice",
+     "das Vorurteil"
+    ],
+    [
+     "first name",
+     "der Vorname"
+    ],
+    [
+     "lecture",
+     "die Vorlesung"
+    ],
+    [
+     "idea, imagination",
+     "die Vorstellung"
+    ],
+    [
+     "regulation",
+     "die Vorschrift"
+    ],
+    [
+     "supply, stock",
+     "der Vorrat"
+    ],
+    [
+     "careful",
+     "vorsichtig"
     ]
    ]
   }
