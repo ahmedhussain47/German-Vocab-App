@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "überlegen",
-   "english": "consider",
-   "meaning": "consider",
-   "example": "Ich muss mir das überlegen.",
-   "translation": "I have to think about it.",
+   "word": "überall",
+   "english": "everywhere",
+   "meaning": "everywhere",
+   "example": "Überall liegt Schnee.",
+   "translation": "There's snow everywhere.",
    "pattern": "Prefix über-"
   },
   {
-   "word": "überweisen",
-   "english": "transfer (money)",
-   "meaning": "transfer (money)",
-   "example": "Ich überweise dir das Geld.",
-   "translation": "I'll transfer the money to you.",
+   "word": "überhaupt",
+   "english": "at all",
+   "meaning": "at all",
+   "example": "Ich habe überhaupt keine Zeit.",
+   "translation": "I have no time at all.",
    "pattern": "Prefix über-"
   },
   {
-   "word": "übernehmen",
-   "english": "take over",
-   "meaning": "take over",
-   "example": "Sie übernimmt die Leitung.",
-   "translation": "She takes over the management.",
+   "word": "überzeugt",
+   "english": "convinced",
+   "meaning": "convinced",
+   "example": "Ich bin davon überzeugt.",
+   "translation": "I'm convinced of it.",
    "pattern": "Prefix über-"
   },
   {
-   "word": "übernachten",
-   "english": "spend the night",
-   "meaning": "spend the night",
-   "example": "Wir übernachten im Hotel.",
-   "translation": "We spend the night in the hotel.",
+   "word": "übermorgen",
+   "english": "day after tomorrow",
+   "meaning": "day after tomorrow",
+   "example": "Übermorgen fliege ich nach Rom.",
+   "translation": "The day after tomorrow I'm flying to Rome.",
    "pattern": "Prefix über-"
   },
   {
-   "word": "überleben",
-   "english": "survive",
-   "meaning": "survive",
-   "example": "Alle haben den Unfall überlebt.",
-   "translation": "Everyone survived the accident.",
-   "pattern": "Prefix über-"
+   "word": "unterstützen",
+   "english": "support",
+   "meaning": "support",
+   "example": "Meine Eltern unterstützen mich.",
+   "translation": "My parents support me.",
+   "pattern": "Prefix unter-"
   },
   {
-   "word": "übertreiben",
-   "english": "exaggerate",
-   "meaning": "exaggerate",
-   "example": "Jetzt übertreibst du!",
-   "translation": "Now you're exaggerating!",
-   "pattern": "Prefix über-"
+   "word": "unterbrechen",
+   "english": "interrupt",
+   "meaning": "interrupt",
+   "example": "Bitte unterbrich mich nicht.",
+   "translation": "Please don't interrupt me.",
+   "pattern": "Prefix unter-"
   },
   {
-   "word": "die Überstunde",
-   "english": "overtime",
-   "meaning": "overtime",
-   "example": "Ich mache heute zwei Überstunden.",
-   "translation": "I'm doing two hours of overtime today.",
-   "pattern": "Prefix über-"
+   "word": "unterschreiben",
+   "english": "sign",
+   "meaning": "sign",
+   "example": "Bitte unterschreiben Sie hier.",
+   "translation": "Please sign here.",
+   "pattern": "Prefix unter-"
   },
   {
-   "word": "die Überraschung",
-   "english": "surprise",
-   "meaning": "surprise",
-   "example": "Das ist eine schöne Überraschung!",
-   "translation": "That's a nice surprise!",
-   "pattern": "Prefix über-"
+   "word": "untersuchen",
+   "english": "examine",
+   "meaning": "examine",
+   "example": "Der Arzt untersucht mich.",
+   "translation": "The doctor examines me.",
+   "pattern": "Prefix unter-"
   },
   {
-   "word": "die Übersetzung",
-   "english": "translation",
-   "meaning": "translation",
-   "example": "Die Übersetzung ist sehr gut.",
-   "translation": "The translation is very good.",
-   "pattern": "Prefix über-"
+   "word": "unterrichten",
+   "english": "teach",
+   "meaning": "teach",
+   "example": "Sie unterrichtet Deutsch.",
+   "translation": "She teaches German.",
+   "pattern": "Prefix unter-"
   },
   {
-   "word": "die Überweisung",
-   "english": "transfer",
-   "meaning": "transfer",
-   "example": "Die Überweisung dauert einen Tag.",
-   "translation": "The transfer takes one day.",
-   "pattern": "Prefix über-"
+   "word": "unterhalten",
+   "english": "talk, chat",
+   "meaning": "talk, chat",
+   "example": "Wir unterhalten uns über Fußball.",
+   "translation": "We're talking about football.",
+   "pattern": "Prefix unter-"
   }
  ],
  "batches": [
@@ -3571,6 +3571,52 @@
     [
      "transfer",
      "die Überweisung"
+    ]
+   ]
+  },
+  {
+   "id": 55,
+   "pattern": "Prefix über- + Prefix unter-",
+   "words": [
+    [
+     "everywhere",
+     "überall"
+    ],
+    [
+     "at all",
+     "überhaupt"
+    ],
+    [
+     "convinced",
+     "überzeugt"
+    ],
+    [
+     "day after tomorrow",
+     "übermorgen"
+    ],
+    [
+     "support",
+     "unterstützen"
+    ],
+    [
+     "interrupt",
+     "unterbrechen"
+    ],
+    [
+     "sign",
+     "unterschreiben"
+    ],
+    [
+     "examine",
+     "untersuchen"
+    ],
+    [
+     "teach",
+     "unterrichten"
+    ],
+    [
+     "talk, chat",
+     "unterhalten"
     ]
    ]
   }
