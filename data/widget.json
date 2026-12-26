@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 8,
+ "today": 9,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "zudem",
+   "meaning": "furthermore / in addition",
+   "example": "Die Miete ist hoch; zudem sind die Nebenkosten gestiegen.",
+   "translation": "The rent is high; in addition, the additional costs have risen.",
+   "hint": "",
+   "date": "2026-12-26",
+   "time": "12:07",
+   "exam": false
+  },
   {
    "word": "bezahlbar",
    "meaning": "affordable / reasonably priced",
@@ -395,97 +405,87 @@
    "date": "2026-12-24",
    "time": "11:37",
    "exam": false
-  },
-  {
-   "word": "sich kümmern um",
-   "meaning": "take care of / be responsible for",
-   "example": "Wer kümmert sich um die Anmeldung an der Hochschule?",
-   "translation": "Who is taking care of registration at the university?",
-   "hint": "um + Akkusativ",
-   "date": "2026-12-24",
-   "time": "11:07",
-   "exam": false
   }
  ],
  "patterns": [
   {
-   "word": "das Geschenk",
-   "english": "gift",
-   "meaning": "gift",
-   "example": "Das Geschenk ist für dich.",
-   "translation": "The gift is for you.",
+   "word": "die Gesundheit",
+   "english": "health",
+   "meaning": "health",
+   "example": "Gesundheit ist das Wichtigste.",
+   "translation": "Health is the most important thing.",
    "pattern": "Prefix ge-"
   },
   {
-   "word": "das Geschäft",
-   "english": "shop, business",
-   "meaning": "shop, business",
-   "example": "Das Geschäft öffnet um neun.",
-   "translation": "The shop opens at nine.",
+   "word": "die Geschwindigkeit",
+   "english": "speed",
+   "meaning": "speed",
+   "example": "Die Geschwindigkeit ist hier begrenzt.",
+   "translation": "The speed is limited here.",
    "pattern": "Prefix ge-"
   },
   {
-   "word": "die Geschichte",
-   "english": "story, history",
-   "meaning": "story, history",
-   "example": "Erzähl mir eine Geschichte.",
-   "translation": "Tell me a story.",
+   "word": "die Geduld",
+   "english": "patience",
+   "meaning": "patience",
+   "example": "Hab bitte etwas Geduld.",
+   "translation": "Please have some patience.",
    "pattern": "Prefix ge-"
   },
   {
-   "word": "das Gespräch",
-   "english": "conversation",
-   "meaning": "conversation",
-   "example": "Wir hatten ein langes Gespräch.",
-   "translation": "We had a long conversation.",
+   "word": "gesund",
+   "english": "healthy",
+   "meaning": "healthy",
+   "example": "Obst ist gesund.",
+   "translation": "Fruit is healthy.",
    "pattern": "Prefix ge-"
   },
   {
-   "word": "das Gericht",
-   "english": "dish, meal",
-   "meaning": "dish, meal",
-   "example": "Das Gericht ist sehr scharf.",
-   "translation": "The dish is very spicy.",
+   "word": "gefährlich",
+   "english": "dangerous",
+   "meaning": "dangerous",
+   "example": "Der Weg ist gefährlich.",
+   "translation": "The path is dangerous.",
    "pattern": "Prefix ge-"
   },
   {
-   "word": "das Gemüse",
-   "english": "vegetables",
-   "meaning": "vegetables",
-   "example": "Ich esse viel Gemüse.",
-   "translation": "I eat a lot of vegetables.",
+   "word": "gemütlich",
+   "english": "comfortable, cosy",
+   "meaning": "comfortable, cosy",
+   "example": "Das Café ist sehr gemütlich.",
+   "translation": "The café is very cosy.",
    "pattern": "Prefix ge-"
   },
   {
-   "word": "das Getränk",
-   "english": "drink",
-   "meaning": "drink",
-   "example": "Getränke sind im Preis enthalten.",
-   "translation": "Drinks are included in the price.",
+   "word": "genießen",
+   "english": "enjoy",
+   "meaning": "enjoy",
+   "example": "Ich genieße die Sonne.",
+   "translation": "I'm enjoying the sun.",
    "pattern": "Prefix ge-"
   },
   {
-   "word": "das Gepäck",
-   "english": "luggage",
-   "meaning": "luggage",
-   "example": "Mein Gepäck ist zu schwer.",
-   "translation": "My luggage is too heavy.",
+   "word": "geschehen",
+   "english": "happen",
+   "meaning": "happen",
+   "example": "Was ist geschehen?",
+   "translation": "What happened?",
    "pattern": "Prefix ge-"
   },
   {
-   "word": "die Gefahr",
-   "english": "danger",
-   "meaning": "danger",
-   "example": "Hier besteht Lebensgefahr.",
-   "translation": "There is danger to life here.",
+   "word": "genau",
+   "english": "exact",
+   "meaning": "exact",
+   "example": "Das ist genau richtig.",
+   "translation": "That's exactly right.",
    "pattern": "Prefix ge-"
   },
   {
-   "word": "die Gesellschaft",
-   "english": "society",
-   "meaning": "society",
-   "example": "Wir leben in einer offenen Gesellschaft.",
-   "translation": "We live in an open society.",
+   "word": "genug",
+   "english": "enough",
+   "meaning": "enough",
+   "example": "Ich habe genug gegessen.",
+   "translation": "I've eaten enough.",
    "pattern": "Prefix ge-"
   }
  ],
@@ -3433,6 +3433,52 @@
     [
      "society",
      "die Gesellschaft"
+    ]
+   ]
+  },
+  {
+   "id": 53,
+   "pattern": "Prefix ge-",
+   "words": [
+    [
+     "health",
+     "die Gesundheit"
+    ],
+    [
+     "speed",
+     "die Geschwindigkeit"
+    ],
+    [
+     "patience",
+     "die Geduld"
+    ],
+    [
+     "healthy",
+     "gesund"
+    ],
+    [
+     "dangerous",
+     "gefährlich"
+    ],
+    [
+     "comfortable, cosy",
+     "gemütlich"
+    ],
+    [
+     "enjoy",
+     "genießen"
+    ],
+    [
+     "happen",
+     "geschehen"
+    ],
+    [
+     "exact",
+     "genau"
+    ],
+    [
+     "enough",
+     "genug"
     ]
    ]
   }
