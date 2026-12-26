@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 10,
+ "today": 11,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "einen Korb geben",
+   "meaning": "reject someone / turn down",
+   "example": "Sie hat ihm einen Korb gegeben, weil sie ihn nicht mag.",
+   "translation": "She turned him down because she doesn't like him.",
+   "hint": "",
+   "date": "2026-12-26",
+   "time": "13:07",
+   "exam": false
+  },
   {
    "word": "zunächst",
    "meaning": "first / to begin with",
@@ -395,98 +405,88 @@
    "date": "2026-12-24",
    "time": "12:37",
    "exam": false
-  },
-  {
-   "word": "umleiten",
-   "meaning": "divert / reroute",
-   "example": "Die Polizei leitet den Verkehr wegen des Unfalls um.",
-   "translation": "The police are diverting traffic because of the accident.",
-   "hint": "",
-   "date": "2026-12-24",
-   "time": "12:07",
-   "exam": false
   }
  ],
  "patterns": [
   {
-   "word": "die Gesundheit",
-   "english": "health",
-   "meaning": "health",
-   "example": "Gesundheit ist das Wichtigste.",
-   "translation": "Health is the most important thing.",
+   "word": "gemeinsam",
+   "english": "together",
+   "meaning": "together",
+   "example": "Wir kochen gemeinsam.",
+   "translation": "We cook together.",
    "pattern": "Prefix ge-"
   },
   {
-   "word": "die Geschwindigkeit",
-   "english": "speed",
-   "meaning": "speed",
-   "example": "Die Geschwindigkeit ist hier begrenzt.",
-   "translation": "The speed is limited here.",
-   "pattern": "Prefix ge-"
+   "word": "das Missverständnis",
+   "english": "misunderstanding",
+   "meaning": "misunderstanding",
+   "example": "Das war ein Missverständnis.",
+   "translation": "That was a misunderstanding.",
+   "pattern": "Prefix miss-"
   },
   {
-   "word": "die Geduld",
-   "english": "patience",
-   "meaning": "patience",
-   "example": "Hab bitte etwas Geduld.",
-   "translation": "Please have some patience.",
-   "pattern": "Prefix ge-"
+   "word": "der Missbrauch",
+   "english": "abuse",
+   "meaning": "abuse",
+   "example": "Der Missbrauch von Daten ist verboten.",
+   "translation": "The misuse of data is forbidden.",
+   "pattern": "Prefix miss-"
   },
   {
-   "word": "gesund",
-   "english": "healthy",
-   "meaning": "healthy",
-   "example": "Obst ist gesund.",
-   "translation": "Fruit is healthy.",
-   "pattern": "Prefix ge-"
+   "word": "das Misstrauen",
+   "english": "distrust",
+   "meaning": "distrust",
+   "example": "Er hat großes Misstrauen.",
+   "translation": "He has great distrust.",
+   "pattern": "Prefix miss-"
   },
   {
-   "word": "gefährlich",
-   "english": "dangerous",
-   "meaning": "dangerous",
-   "example": "Der Weg ist gefährlich.",
-   "translation": "The path is dangerous.",
-   "pattern": "Prefix ge-"
+   "word": "misstrauisch",
+   "english": "distrustful",
+   "meaning": "distrustful",
+   "example": "Die Katze ist misstrauisch.",
+   "translation": "The cat is distrustful.",
+   "pattern": "Prefix miss-"
   },
   {
-   "word": "gemütlich",
-   "english": "comfortable, cosy",
-   "meaning": "comfortable, cosy",
-   "example": "Das Café ist sehr gemütlich.",
-   "translation": "The café is very cosy.",
-   "pattern": "Prefix ge-"
+   "word": "missbrauchen",
+   "english": "misuse",
+   "meaning": "misuse",
+   "example": "Er hat ihr Vertrauen missbraucht.",
+   "translation": "He abused her trust.",
+   "pattern": "Prefix miss-"
   },
   {
-   "word": "genießen",
-   "english": "enjoy",
-   "meaning": "enjoy",
-   "example": "Ich genieße die Sonne.",
-   "translation": "I'm enjoying the sun.",
-   "pattern": "Prefix ge-"
+   "word": "übersetzen",
+   "english": "translate",
+   "meaning": "translate",
+   "example": "Kannst du den Text übersetzen?",
+   "translation": "Can you translate the text?",
+   "pattern": "Prefix über-"
   },
   {
-   "word": "geschehen",
-   "english": "happen",
-   "meaning": "happen",
-   "example": "Was ist geschehen?",
-   "translation": "What happened?",
-   "pattern": "Prefix ge-"
+   "word": "überzeugen",
+   "english": "convince",
+   "meaning": "convince",
+   "example": "Seine Argumente überzeugen mich.",
+   "translation": "His arguments convince me.",
+   "pattern": "Prefix über-"
   },
   {
-   "word": "genau",
-   "english": "exact",
-   "meaning": "exact",
-   "example": "Das ist genau richtig.",
-   "translation": "That's exactly right.",
-   "pattern": "Prefix ge-"
+   "word": "überraschen",
+   "english": "surprise",
+   "meaning": "surprise",
+   "example": "Wir wollen sie überraschen.",
+   "translation": "We want to surprise her.",
+   "pattern": "Prefix über-"
   },
   {
-   "word": "genug",
-   "english": "enough",
-   "meaning": "enough",
-   "example": "Ich habe genug gegessen.",
-   "translation": "I've eaten enough.",
-   "pattern": "Prefix ge-"
+   "word": "überprüfen",
+   "english": "check",
+   "meaning": "check",
+   "example": "Bitte überprüfen Sie Ihre Daten.",
+   "translation": "Please check your details.",
+   "pattern": "Prefix über-"
   }
  ],
  "batches": [
@@ -3479,6 +3479,52 @@
     [
      "enough",
      "genug"
+    ]
+   ]
+  },
+  {
+   "id": 53,
+   "pattern": "Prefix ge- + Prefix miss- + Prefix über-",
+   "words": [
+    [
+     "together",
+     "gemeinsam"
+    ],
+    [
+     "misunderstanding",
+     "das Missverständnis"
+    ],
+    [
+     "abuse",
+     "der Missbrauch"
+    ],
+    [
+     "distrust",
+     "das Misstrauen"
+    ],
+    [
+     "distrustful",
+     "misstrauisch"
+    ],
+    [
+     "misuse",
+     "missbrauchen"
+    ],
+    [
+     "translate",
+     "übersetzen"
+    ],
+    [
+     "convince",
+     "überzeugen"
+    ],
+    [
+     "surprise",
+     "überraschen"
+    ],
+    [
+     "check",
+     "überprüfen"
     ]
    ]
   }
