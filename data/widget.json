@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 4,
+ "today": 5,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "Aufmerksamkeit schenken",
+   "meaning": "to pay attention",
+   "example": "Bitte schenken Sie diesem Thema Ihre volle Aufmerksamkeit.",
+   "translation": "Please pay your full attention to this topic.",
+   "hint": "",
+   "date": "2026-12-26",
+   "time": "10:07",
+   "exam": false
+  },
   {
    "word": "jedoch",
    "meaning": "however / nevertheless",
@@ -395,98 +405,88 @@
    "date": "2026-12-24",
    "time": "09:37",
    "exam": false
-  },
-  {
-   "word": "ablehnen",
-   "meaning": "reject / turn down",
-   "example": "Der Rat hat den Vorschlag abgelehnt.",
-   "translation": "The council rejected the proposal.",
-   "hint": "",
-   "date": "2026-12-24",
-   "time": "09:07",
-   "exam": false
   }
  ],
  "patterns": [
   {
-   "word": "erleben",
-   "english": "experience",
-   "meaning": "experience",
-   "example": "Wir haben viel erlebt.",
-   "translation": "We experienced a lot.",
+   "word": "die Erkältung",
+   "english": "cold",
+   "meaning": "cold",
+   "example": "Ich habe eine Erkältung.",
+   "translation": "I have a cold.",
    "pattern": "Prefix er-"
   },
   {
-   "word": "erkennen",
-   "english": "recognise",
-   "meaning": "recognise",
-   "example": "Ich habe dich nicht erkannt.",
-   "translation": "I didn't recognise you.",
+   "word": "der Erwachsene",
+   "english": "adult",
+   "meaning": "adult",
+   "example": "Der Eintritt für Erwachsene kostet zehn Euro.",
+   "translation": "Admission for adults costs ten euros.",
    "pattern": "Prefix er-"
   },
   {
-   "word": "erwarten",
-   "english": "expect",
-   "meaning": "expect",
-   "example": "Wir erwarten Besuch.",
-   "translation": "We're expecting visitors.",
+   "word": "erfolgreich",
+   "english": "successful",
+   "meaning": "successful",
+   "example": "Das Projekt war erfolgreich.",
+   "translation": "The project was successful.",
    "pattern": "Prefix er-"
   },
   {
-   "word": "erhalten",
-   "english": "receive",
-   "meaning": "receive",
-   "example": "Sie erhalten die Ware morgen.",
-   "translation": "You'll receive the goods tomorrow.",
-   "pattern": "Prefix er-"
+   "word": "zerstören",
+   "english": "destroy",
+   "meaning": "destroy",
+   "example": "Der Sturm hat das Dach zerstört.",
+   "translation": "The storm destroyed the roof.",
+   "pattern": "Prefix zer-"
   },
   {
-   "word": "erholen",
-   "english": "recover",
-   "meaning": "recover",
-   "example": "Im Urlaub erhole ich mich.",
-   "translation": "On holiday I recover.",
-   "pattern": "Prefix er-"
+   "word": "zerbrechen",
+   "english": "break (into pieces)",
+   "meaning": "break (into pieces)",
+   "example": "Das Glas ist zerbrochen.",
+   "translation": "The glass broke.",
+   "pattern": "Prefix zer-"
   },
   {
-   "word": "erwähnen",
-   "english": "mention",
-   "meaning": "mention",
-   "example": "Er hat das Problem nicht erwähnt.",
-   "translation": "He didn't mention the problem.",
-   "pattern": "Prefix er-"
+   "word": "die Zerstörung",
+   "english": "destruction",
+   "meaning": "destruction",
+   "example": "Die Zerstörung der Natur ist schlimm.",
+   "translation": "The destruction of nature is terrible.",
+   "pattern": "Prefix zer-"
   },
   {
-   "word": "erledigen",
-   "english": "settle, take care of",
-   "meaning": "settle, take care of",
-   "example": "Ich muss noch etwas erledigen.",
-   "translation": "I still have to take care of something.",
-   "pattern": "Prefix er-"
+   "word": "das Gebäude",
+   "english": "building",
+   "meaning": "building",
+   "example": "Das Gebäude hat zehn Etagen.",
+   "translation": "The building has ten floors.",
+   "pattern": "Prefix ge-"
   },
   {
-   "word": "erschrecken",
-   "english": "frighten",
-   "meaning": "frighten",
-   "example": "Du hast mich erschreckt!",
-   "translation": "You frightened me!",
-   "pattern": "Prefix er-"
+   "word": "gehören",
+   "english": "belong",
+   "meaning": "belong",
+   "example": "Wem gehört die Tasche?",
+   "translation": "Whose bag is this?",
+   "pattern": "Prefix ge-"
   },
   {
-   "word": "der Erfolg",
-   "english": "success",
-   "meaning": "success",
-   "example": "Viel Erfolg bei der Prüfung!",
-   "translation": "Good luck with the exam!",
-   "pattern": "Prefix er-"
+   "word": "gefallen",
+   "english": "like, please",
+   "meaning": "like, please",
+   "example": "Das Kleid gefällt mir.",
+   "translation": "I like the dress.",
+   "pattern": "Prefix ge-"
   },
   {
-   "word": "das Ergebnis",
-   "english": "result",
-   "meaning": "result",
-   "example": "Das Ergebnis ist gut.",
-   "translation": "The result is good.",
-   "pattern": "Prefix er-"
+   "word": "der Geburtstag",
+   "english": "birthday",
+   "meaning": "birthday",
+   "example": "Alles Gute zum Geburtstag!",
+   "translation": "Happy birthday!",
+   "pattern": "Prefix ge-"
   }
  ],
  "batches": [
@@ -3341,6 +3341,52 @@
     [
      "result",
      "das Ergebnis"
+    ]
+   ]
+  },
+  {
+   "id": 51,
+   "pattern": "Prefix er- + Prefix zer- + Prefix ge-",
+   "words": [
+    [
+     "cold",
+     "die Erkältung"
+    ],
+    [
+     "adult",
+     "der Erwachsene"
+    ],
+    [
+     "successful",
+     "erfolgreich"
+    ],
+    [
+     "destroy",
+     "zerstören"
+    ],
+    [
+     "break (into pieces)",
+     "zerbrechen"
+    ],
+    [
+     "destruction",
+     "die Zerstörung"
+    ],
+    [
+     "building",
+     "das Gebäude"
+    ],
+    [
+     "belong",
+     "gehören"
+    ],
+    [
+     "like, please",
+     "gefallen"
+    ],
+    [
+     "birthday",
+     "der Geburtstag"
     ]
    ]
   }
