@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "der Zusammenhalt",
-   "english": "cohesion",
-   "meaning": "cohesion",
-   "example": "Der Zusammenhalt im Team ist stark.",
-   "translation": "The team spirit is strong.",
-   "pattern": "Prefix zusammen-"
-  },
-  {
-   "word": "zusammen",
-   "english": "together",
-   "meaning": "together",
-   "example": "Wir essen zusammen.",
-   "translation": "We eat together.",
-   "pattern": "Prefix zusammen-"
-  },
-  {
-   "word": "wiederholen",
-   "english": "repeat",
-   "meaning": "repeat",
-   "example": "Können Sie das bitte wiederholen?",
-   "translation": "Can you repeat that, please?",
-   "pattern": "Prefix wieder-"
-  },
-  {
-   "word": "wiedersehen",
-   "english": "see again",
-   "meaning": "see again",
-   "example": "Ich hoffe, wir sehen uns bald wieder.",
-   "translation": "I hope we see each other again soon.",
-   "pattern": "Prefix wieder-"
-  },
-  {
-   "word": "wiederfinden",
-   "english": "find again",
-   "meaning": "find again",
-   "example": "Ich habe meinen Ring wiedergefunden.",
-   "translation": "I found my ring again.",
-   "pattern": "Prefix wieder-"
-  },
-  {
-   "word": "die Wiederholung",
-   "english": "repetition",
-   "meaning": "repetition",
-   "example": "Die Wiederholung hilft beim Lernen.",
-   "translation": "Repetition helps with learning.",
-   "pattern": "Prefix wieder-"
-  },
-  {
-   "word": "die Wiedervereinigung",
-   "english": "reunification",
-   "meaning": "reunification",
-   "example": "Die Wiedervereinigung war 1990.",
-   "translation": "Reunification was in 1990.",
-   "pattern": "Prefix wieder-"
-  },
-  {
-   "word": "wieder",
-   "english": "again",
-   "meaning": "again",
-   "example": "Es regnet schon wieder.",
-   "translation": "It's raining again.",
-   "pattern": "Prefix wieder-"
-  },
-  {
-   "word": "wiederholt",
-   "english": "repeated",
-   "meaning": "repeated",
-   "example": "Ich habe wiederholt angerufen.",
-   "translation": "I called repeatedly.",
-   "pattern": "Prefix wieder-"
-  },
-  {
-   "word": "weitermachen",
-   "english": "continue (doing)",
-   "meaning": "continue (doing)",
-   "example": "Mach weiter so!",
-   "translation": "Keep it up!",
+   "word": "weitergehen",
+   "english": "go on",
+   "meaning": "go on",
+   "example": "So kann es nicht weitergehen.",
+   "translation": "It can't go on like this.",
    "pattern": "Prefix weiter-"
+  },
+  {
+   "word": "weitergeben",
+   "english": "pass on",
+   "meaning": "pass on",
+   "example": "Bitte gib die Info weiter.",
+   "translation": "Please pass on the info.",
+   "pattern": "Prefix weiter-"
+  },
+  {
+   "word": "weiterhelfen",
+   "english": "help further",
+   "meaning": "help further",
+   "example": "Können Sie mir weiterhelfen?",
+   "translation": "Can you help me?",
+   "pattern": "Prefix weiter-"
+  },
+  {
+   "word": "die Weiterbildung",
+   "english": "further training",
+   "meaning": "further training",
+   "example": "Die Firma zahlt die Weiterbildung.",
+   "translation": "The company pays for the further training.",
+   "pattern": "Prefix weiter-"
+  },
+  {
+   "word": "weiterhin",
+   "english": "furthermore",
+   "meaning": "still, continue to",
+   "example": "Ich wünsche dir weiterhin viel Erfolg.",
+   "translation": "I wish you continued success.",
+   "pattern": "Prefix weiter-"
+  },
+  {
+   "word": "weiter",
+   "english": "further",
+   "meaning": "further",
+   "example": "Wie geht es weiter?",
+   "translation": "What happens next?",
+   "pattern": "Prefix weiter-"
+  },
+  {
+   "word": "weitere",
+   "english": "further, additional",
+   "meaning": "further, additional",
+   "example": "Haben Sie weitere Fragen?",
+   "translation": "Do you have any further questions?",
+   "pattern": "Prefix weiter-"
+  },
+  {
+   "word": "die Freiheit",
+   "english": "freedom",
+   "meaning": "freedom",
+   "example": "Freiheit ist sehr wichtig.",
+   "translation": "Freedom is very important.",
+   "pattern": "Suffix -heit"
+  },
+  {
+   "word": "die Sicherheit",
+   "english": "security, safety",
+   "meaning": "security, safety",
+   "example": "Sicherheit geht vor.",
+   "translation": "Safety comes first.",
+   "pattern": "Suffix -heit"
+  },
+  {
+   "word": "die Wahrheit",
+   "english": "truth",
+   "meaning": "truth",
+   "example": "Sag mir die Wahrheit.",
+   "translation": "Tell me the truth.",
+   "pattern": "Suffix -heit"
   }
  ],
  "batches": [
@@ -3893,6 +3893,52 @@
     [
      "continue (doing)",
      "weitermachen"
+    ]
+   ]
+  },
+  {
+   "id": 61,
+   "pattern": "Prefix weiter- + Suffix -heit",
+   "words": [
+    [
+     "go on",
+     "weitergehen"
+    ],
+    [
+     "pass on",
+     "weitergeben"
+    ],
+    [
+     "help further",
+     "weiterhelfen"
+    ],
+    [
+     "further training",
+     "die Weiterbildung"
+    ],
+    [
+     "furthermore",
+     "weiterhin"
+    ],
+    [
+     "further",
+     "weiter"
+    ],
+    [
+     "further, additional",
+     "weitere"
+    ],
+    [
+     "freedom",
+     "die Freiheit"
+    ],
+    [
+     "security, safety",
+     "die Sicherheit"
+    ],
+    [
+     "truth",
+     "die Wahrheit"
     ]
    ]
   }
