@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 2,
+ "today": 3,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "anscheinend",
+   "meaning": "apparently / seemingly",
+   "example": "Anscheinend hat er die Nachricht nicht gelesen.",
+   "translation": "Apparently, he did not read the message.",
+   "hint": "",
+   "date": "2026-12-26",
+   "time": "09:09",
+   "exam": false
+  },
   {
    "word": "plausibel",
    "meaning": "plausible / believable",
@@ -395,97 +405,87 @@
    "date": "2026-12-24",
    "time": "08:37",
    "exam": false
-  },
-  {
-   "word": "Kritik üben an",
-   "meaning": "to criticize / to find fault with",
-   "example": "Viele üben Kritik an der neuen Regelung.",
-   "translation": "Many people are criticizing the new regulation.",
-   "hint": "an + Dativ",
-   "date": "2026-12-24",
-   "time": "08:09",
-   "exam": false
   }
  ],
  "patterns": [
   {
-   "word": "entspannt",
-   "english": "relaxed",
-   "meaning": "relaxed",
-   "example": "Im Urlaub bin ich ganz entspannt.",
-   "translation": "On holiday I'm completely relaxed.",
-   "pattern": "Prefix ent-"
-  },
-  {
-   "word": "entscheidend",
-   "english": "decisive",
-   "meaning": "decisive",
-   "example": "Das ist der entscheidende Moment.",
-   "translation": "That is the decisive moment.",
-   "pattern": "Prefix ent-"
-  },
-  {
-   "word": "entlang",
-   "english": "along",
-   "meaning": "along",
-   "example": "Wir gehen den Fluss entlang.",
-   "translation": "We walk along the river.",
-   "pattern": "Prefix ent-"
-  },
-  {
-   "word": "entweder",
-   "english": "either",
-   "meaning": "either",
-   "example": "Entweder heute oder morgen.",
-   "translation": "Either today or tomorrow.",
-   "pattern": "Prefix ent-"
-  },
-  {
-   "word": "erreichen",
-   "english": "reach",
-   "meaning": "reach",
-   "example": "Wir erreichen Berlin um acht.",
-   "translation": "We reach Berlin at eight.",
+   "word": "erleben",
+   "english": "experience",
+   "meaning": "experience",
+   "example": "Wir haben viel erlebt.",
+   "translation": "We experienced a lot.",
    "pattern": "Prefix er-"
   },
   {
-   "word": "erfinden",
-   "english": "invent",
-   "meaning": "invent",
-   "example": "Wer hat das Telefon erfunden?",
-   "translation": "Who invented the telephone?",
+   "word": "erkennen",
+   "english": "recognise",
+   "meaning": "recognise",
+   "example": "Ich habe dich nicht erkannt.",
+   "translation": "I didn't recognise you.",
    "pattern": "Prefix er-"
   },
   {
-   "word": "erklären",
-   "english": "explain",
-   "meaning": "explain",
-   "example": "Kannst du mir das erklären?",
-   "translation": "Can you explain that to me?",
+   "word": "erwarten",
+   "english": "expect",
+   "meaning": "expect",
+   "example": "Wir erwarten Besuch.",
+   "translation": "We're expecting visitors.",
    "pattern": "Prefix er-"
   },
   {
-   "word": "erinnern",
-   "english": "remember",
-   "meaning": "remember",
-   "example": "Ich erinnere mich an den Urlaub.",
-   "translation": "I remember the holiday.",
+   "word": "erhalten",
+   "english": "receive",
+   "meaning": "receive",
+   "example": "Sie erhalten die Ware morgen.",
+   "translation": "You'll receive the goods tomorrow.",
    "pattern": "Prefix er-"
   },
   {
-   "word": "erzählen",
-   "english": "tell",
-   "meaning": "tell",
-   "example": "Erzähl mir von deiner Reise!",
-   "translation": "Tell me about your trip!",
+   "word": "erholen",
+   "english": "recover",
+   "meaning": "recover",
+   "example": "Im Urlaub erhole ich mich.",
+   "translation": "On holiday I recover.",
    "pattern": "Prefix er-"
   },
   {
-   "word": "erlauben",
-   "english": "allow",
-   "meaning": "allow",
-   "example": "Rauchen ist hier nicht erlaubt.",
-   "translation": "Smoking isn't allowed here.",
+   "word": "erwähnen",
+   "english": "mention",
+   "meaning": "mention",
+   "example": "Er hat das Problem nicht erwähnt.",
+   "translation": "He didn't mention the problem.",
+   "pattern": "Prefix er-"
+  },
+  {
+   "word": "erledigen",
+   "english": "settle, take care of",
+   "meaning": "settle, take care of",
+   "example": "Ich muss noch etwas erledigen.",
+   "translation": "I still have to take care of something.",
+   "pattern": "Prefix er-"
+  },
+  {
+   "word": "erschrecken",
+   "english": "frighten",
+   "meaning": "frighten",
+   "example": "Du hast mich erschreckt!",
+   "translation": "You frightened me!",
+   "pattern": "Prefix er-"
+  },
+  {
+   "word": "der Erfolg",
+   "english": "success",
+   "meaning": "success",
+   "example": "Viel Erfolg bei der Prüfung!",
+   "translation": "Good luck with the exam!",
+   "pattern": "Prefix er-"
+  },
+  {
+   "word": "das Ergebnis",
+   "english": "result",
+   "meaning": "result",
+   "example": "Das Ergebnis ist gut.",
+   "translation": "The result is good.",
    "pattern": "Prefix er-"
   }
  ],
@@ -3295,6 +3295,52 @@
     [
      "allow",
      "erlauben"
+    ]
+   ]
+  },
+  {
+   "id": 51,
+   "pattern": "Prefix er-",
+   "words": [
+    [
+     "experience",
+     "erleben"
+    ],
+    [
+     "recognise",
+     "erkennen"
+    ],
+    [
+     "expect",
+     "erwarten"
+    ],
+    [
+     "receive",
+     "erhalten"
+    ],
+    [
+     "recover",
+     "erholen"
+    ],
+    [
+     "mention",
+     "erwähnen"
+    ],
+    [
+     "settle, take care of",
+     "erledigen"
+    ],
+    [
+     "frighten",
+     "erschrecken"
+    ],
+    [
+     "success",
+     "der Erfolg"
+    ],
+    [
+     "result",
+     "das Ergebnis"
     ]
    ]
   }
