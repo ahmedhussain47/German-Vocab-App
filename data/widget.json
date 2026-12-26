@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "vorgestern",
-   "english": "day before yesterday",
-   "meaning": "day before yesterday",
-   "example": "Vorgestern war ich krank.",
-   "translation": "The day before yesterday I was ill.",
-   "pattern": "Prefix vor-"
-  },
-  {
-   "word": "vorher",
-   "english": "before, earlier",
-   "meaning": "before, earlier",
-   "example": "Ruf mich vorher an.",
-   "translation": "Call me beforehand.",
-   "pattern": "Prefix vor-"
-  },
-  {
-   "word": "vorläufig",
-   "english": "temporary",
-   "meaning": "temporary",
-   "example": "Das ist nur eine vorläufige Lösung.",
-   "translation": "That's only a temporary solution.",
-   "pattern": "Prefix vor-"
-  },
-  {
-   "word": "vorbei",
-   "english": "past",
-   "meaning": "over",
-   "example": "Der Sommer ist vorbei.",
-   "translation": "Summer is over.",
-   "pattern": "Prefix vor-"
-  },
-  {
-   "word": "nachdenken",
-   "english": "think about",
-   "meaning": "think about",
-   "example": "Ich muss darüber nachdenken.",
-   "translation": "I have to think about it.",
+   "word": "der Nachname",
+   "english": "surname",
+   "meaning": "surname",
+   "example": "Wie schreibt man Ihren Nachnamen?",
+   "translation": "How do you spell your surname?",
    "pattern": "Prefix nach-"
   },
   {
-   "word": "nachfragen",
-   "english": "ask again",
-   "meaning": "ask again",
-   "example": "Ich frage morgen noch mal nach.",
-   "translation": "I'll ask again tomorrow.",
+   "word": "der Nachteil",
+   "english": "disadvantage",
+   "meaning": "disadvantage",
+   "example": "Der Job hat auch Nachteile.",
+   "translation": "The job also has disadvantages.",
    "pattern": "Prefix nach-"
   },
   {
-   "word": "nachweisen",
-   "english": "prove",
-   "meaning": "prove",
-   "example": "Das kann man nicht nachweisen.",
-   "translation": "That can't be proven.",
+   "word": "die Nachfrage",
+   "english": "demand",
+   "meaning": "demand",
+   "example": "Die Nachfrage ist sehr groß.",
+   "translation": "The demand is very high.",
    "pattern": "Prefix nach-"
   },
   {
-   "word": "der Nachmittag",
-   "english": "afternoon",
-   "meaning": "afternoon",
-   "example": "Am Nachmittag gehe ich schwimmen.",
-   "translation": "In the afternoon I go swimming.",
+   "word": "der Nachweis",
+   "english": "proof",
+   "meaning": "proof",
+   "example": "Wir brauchen einen Nachweis über Ihr Einkommen.",
+   "translation": "We need proof of your income.",
    "pattern": "Prefix nach-"
   },
   {
-   "word": "der Nachbar",
-   "english": "neighbour",
-   "meaning": "neighbour",
-   "example": "Unser Nachbar ist sehr nett.",
-   "translation": "Our neighbour is very nice.",
+   "word": "nachher",
+   "english": "afterwards",
+   "meaning": "afterwards",
+   "example": "Bis nachher!",
+   "translation": "See you later!",
    "pattern": "Prefix nach-"
   },
   {
-   "word": "die Nachricht",
-   "english": "message, news",
-   "meaning": "message, news",
-   "example": "Hast du meine Nachricht gelesen?",
-   "translation": "Did you read my message?",
-   "pattern": "Prefix nach-"
+   "word": "zusammenarbeiten",
+   "english": "work together",
+   "meaning": "work together",
+   "example": "Wir arbeiten gut zusammen.",
+   "translation": "We work well together.",
+   "pattern": "Prefix zusammen-"
+  },
+  {
+   "word": "zusammenfassen",
+   "english": "summarise",
+   "meaning": "summarise",
+   "example": "Kannst du den Text zusammenfassen?",
+   "translation": "Can you summarise the text?",
+   "pattern": "Prefix zusammen-"
+  },
+  {
+   "word": "zusammenleben",
+   "english": "live together",
+   "meaning": "live together",
+   "example": "Sie leben seit fünf Jahren zusammen.",
+   "translation": "They have lived together for five years.",
+   "pattern": "Prefix zusammen-"
+  },
+  {
+   "word": "die Zusammenarbeit",
+   "english": "cooperation",
+   "meaning": "cooperation",
+   "example": "Danke für die gute Zusammenarbeit!",
+   "translation": "Thanks for the good cooperation!",
+   "pattern": "Prefix zusammen-"
+  },
+  {
+   "word": "die Zusammenfassung",
+   "english": "summary",
+   "meaning": "summary",
+   "example": "Schreib eine kurze Zusammenfassung.",
+   "translation": "Write a short summary.",
+   "pattern": "Prefix zusammen-"
   }
  ],
  "batches": [
@@ -3801,6 +3801,52 @@
     [
      "message, news",
      "die Nachricht"
+    ]
+   ]
+  },
+  {
+   "id": 58,
+   "pattern": "Prefix nach- + Prefix zusammen-",
+   "words": [
+    [
+     "surname",
+     "der Nachname"
+    ],
+    [
+     "disadvantage",
+     "der Nachteil"
+    ],
+    [
+     "demand",
+     "die Nachfrage"
+    ],
+    [
+     "proof",
+     "der Nachweis"
+    ],
+    [
+     "afterwards",
+     "nachher"
+    ],
+    [
+     "work together",
+     "zusammenarbeiten"
+    ],
+    [
+     "summarise",
+     "zusammenfassen"
+    ],
+    [
+     "live together",
+     "zusammenleben"
+    ],
+    [
+     "cooperation",
+     "die Zusammenarbeit"
+    ],
+    [
+     "summary",
+     "die Zusammenfassung"
     ]
    ]
   }
