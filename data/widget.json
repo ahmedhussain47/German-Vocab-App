@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "weitergehen",
-   "english": "go on",
-   "meaning": "go on",
-   "example": "So kann es nicht weitergehen.",
-   "translation": "It can't go on like this.",
-   "pattern": "Prefix weiter-"
-  },
-  {
-   "word": "weitergeben",
-   "english": "pass on",
-   "meaning": "pass on",
-   "example": "Bitte gib die Info weiter.",
-   "translation": "Please pass on the info.",
-   "pattern": "Prefix weiter-"
-  },
-  {
-   "word": "weiterhelfen",
-   "english": "help further",
-   "meaning": "help further",
-   "example": "Können Sie mir weiterhelfen?",
-   "translation": "Can you help me?",
-   "pattern": "Prefix weiter-"
-  },
-  {
-   "word": "die Weiterbildung",
-   "english": "further training",
-   "meaning": "further training",
-   "example": "Die Firma zahlt die Weiterbildung.",
-   "translation": "The company pays for the further training.",
-   "pattern": "Prefix weiter-"
-  },
-  {
-   "word": "weiterhin",
-   "english": "furthermore",
-   "meaning": "still, continue to",
-   "example": "Ich wünsche dir weiterhin viel Erfolg.",
-   "translation": "I wish you continued success.",
-   "pattern": "Prefix weiter-"
-  },
-  {
-   "word": "weiter",
-   "english": "further",
-   "meaning": "further",
-   "example": "Wie geht es weiter?",
-   "translation": "What happens next?",
-   "pattern": "Prefix weiter-"
-  },
-  {
-   "word": "weitere",
-   "english": "further, additional",
-   "meaning": "further, additional",
-   "example": "Haben Sie weitere Fragen?",
-   "translation": "Do you have any further questions?",
-   "pattern": "Prefix weiter-"
-  },
-  {
-   "word": "die Freiheit",
-   "english": "freedom",
-   "meaning": "freedom",
-   "example": "Freiheit ist sehr wichtig.",
-   "translation": "Freedom is very important.",
+   "word": "die Mehrheit",
+   "english": "majority",
+   "meaning": "majority",
+   "example": "Die Mehrheit ist dafür.",
+   "translation": "The majority is in favour.",
    "pattern": "Suffix -heit"
   },
   {
-   "word": "die Sicherheit",
-   "english": "security, safety",
-   "meaning": "security, safety",
-   "example": "Sicherheit geht vor.",
-   "translation": "Safety comes first.",
+   "word": "die Einheit",
+   "english": "unit",
+   "meaning": "unit",
+   "example": "Die Lektion hat vier Einheiten.",
+   "translation": "The lesson has four units.",
    "pattern": "Suffix -heit"
   },
   {
-   "word": "die Wahrheit",
-   "english": "truth",
-   "meaning": "truth",
-   "example": "Sag mir die Wahrheit.",
-   "translation": "Tell me the truth.",
+   "word": "die Kindheit",
+   "english": "childhood",
+   "meaning": "childhood",
+   "example": "Ich hatte eine schöne Kindheit.",
+   "translation": "I had a happy childhood.",
+   "pattern": "Suffix -heit"
+  },
+  {
+   "word": "die Krankheit",
+   "english": "illness",
+   "meaning": "illness",
+   "example": "Die Krankheit ist nicht gefährlich.",
+   "translation": "The illness isn't dangerous.",
+   "pattern": "Suffix -heit"
+  },
+  {
+   "word": "die Gelegenheit",
+   "english": "opportunity",
+   "meaning": "opportunity",
+   "example": "Das ist eine gute Gelegenheit.",
+   "translation": "That's a good opportunity.",
+   "pattern": "Suffix -heit"
+  },
+  {
+   "word": "die Schönheit",
+   "english": "beauty",
+   "meaning": "beauty",
+   "example": "Die Schönheit der Natur ist beeindruckend.",
+   "translation": "The beauty of nature is impressive.",
+   "pattern": "Suffix -heit"
+  },
+  {
+   "word": "die Dummheit",
+   "english": "stupidity",
+   "meaning": "stupidity",
+   "example": "Das war eine Dummheit.",
+   "translation": "That was a stupid thing to do.",
+   "pattern": "Suffix -heit"
+  },
+  {
+   "word": "die Angelegenheit",
+   "english": "matter, affair",
+   "meaning": "matter, affair",
+   "example": "Das ist meine Angelegenheit.",
+   "translation": "That's my business.",
+   "pattern": "Suffix -heit"
+  },
+  {
+   "word": "die Minderheit",
+   "english": "minority",
+   "meaning": "minority",
+   "example": "Eine Minderheit ist dagegen.",
+   "translation": "A minority is against it.",
+   "pattern": "Suffix -heit"
+  },
+  {
+   "word": "die Abwesenheit",
+   "english": "absence",
+   "meaning": "absence",
+   "example": "In meiner Abwesenheit hilft Frau Meier.",
+   "translation": "Ms Meier helps in my absence.",
    "pattern": "Suffix -heit"
   }
  ],
@@ -3939,6 +3939,52 @@
     [
      "truth",
      "die Wahrheit"
+    ]
+   ]
+  },
+  {
+   "id": 62,
+   "pattern": "Suffix -heit",
+   "words": [
+    [
+     "majority",
+     "die Mehrheit"
+    ],
+    [
+     "unit",
+     "die Einheit"
+    ],
+    [
+     "childhood",
+     "die Kindheit"
+    ],
+    [
+     "illness",
+     "die Krankheit"
+    ],
+    [
+     "opportunity",
+     "die Gelegenheit"
+    ],
+    [
+     "beauty",
+     "die Schönheit"
+    ],
+    [
+     "stupidity",
+     "die Dummheit"
+    ],
+    [
+     "matter, affair",
+     "die Angelegenheit"
+    ],
+    [
+     "minority",
+     "die Minderheit"
+    ],
+    [
+     "absence",
+     "die Abwesenheit"
     ]
    ]
   }
