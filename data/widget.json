@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 11,
+ "today": 12,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "der Engpass",
+   "meaning": "bottleneck / shortage",
+   "example": "Es gibt derzeit einen Engpass bei der Lieferung von Halbleitern.",
+   "translation": "There is currently a bottleneck in the delivery of semiconductors.",
+   "hint": "Pl. Engpässe",
+   "date": "2026-12-26",
+   "time": "13:37",
+   "exam": false
+  },
   {
    "word": "einen Korb geben",
    "meaning": "reject someone / turn down",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-24",
    "time": "13:09",
-   "exam": false
-  },
-  {
-   "word": "nachhaltig",
-   "meaning": "sustainable / enduring",
-   "example": "Wir brauchen nachhaltigere Konzepte für den öffentlichen Nahverkehr.",
-   "translation": "We need more sustainable concepts for public local transport.",
-   "hint": "",
-   "date": "2026-12-24",
-   "time": "12:37",
    "exam": false
   }
  ],
