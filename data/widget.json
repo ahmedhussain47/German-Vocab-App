@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "das Häuschen",
-   "english": "little house",
-   "meaning": "little house",
-   "example": "Sie wohnen in einem kleinen Häuschen.",
-   "translation": "They live in a little house.",
-   "pattern": "Diminutives -chen / -lein"
-  },
-  {
-   "word": "das Kätzchen",
-   "english": "little cat",
-   "meaning": "kitten",
-   "example": "Das Kätzchen spielt mit dem Ball.",
-   "translation": "The kitten is playing with the ball.",
-   "pattern": "Diminutives -chen / -lein"
-  },
-  {
-   "word": "das Eichhörnchen",
-   "english": "squirrel",
-   "meaning": "squirrel",
-   "example": "Im Park sehe ich ein Eichhörnchen.",
-   "translation": "I see a squirrel in the park.",
-   "pattern": "Diminutives -chen / -lein"
-  },
-  {
-   "word": "das Kaninchen",
-   "english": "rabbit",
-   "meaning": "rabbit",
-   "example": "Die Kinder haben ein Kaninchen.",
-   "translation": "The children have a rabbit.",
-   "pattern": "Diminutives -chen / -lein"
-  },
-  {
-   "word": "das Stückchen",
-   "english": "little piece",
-   "meaning": "little piece",
-   "example": "Möchtest du ein Stückchen Kuchen?",
-   "translation": "Would you like a little piece of cake?",
-   "pattern": "Diminutives -chen / -lein"
-  },
-  {
-   "word": "das Märchen",
-   "english": "fairy tale",
-   "meaning": "fairy tale",
-   "example": "Oma erzählt ein Märchen.",
-   "translation": "Grandma tells a fairy tale.",
-   "pattern": "Diminutives -chen / -lein"
-  },
-  {
-   "word": "das Gift",
-   "english": "gift",
-   "meaning": "poison",
-   "example": "Das Gift ist sehr gefährlich.",
-   "translation": "The poison is very dangerous.",
+   "word": "bald",
+   "english": "bald",
+   "meaning": "soon",
+   "example": "Bis bald!",
+   "translation": "See you soon!",
    "pattern": "False friends"
   },
   {
-   "word": "der Chef",
-   "english": "chef",
-   "meaning": "boss",
-   "example": "Mein Chef ist heute nicht da.",
-   "translation": "My boss isn't here today.",
+   "word": "brav",
+   "english": "brave",
+   "meaning": "well-behaved",
+   "example": "Die Kinder waren heute brav.",
+   "translation": "The children were well-behaved today.",
    "pattern": "False friends"
   },
   {
-   "word": "das Handy",
-   "english": "handy",
-   "meaning": "mobile phone",
-   "example": "Mein Handy ist kaputt.",
-   "translation": "My mobile phone is broken.",
+   "word": "fast",
+   "english": "fast",
+   "meaning": "almost",
+   "example": "Ich bin fast fertig.",
+   "translation": "I'm almost done.",
    "pattern": "False friends"
   },
   {
-   "word": "also",
-   "english": "also",
-   "meaning": "so, therefore",
-   "example": "Also, was machen wir jetzt?",
-   "translation": "So, what do we do now?",
+   "word": "der Rock",
+   "english": "rock",
+   "meaning": "skirt",
+   "example": "Sie trägt einen roten Rock.",
+   "translation": "She's wearing a red skirt.",
+   "pattern": "False friends"
+  },
+  {
+   "word": "die Art",
+   "english": "art",
+   "meaning": "kind, type, way",
+   "example": "Das ist eine Art Kuchen.",
+   "translation": "That's a kind of cake.",
+   "pattern": "False friends"
+  },
+  {
+   "word": "das Kind",
+   "english": "kind",
+   "meaning": "child",
+   "example": "Das Kind spielt im Garten.",
+   "translation": "The child plays in the garden.",
+   "pattern": "False friends"
+  },
+  {
+   "word": "der Mist",
+   "english": "mist",
+   "meaning": "rubbish, dung",
+   "example": "So ein Mist!",
+   "translation": "What rubbish! / Damn!",
+   "pattern": "False friends"
+  },
+  {
+   "word": "eventuell",
+   "english": "eventually",
+   "meaning": "possibly",
+   "example": "Eventuell komme ich später.",
+   "translation": "I might come later.",
+   "pattern": "False friends"
+  },
+  {
+   "word": "aktuell",
+   "english": "actual",
+   "meaning": "current",
+   "example": "Das sind die aktuellen Nachrichten.",
+   "translation": "That's the current news.",
+   "pattern": "False friends"
+  },
+  {
+   "word": "sensibel",
+   "english": "sensible",
+   "meaning": "sensitive",
+   "example": "Sie ist sehr sensibel.",
+   "translation": "She is very sensitive.",
    "pattern": "False friends"
   }
  ],
@@ -4583,6 +4583,52 @@
     [
      "also",
      "also"
+    ]
+   ]
+  },
+  {
+   "id": 73,
+   "pattern": "False friends",
+   "words": [
+    [
+     "bald",
+     "bald"
+    ],
+    [
+     "brave",
+     "brav"
+    ],
+    [
+     "fast",
+     "fast"
+    ],
+    [
+     "rock",
+     "der Rock"
+    ],
+    [
+     "art",
+     "die Art"
+    ],
+    [
+     "kind",
+     "das Kind"
+    ],
+    [
+     "mist",
+     "der Mist"
+    ],
+    [
+     "eventually",
+     "eventuell"
+    ],
+    [
+     "actual",
+     "aktuell"
+    ],
+    [
+     "sensible",
+     "sensibel"
     ]
    ]
   }
