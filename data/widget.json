@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 2,
+ "today": 3,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "stattdessen",
+   "meaning": "instead / rather",
+   "example": "Er hat nicht zugesagt, sondern stattdessen eine Absage erteilt.",
+   "translation": "He did not agree, but instead declined.",
+   "hint": "",
+   "date": "2026-12-27",
+   "time": "09:07",
+   "exam": false
+  },
   {
    "word": "möglicherweise",
    "meaning": "possibly / perhaps",
@@ -395,98 +405,88 @@
    "date": "2026-12-24",
    "time": "15:07",
    "exam": false
-  },
-  {
-   "word": "die Folge",
-   "meaning": "consequence / result / outcome",
-   "example": "Die neue Gesetzgebung hat schwerwiegende Folgen für den Verkehr.",
-   "translation": "The new legislation has serious consequences for traffic.",
-   "hint": "Pl. die Folgen",
-   "date": "2026-12-24",
-   "time": "14:37",
-   "exam": false
   }
  ],
  "patterns": [
   {
-   "word": "die Anwesenheit",
-   "english": "presence",
-   "meaning": "presence",
-   "example": "Die Anwesenheit ist Pflicht.",
-   "translation": "Attendance is compulsory.",
-   "pattern": "Suffix -heit"
-  },
-  {
-   "word": "die Gewohnheit",
-   "english": "habit",
-   "meaning": "habit",
-   "example": "Das ist eine schlechte Gewohnheit.",
-   "translation": "That's a bad habit.",
-   "pattern": "Suffix -heit"
-  },
-  {
-   "word": "die Zufriedenheit",
-   "english": "satisfaction",
-   "meaning": "satisfaction",
-   "example": "Kundenzufriedenheit ist unser Ziel.",
-   "translation": "Customer satisfaction is our goal.",
-   "pattern": "Suffix -heit"
-  },
-  {
-   "word": "die Gleichheit",
-   "english": "equality",
-   "meaning": "equality",
-   "example": "Wir kämpfen für Gleichheit.",
-   "translation": "We fight for equality.",
-   "pattern": "Suffix -heit"
-  },
-  {
-   "word": "die Unsicherheit",
-   "english": "uncertainty",
-   "meaning": "uncertainty",
-   "example": "Die Unsicherheit ist groß.",
-   "translation": "The uncertainty is great.",
-   "pattern": "Suffix -heit"
-  },
-  {
-   "word": "die Tätigkeit",
-   "english": "activity",
-   "meaning": "activity",
-   "example": "Welche Tätigkeit machen Sie?",
-   "translation": "What activity do you do?",
+   "word": "die Sehenswürdigkeit",
+   "english": "sightseeing spot",
+   "meaning": "sightseeing spot",
+   "example": "Der Dom ist eine Sehenswürdigkeit.",
+   "translation": "The cathedral is a sight worth seeing.",
    "pattern": "Suffix -keit"
   },
   {
-   "word": "die Schwierigkeit",
-   "english": "difficulty",
-   "meaning": "difficulty",
-   "example": "Ich habe Schwierigkeiten mit der Grammatik.",
-   "translation": "I have difficulties with grammar.",
+   "word": "die Persönlichkeit",
+   "english": "personality",
+   "meaning": "personality",
+   "example": "Er hat eine tolle Persönlichkeit.",
+   "translation": "He has a great personality.",
    "pattern": "Suffix -keit"
   },
   {
-   "word": "die Freundlichkeit",
-   "english": "friendliness",
-   "meaning": "friendliness",
-   "example": "Danke für Ihre Freundlichkeit.",
-   "translation": "Thank you for your friendliness.",
+   "word": "die Gerechtigkeit",
+   "english": "justice",
+   "meaning": "justice",
+   "example": "Wir wollen Gerechtigkeit.",
+   "translation": "We want justice.",
    "pattern": "Suffix -keit"
   },
   {
-   "word": "die Wirklichkeit",
-   "english": "reality",
-   "meaning": "reality",
-   "example": "In Wirklichkeit ist es anders.",
-   "translation": "In reality it's different.",
+   "word": "die Nachhaltigkeit",
+   "english": "sustainability",
+   "meaning": "sustainability",
+   "example": "Nachhaltigkeit ist ein großes Thema.",
+   "translation": "Sustainability is a big topic.",
    "pattern": "Suffix -keit"
   },
   {
-   "word": "die Einsamkeit",
-   "english": "loneliness",
-   "meaning": "loneliness",
-   "example": "Viele alte Menschen leiden unter Einsamkeit.",
-   "translation": "Many old people suffer from loneliness.",
+   "word": "die Unabhängigkeit",
+   "english": "independence",
+   "meaning": "independence",
+   "example": "Er schätzt seine Unabhängigkeit.",
+   "translation": "He values his independence.",
    "pattern": "Suffix -keit"
+  },
+  {
+   "word": "die Wichtigkeit",
+   "english": "importance",
+   "meaning": "importance",
+   "example": "Ich verstehe die Wichtigkeit.",
+   "translation": "I understand the importance.",
+   "pattern": "Suffix -keit"
+  },
+  {
+   "word": "die Feuchtigkeit",
+   "english": "humidity, moisture",
+   "meaning": "humidity, moisture",
+   "example": "Die Creme gibt der Haut Feuchtigkeit.",
+   "translation": "The cream gives the skin moisture.",
+   "pattern": "Suffix -keit"
+  },
+  {
+   "word": "die Fähigkeit",
+   "english": "ability",
+   "meaning": "ability",
+   "example": "Sie hat viele Fähigkeiten.",
+   "translation": "She has many abilities.",
+   "pattern": "Suffix -keit"
+  },
+  {
+   "word": "die Genauigkeit",
+   "english": "accuracy",
+   "meaning": "accuracy",
+   "example": "Die Arbeit braucht viel Genauigkeit.",
+   "translation": "The work needs a lot of accuracy.",
+   "pattern": "Suffix -keit"
+  },
+  {
+   "word": "die Lösung",
+   "english": "solution",
+   "meaning": "solution",
+   "example": "Das ist die beste Lösung.",
+   "translation": "That's the best solution.",
+   "pattern": "Suffix -ung"
   }
  ],
  "batches": [
@@ -4031,6 +4031,52 @@
     [
      "loneliness",
      "die Einsamkeit"
+    ]
+   ]
+  },
+  {
+   "id": 63,
+   "pattern": "Suffix -keit + Suffix -ung",
+   "words": [
+    [
+     "sightseeing spot",
+     "die Sehenswürdigkeit"
+    ],
+    [
+     "personality",
+     "die Persönlichkeit"
+    ],
+    [
+     "justice",
+     "die Gerechtigkeit"
+    ],
+    [
+     "sustainability",
+     "die Nachhaltigkeit"
+    ],
+    [
+     "independence",
+     "die Unabhängigkeit"
+    ],
+    [
+     "importance",
+     "die Wichtigkeit"
+    ],
+    [
+     "humidity, moisture",
+     "die Feuchtigkeit"
+    ],
+    [
+     "ability",
+     "die Fähigkeit"
+    ],
+    [
+     "accuracy",
+     "die Genauigkeit"
+    ],
+    [
+     "solution",
+     "die Lösung"
     ]
    ]
   }
