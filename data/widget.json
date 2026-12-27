@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "liebevoll",
-   "english": "loving",
-   "meaning": "loving",
-   "example": "Sie ist eine liebevolle Mutter.",
-   "translation": "She is a loving mother.",
-   "pattern": "Suffix -voll"
-  },
-  {
-   "word": "geheimnisvoll",
-   "english": "mysterious",
-   "meaning": "mysterious",
-   "example": "Sie lächelt geheimnisvoll.",
-   "translation": "She smiles mysteriously.",
-   "pattern": "Suffix -voll"
-  },
-  {
-   "word": "regelmäßig",
-   "english": "regular",
-   "meaning": "regular",
-   "example": "Ich mache regelmäßig Sport.",
-   "translation": "I do sport regularly.",
-   "pattern": "Suffix -mäßig"
-  },
-  {
-   "word": "planmäßig",
-   "english": "as planned",
-   "meaning": "on schedule",
-   "example": "Der Zug fährt planmäßig ab.",
-   "translation": "The train leaves on schedule.",
-   "pattern": "Suffix -mäßig"
-  },
-  {
-   "word": "mäßig",
-   "english": "moderate",
-   "meaning": "moderate",
-   "example": "Das Wetter war nur mäßig.",
-   "translation": "The weather was only moderate.",
-   "pattern": "Suffix -mäßig"
-  },
-  {
-   "word": "verhältnismäßig",
-   "english": "relatively",
-   "meaning": "relatively",
-   "example": "Die Wohnung ist verhältnismäßig billig.",
-   "translation": "The apartment is relatively cheap.",
-   "pattern": "Suffix -mäßig"
-  },
-  {
-   "word": "gleichmäßig",
-   "english": "even, uniform",
-   "meaning": "even, uniform",
-   "example": "Verteile die Butter gleichmäßig.",
-   "translation": "Spread the butter evenly.",
-   "pattern": "Suffix -mäßig"
-  },
-  {
-   "word": "unregelmäßig",
-   "english": "irregular",
-   "meaning": "irregular",
-   "example": "Die Verben sind unregelmäßig.",
-   "translation": "The verbs are irregular.",
-   "pattern": "Suffix -mäßig"
-  },
-  {
-   "word": "das Brötchen",
-   "english": "bread roll",
-   "meaning": "bread roll",
-   "example": "Zum Frühstück esse ich zwei Brötchen.",
-   "translation": "I eat two rolls for breakfast.",
+   "word": "das Häuschen",
+   "english": "little house",
+   "meaning": "little house",
+   "example": "Sie wohnen in einem kleinen Häuschen.",
+   "translation": "They live in a little house.",
    "pattern": "Diminutives -chen / -lein"
   },
   {
-   "word": "das Mädchen",
-   "english": "girl",
-   "meaning": "girl",
-   "example": "Das Mädchen spielt Fußball.",
-   "translation": "The girl plays football.",
+   "word": "das Kätzchen",
+   "english": "little cat",
+   "meaning": "kitten",
+   "example": "Das Kätzchen spielt mit dem Ball.",
+   "translation": "The kitten is playing with the ball.",
    "pattern": "Diminutives -chen / -lein"
+  },
+  {
+   "word": "das Eichhörnchen",
+   "english": "squirrel",
+   "meaning": "squirrel",
+   "example": "Im Park sehe ich ein Eichhörnchen.",
+   "translation": "I see a squirrel in the park.",
+   "pattern": "Diminutives -chen / -lein"
+  },
+  {
+   "word": "das Kaninchen",
+   "english": "rabbit",
+   "meaning": "rabbit",
+   "example": "Die Kinder haben ein Kaninchen.",
+   "translation": "The children have a rabbit.",
+   "pattern": "Diminutives -chen / -lein"
+  },
+  {
+   "word": "das Stückchen",
+   "english": "little piece",
+   "meaning": "little piece",
+   "example": "Möchtest du ein Stückchen Kuchen?",
+   "translation": "Would you like a little piece of cake?",
+   "pattern": "Diminutives -chen / -lein"
+  },
+  {
+   "word": "das Märchen",
+   "english": "fairy tale",
+   "meaning": "fairy tale",
+   "example": "Oma erzählt ein Märchen.",
+   "translation": "Grandma tells a fairy tale.",
+   "pattern": "Diminutives -chen / -lein"
+  },
+  {
+   "word": "das Gift",
+   "english": "gift",
+   "meaning": "poison",
+   "example": "Das Gift ist sehr gefährlich.",
+   "translation": "The poison is very dangerous.",
+   "pattern": "False friends"
+  },
+  {
+   "word": "der Chef",
+   "english": "chef",
+   "meaning": "boss",
+   "example": "Mein Chef ist heute nicht da.",
+   "translation": "My boss isn't here today.",
+   "pattern": "False friends"
+  },
+  {
+   "word": "das Handy",
+   "english": "handy",
+   "meaning": "mobile phone",
+   "example": "Mein Handy ist kaputt.",
+   "translation": "My mobile phone is broken.",
+   "pattern": "False friends"
+  },
+  {
+   "word": "also",
+   "english": "also",
+   "meaning": "so, therefore",
+   "example": "Also, was machen wir jetzt?",
+   "translation": "So, what do we do now?",
+   "pattern": "False friends"
   }
  ],
  "batches": [
@@ -4537,6 +4537,52 @@
     [
      "girl",
      "das Mädchen"
+    ]
+   ]
+  },
+  {
+   "id": 72,
+   "pattern": "Diminutives -chen / -lein + False friends",
+   "words": [
+    [
+     "little house",
+     "das Häuschen"
+    ],
+    [
+     "little cat",
+     "das Kätzchen"
+    ],
+    [
+     "squirrel",
+     "das Eichhörnchen"
+    ],
+    [
+     "rabbit",
+     "das Kaninchen"
+    ],
+    [
+     "little piece",
+     "das Stückchen"
+    ],
+    [
+     "fairy tale",
+     "das Märchen"
+    ],
+    [
+     "gift",
+     "das Gift"
+    ],
+    [
+     "chef",
+     "der Chef"
+    ],
+    [
+     "handy",
+     "das Handy"
+    ],
+    [
+     "also",
+     "also"
     ]
    ]
   }
