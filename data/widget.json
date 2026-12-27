@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "möglich",
-   "english": "possible",
-   "meaning": "possible",
-   "example": "So schnell wie möglich.",
-   "translation": "As quickly as possible.",
+   "word": "öffentlich",
+   "english": "public",
+   "meaning": "public",
+   "example": "Die Toiletten sind öffentlich.",
+   "translation": "The toilets are public.",
    "pattern": "Suffix -lich"
   },
   {
-   "word": "persönlich",
-   "english": "personal",
-   "meaning": "personal",
-   "example": "Ich kenne ihn persönlich.",
-   "translation": "I know him personally.",
+   "word": "natürlich",
+   "english": "natural",
+   "meaning": "of course",
+   "example": "Natürlich helfe ich dir!",
+   "translation": "Of course I'll help you!",
    "pattern": "Suffix -lich"
   },
   {
-   "word": "täglich",
-   "english": "daily",
-   "meaning": "daily",
-   "example": "Ich laufe täglich fünf Kilometer.",
-   "translation": "I run five kilometres daily.",
+   "word": "zusätzlich",
+   "english": "additional",
+   "meaning": "additional",
+   "example": "Das kostet zusätzlich fünf Euro.",
+   "translation": "That costs an additional five euros.",
    "pattern": "Suffix -lich"
   },
   {
-   "word": "jährlich",
-   "english": "annual",
-   "meaning": "annual",
-   "example": "Die Gebühr wird jährlich bezahlt.",
-   "translation": "The fee is paid annually.",
+   "word": "beruflich",
+   "english": "professional",
+   "meaning": "professional",
+   "example": "Ich bin beruflich in Berlin.",
+   "translation": "I'm in Berlin for work.",
    "pattern": "Suffix -lich"
   },
   {
-   "word": "monatlich",
-   "english": "monthly",
-   "meaning": "monthly",
-   "example": "Die Miete wird monatlich bezahlt.",
-   "translation": "The rent is paid monthly.",
+   "word": "hässlich",
+   "english": "ugly",
+   "meaning": "ugly",
+   "example": "Das Gebäude ist hässlich.",
+   "translation": "The building is ugly.",
    "pattern": "Suffix -lich"
   },
   {
-   "word": "glücklich",
-   "english": "happy",
-   "meaning": "happy",
-   "example": "Ich bin sehr glücklich.",
-   "translation": "I am very happy.",
+   "word": "verständlich",
+   "english": "understandable",
+   "meaning": "understandable",
+   "example": "Der Text ist gut verständlich.",
+   "translation": "The text is easy to understand.",
    "pattern": "Suffix -lich"
   },
   {
-   "word": "deutlich",
-   "english": "clear",
-   "meaning": "clear",
-   "example": "Sprich bitte deutlich.",
-   "translation": "Please speak clearly.",
+   "word": "gesetzlich",
+   "english": "legal",
+   "meaning": "legal",
+   "example": "Das ist gesetzlich verboten.",
+   "translation": "That is forbidden by law.",
    "pattern": "Suffix -lich"
   },
   {
-   "word": "endlich",
-   "english": "finally",
-   "meaning": "finally",
-   "example": "Endlich ist Wochenende!",
-   "translation": "Finally it's the weekend!",
-   "pattern": "Suffix -lich"
+   "word": "arbeitslos",
+   "english": "unemployed",
+   "meaning": "unemployed",
+   "example": "Er ist seit einem Jahr arbeitslos.",
+   "translation": "He has been unemployed for a year.",
+   "pattern": "Suffix -los"
   },
   {
-   "word": "wahrscheinlich",
-   "english": "probably",
-   "meaning": "probably",
-   "example": "Wahrscheinlich regnet es morgen.",
-   "translation": "It will probably rain tomorrow.",
-   "pattern": "Suffix -lich"
+   "word": "kostenlos",
+   "english": "free of charge",
+   "meaning": "free of charge",
+   "example": "Der Eintritt ist kostenlos.",
+   "translation": "Admission is free.",
+   "pattern": "Suffix -los"
   },
   {
-   "word": "ehrlich",
-   "english": "honest",
-   "meaning": "honest",
-   "example": "Sei bitte ehrlich zu mir.",
-   "translation": "Please be honest with me.",
-   "pattern": "Suffix -lich"
+   "word": "hilflos",
+   "english": "helpless",
+   "meaning": "helpless",
+   "example": "Ich fühle mich hilflos.",
+   "translation": "I feel helpless.",
+   "pattern": "Suffix -los"
   }
  ],
  "batches": [
@@ -4399,6 +4399,52 @@
     [
      "honest",
      "ehrlich"
+    ]
+   ]
+  },
+  {
+   "id": 68,
+   "pattern": "Suffix -lich + Suffix -los",
+   "words": [
+    [
+     "public",
+     "öffentlich"
+    ],
+    [
+     "natural",
+     "natürlich"
+    ],
+    [
+     "additional",
+     "zusätzlich"
+    ],
+    [
+     "professional",
+     "beruflich"
+    ],
+    [
+     "ugly",
+     "hässlich"
+    ],
+    [
+     "understandable",
+     "verständlich"
+    ],
+    [
+     "legal",
+     "gesetzlich"
+    ],
+    [
+     "unemployed",
+     "arbeitslos"
+    ],
+    [
+     "free of charge",
+     "kostenlos"
+    ],
+    [
+     "helpless",
+     "hilflos"
     ]
    ]
   }
