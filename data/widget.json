@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 10,
+ "today": 11,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "der Stau",
+   "meaning": "traffic jam / congestion",
+   "example": "Wegen des Unfalls gab es auf der Autobahn einen großen Stau.",
+   "translation": "Because of the accident there was a major traffic jam on the highway.",
+   "hint": "Pl. die Staus",
+   "date": "2026-12-27",
+   "time": "13:07",
+   "exam": false
+  },
   {
    "word": "sich ärgern über",
    "meaning": "to be annoyed about",
@@ -395,97 +405,87 @@
    "date": "2026-12-25",
    "time": "09:38",
    "exam": false
-  },
-  {
-   "word": "ausgebucht",
-   "meaning": "fully booked / reserved",
-   "example": "Das Hotel ist in den Ferien komplett ausgebucht.",
-   "translation": "The hotel is completely booked out during the holidays.",
-   "hint": "",
-   "date": "2026-12-25",
-   "time": "09:07",
-   "exam": false
   }
  ],
  "patterns": [
   {
-   "word": "die Richtung",
-   "english": "direction",
-   "meaning": "direction",
-   "example": "In welche Richtung müssen wir?",
-   "translation": "Which direction do we have to go?",
-   "pattern": "Suffix -ung"
-  },
-  {
-   "word": "die Versicherung",
-   "english": "insurance",
-   "meaning": "insurance",
-   "example": "Ich brauche eine neue Versicherung.",
-   "translation": "I need new insurance.",
-   "pattern": "Suffix -ung"
-  },
-  {
-   "word": "die Ausrüstung",
-   "english": "equipment",
-   "meaning": "equipment",
-   "example": "Die Ausrüstung ist teuer.",
-   "translation": "The equipment is expensive.",
-   "pattern": "Suffix -ung"
-  },
-  {
-   "word": "die Abrechnung",
-   "english": "statement",
-   "meaning": "statement, settlement",
-   "example": "Die Abrechnung kommt am Monatsende.",
-   "translation": "The statement comes at the end of the month.",
-   "pattern": "Suffix -ung"
-  },
-  {
-   "word": "die Freundschaft",
-   "english": "friendship",
-   "meaning": "friendship",
-   "example": "Unsere Freundschaft ist mir wichtig.",
-   "translation": "Our friendship is important to me.",
+   "word": "die Schwangerschaft",
+   "english": "pregnancy",
+   "meaning": "pregnancy",
+   "example": "Die Schwangerschaft verlief gut.",
+   "translation": "The pregnancy went well.",
    "pattern": "Suffix -schaft"
   },
   {
-   "word": "die Wirtschaft",
-   "english": "economy",
-   "meaning": "economy",
-   "example": "Die Wirtschaft wächst.",
-   "translation": "The economy is growing.",
+   "word": "die Meisterschaft",
+   "english": "championship",
+   "meaning": "championship",
+   "example": "Die Meisterschaft beginnt im Juni.",
+   "translation": "The championship starts in June.",
    "pattern": "Suffix -schaft"
   },
   {
-   "word": "die Wissenschaft",
-   "english": "science",
-   "meaning": "science",
-   "example": "Die Wissenschaft hat eine Antwort.",
-   "translation": "Science has an answer.",
+   "word": "die Mitgliedschaft",
+   "english": "membership",
+   "meaning": "membership",
+   "example": "Die Mitgliedschaft kostet zehn Euro.",
+   "translation": "The membership costs ten euros.",
    "pattern": "Suffix -schaft"
   },
   {
-   "word": "die Landschaft",
-   "english": "landscape",
-   "meaning": "landscape",
-   "example": "Die Landschaft ist wunderschön.",
-   "translation": "The landscape is beautiful.",
+   "word": "die Bereitschaft",
+   "english": "willingness",
+   "meaning": "readiness",
+   "example": "Er zeigt große Bereitschaft.",
+   "translation": "He shows great willingness.",
    "pattern": "Suffix -schaft"
   },
   {
-   "word": "die Mannschaft",
-   "english": "team (sports)",
-   "meaning": "team (sports)",
-   "example": "Unsere Mannschaft hat gewonnen.",
-   "translation": "Our team has won.",
+   "word": "die Botschaft",
+   "english": "message",
+   "meaning": "message, embassy",
+   "example": "Die Botschaft ist in Berlin.",
+   "translation": "The embassy is in Berlin.",
    "pattern": "Suffix -schaft"
   },
   {
-   "word": "die Nachbarschaft",
-   "english": "neighbourhood",
-   "meaning": "neighbourhood",
-   "example": "Wir haben eine nette Nachbarschaft.",
-   "translation": "We have a nice neighbourhood.",
+   "word": "die Leidenschaft",
+   "english": "passion",
+   "meaning": "passion",
+   "example": "Kochen ist meine Leidenschaft.",
+   "translation": "Cooking is my passion.",
+   "pattern": "Suffix -schaft"
+  },
+  {
+   "word": "die Eigenschaft",
+   "english": "property",
+   "meaning": "quality, trait",
+   "example": "Geduld ist eine gute Eigenschaft.",
+   "translation": "Patience is a good quality.",
+   "pattern": "Suffix -schaft"
+  },
+  {
+   "word": "die Verwandtschaft",
+   "english": "relatives",
+   "meaning": "relatives",
+   "example": "Die ganze Verwandtschaft kommt zur Hochzeit.",
+   "translation": "All the relatives are coming to the wedding.",
+   "pattern": "Suffix -schaft"
+  },
+  {
+   "word": "die Landwirtschaft",
+   "english": "agriculture",
+   "meaning": "agriculture",
+   "example": "Er arbeitet in der Landwirtschaft.",
+   "translation": "He works in agriculture.",
+   "pattern": "Suffix -schaft"
+  },
+  {
+   "word": "die Partnerschaft",
+   "english": "partnership",
+   "meaning": "partnership",
+   "example": "Die Städte haben eine Partnerschaft.",
+   "translation": "The cities have a partnership.",
    "pattern": "Suffix -schaft"
   }
  ],
@@ -4215,6 +4215,52 @@
     [
      "neighbourhood",
      "die Nachbarschaft"
+    ]
+   ]
+  },
+  {
+   "id": 65,
+   "pattern": "Suffix -schaft",
+   "words": [
+    [
+     "pregnancy",
+     "die Schwangerschaft"
+    ],
+    [
+     "championship",
+     "die Meisterschaft"
+    ],
+    [
+     "membership",
+     "die Mitgliedschaft"
+    ],
+    [
+     "willingness",
+     "die Bereitschaft"
+    ],
+    [
+     "message",
+     "die Botschaft"
+    ],
+    [
+     "passion",
+     "die Leidenschaft"
+    ],
+    [
+     "property",
+     "die Eigenschaft"
+    ],
+    [
+     "relatives",
+     "die Verwandtschaft"
+    ],
+    [
+     "agriculture",
+     "die Landwirtschaft"
+    ],
+    [
+     "partnership",
+     "die Partnerschaft"
     ]
    ]
   }
