@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "bald",
-   "english": "bald",
-   "meaning": "soon",
-   "example": "Bis bald!",
-   "translation": "See you soon!",
+   "word": "sympathisch",
+   "english": "sympathetic",
+   "meaning": "likeable",
+   "example": "Dein Kollege ist sympathisch.",
+   "translation": "Your colleague is likeable.",
    "pattern": "False friends"
   },
   {
-   "word": "brav",
-   "english": "brave",
-   "meaning": "well-behaved",
-   "example": "Die Kinder waren heute brav.",
-   "translation": "The children were well-behaved today.",
+   "word": "wer",
+   "english": "where",
+   "meaning": "who",
+   "example": "Wer ist das?",
+   "translation": "Who is that?",
    "pattern": "False friends"
   },
   {
-   "word": "fast",
-   "english": "fast",
-   "meaning": "almost",
-   "example": "Ich bin fast fertig.",
-   "translation": "I'm almost done.",
+   "word": "will",
+   "english": "will",
+   "meaning": "want",
+   "example": "Ich will nach Hause.",
+   "translation": "I want to go home.",
    "pattern": "False friends"
   },
   {
-   "word": "der Rock",
-   "english": "rock",
-   "meaning": "skirt",
-   "example": "Sie trägt einen roten Rock.",
-   "translation": "She's wearing a red skirt.",
+   "word": "die Wand",
+   "english": "wand",
+   "meaning": "wall",
+   "example": "Das Bild hängt an der Wand.",
+   "translation": "The picture hangs on the wall.",
    "pattern": "False friends"
   },
   {
-   "word": "die Art",
-   "english": "art",
-   "meaning": "kind, type, way",
-   "example": "Das ist eine Art Kuchen.",
-   "translation": "That's a kind of cake.",
+   "word": "der Rat",
+   "english": "rat",
+   "meaning": "advice",
+   "example": "Kannst du mir einen Rat geben?",
+   "translation": "Can you give me some advice?",
    "pattern": "False friends"
   },
   {
-   "word": "das Kind",
-   "english": "kind",
-   "meaning": "child",
-   "example": "Das Kind spielt im Garten.",
-   "translation": "The child plays in the garden.",
+   "word": "der See",
+   "english": "see",
+   "meaning": "lake",
+   "example": "Wir schwimmen im See.",
+   "translation": "We swim in the lake.",
    "pattern": "False friends"
   },
   {
-   "word": "der Mist",
-   "english": "mist",
-   "meaning": "rubbish, dung",
-   "example": "So ein Mist!",
-   "translation": "What rubbish! / Damn!",
+   "word": "hell",
+   "english": "hell",
+   "meaning": "bright",
+   "example": "Das Zimmer ist schön hell.",
+   "translation": "The room is nicely bright.",
    "pattern": "False friends"
   },
   {
-   "word": "eventuell",
-   "english": "eventually",
-   "meaning": "possibly",
-   "example": "Eventuell komme ich später.",
-   "translation": "I might come later.",
+   "word": "spenden",
+   "english": "spend",
+   "meaning": "donate",
+   "example": "Wir spenden Geld für Kinder.",
+   "translation": "We donate money for children.",
    "pattern": "False friends"
   },
   {
-   "word": "aktuell",
-   "english": "actual",
-   "meaning": "current",
-   "example": "Das sind die aktuellen Nachrichten.",
-   "translation": "That's the current news.",
+   "word": "die Rente",
+   "english": "rent",
+   "meaning": "pension",
+   "example": "Er geht bald in Rente.",
+   "translation": "He's retiring soon.",
    "pattern": "False friends"
   },
   {
-   "word": "sensibel",
-   "english": "sensible",
-   "meaning": "sensitive",
-   "example": "Sie ist sehr sensibel.",
-   "translation": "She is very sensitive.",
+   "word": "blank",
+   "english": "blank",
+   "meaning": "shiny, broke",
+   "example": "Ich bin total blank.",
+   "translation": "I'm totally broke.",
    "pattern": "False friends"
   }
  ],
@@ -4629,6 +4629,52 @@
     [
      "sensible",
      "sensibel"
+    ]
+   ]
+  },
+  {
+   "id": 73,
+   "pattern": "False friends",
+   "words": [
+    [
+     "sympathetic",
+     "sympathisch"
+    ],
+    [
+     "where",
+     "wer"
+    ],
+    [
+     "will",
+     "will"
+    ],
+    [
+     "wand",
+     "die Wand"
+    ],
+    [
+     "rat",
+     "der Rat"
+    ],
+    [
+     "see",
+     "der See"
+    ],
+    [
+     "hell",
+     "hell"
+    ],
+    [
+     "spend",
+     "spenden"
+    ],
+    [
+     "rent",
+     "die Rente"
+    ],
+    [
+     "blank",
+     "blank"
     ]
    ]
   }
