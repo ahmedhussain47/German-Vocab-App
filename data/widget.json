@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 12,
+ "today": 13,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "verträglich",
+   "meaning": "socially acceptable / tolerable",
+   "example": "Die Lösung muss sozial verträglich sein.",
+   "translation": "The solution must be socially tolerable.",
+   "hint": "",
+   "date": "2026-12-27",
+   "time": "14:07",
+   "exam": false
+  },
   {
    "word": "veranstalten",
    "meaning": "organize / hold",
@@ -395,98 +405,88 @@
    "date": "2026-12-25",
    "time": "10:37",
    "exam": false
-  },
-  {
-   "word": "achten auf",
-   "meaning": "pay attention to",
-   "example": "Achten Sie auf die aktuellen Sicherheitsbestimmungen.",
-   "translation": "Pay attention to the current safety regulations.",
-   "hint": "auf + Akkusativ",
-   "date": "2026-12-25",
-   "time": "10:07",
-   "exam": false
   }
  ],
  "patterns": [
   {
-   "word": "die Schwangerschaft",
-   "english": "pregnancy",
-   "meaning": "pregnancy",
-   "example": "Die Schwangerschaft verlief gut.",
-   "translation": "The pregnancy went well.",
+   "word": "die Herrschaft",
+   "english": "rule, reign",
+   "meaning": "rule, reign",
+   "example": "Die Herrschaft des Königs war lang.",
+   "translation": "The king's reign was long.",
    "pattern": "Suffix -schaft"
   },
   {
-   "word": "die Meisterschaft",
-   "english": "championship",
-   "meaning": "championship",
-   "example": "Die Meisterschaft beginnt im Juni.",
-   "translation": "The championship starts in June.",
+   "word": "die Belegschaft",
+   "english": "crew, staff",
+   "meaning": "crew, staff",
+   "example": "Die Belegschaft feiert Weihnachten.",
+   "translation": "The staff celebrate Christmas.",
    "pattern": "Suffix -schaft"
   },
   {
-   "word": "die Mitgliedschaft",
-   "english": "membership",
-   "meaning": "membership",
-   "example": "Die Mitgliedschaft kostet zehn Euro.",
-   "translation": "The membership costs ten euros.",
-   "pattern": "Suffix -schaft"
+   "word": "das Wachstum",
+   "english": "growth",
+   "meaning": "growth",
+   "example": "Das Wachstum der Wirtschaft ist schwach.",
+   "translation": "Economic growth is weak.",
+   "pattern": "Suffix -tum"
   },
   {
-   "word": "die Bereitschaft",
-   "english": "willingness",
-   "meaning": "readiness",
-   "example": "Er zeigt große Bereitschaft.",
-   "translation": "He shows great willingness.",
-   "pattern": "Suffix -schaft"
-  },
-  {
-   "word": "die Botschaft",
-   "english": "message",
-   "meaning": "message, embassy",
-   "example": "Die Botschaft ist in Berlin.",
-   "translation": "The embassy is in Berlin.",
-   "pattern": "Suffix -schaft"
-  },
-  {
-   "word": "die Leidenschaft",
-   "english": "passion",
-   "meaning": "passion",
-   "example": "Kochen ist meine Leidenschaft.",
-   "translation": "Cooking is my passion.",
-   "pattern": "Suffix -schaft"
-  },
-  {
-   "word": "die Eigenschaft",
+   "word": "das Eigentum",
    "english": "property",
-   "meaning": "quality, trait",
-   "example": "Geduld ist eine gute Eigenschaft.",
-   "translation": "Patience is a good quality.",
-   "pattern": "Suffix -schaft"
+   "meaning": "property",
+   "example": "Das Haus ist unser Eigentum.",
+   "translation": "The house is our property.",
+   "pattern": "Suffix -tum"
   },
   {
-   "word": "die Verwandtschaft",
-   "english": "relatives",
-   "meaning": "relatives",
-   "example": "Die ganze Verwandtschaft kommt zur Hochzeit.",
-   "translation": "All the relatives are coming to the wedding.",
-   "pattern": "Suffix -schaft"
+   "word": "der Irrtum",
+   "english": "mistake, error",
+   "meaning": "mistake, error",
+   "example": "Das war ein Irrtum.",
+   "translation": "That was a mistake.",
+   "pattern": "Suffix -tum"
   },
   {
-   "word": "die Landwirtschaft",
-   "english": "agriculture",
-   "meaning": "agriculture",
-   "example": "Er arbeitet in der Landwirtschaft.",
-   "translation": "He works in agriculture.",
-   "pattern": "Suffix -schaft"
+   "word": "der Reichtum",
+   "english": "wealth",
+   "meaning": "wealth",
+   "example": "Gesundheit ist der größte Reichtum.",
+   "translation": "Health is the greatest wealth.",
+   "pattern": "Suffix -tum"
   },
   {
-   "word": "die Partnerschaft",
-   "english": "partnership",
-   "meaning": "partnership",
-   "example": "Die Städte haben eine Partnerschaft.",
-   "translation": "The cities have a partnership.",
-   "pattern": "Suffix -schaft"
+   "word": "das Christentum",
+   "english": "Christianity",
+   "meaning": "Christianity",
+   "example": "Das Christentum ist eine Weltreligion.",
+   "translation": "Christianity is a world religion.",
+   "pattern": "Suffix -tum"
+  },
+  {
+   "word": "das Judentum",
+   "english": "Judaism",
+   "meaning": "Judaism",
+   "example": "Das Judentum hat eine lange Geschichte.",
+   "translation": "Judaism has a long history.",
+   "pattern": "Suffix -tum"
+  },
+  {
+   "word": "das Bistum",
+   "english": "bishopric",
+   "meaning": "diocese",
+   "example": "Das Bistum ist sehr alt.",
+   "translation": "The diocese is very old.",
+   "pattern": "Suffix -tum"
+  },
+  {
+   "word": "dankbar",
+   "english": "grateful",
+   "meaning": "grateful",
+   "example": "Ich bin dir sehr dankbar.",
+   "translation": "I'm very grateful to you.",
+   "pattern": "Suffix -bar"
   }
  ],
  "batches": [
@@ -4261,6 +4261,52 @@
     [
      "partnership",
      "die Partnerschaft"
+    ]
+   ]
+  },
+  {
+   "id": 65,
+   "pattern": "Suffix -schaft + Suffix -tum + Suffix -bar",
+   "words": [
+    [
+     "rule, reign",
+     "die Herrschaft"
+    ],
+    [
+     "crew, staff",
+     "die Belegschaft"
+    ],
+    [
+     "growth",
+     "das Wachstum"
+    ],
+    [
+     "property",
+     "das Eigentum"
+    ],
+    [
+     "mistake, error",
+     "der Irrtum"
+    ],
+    [
+     "wealth",
+     "der Reichtum"
+    ],
+    [
+     "Christianity",
+     "das Christentum"
+    ],
+    [
+     "Judaism",
+     "das Judentum"
+    ],
+    [
+     "bishopric",
+     "das Bistum"
+    ],
+    [
+     "grateful",
+     "dankbar"
     ]
    ]
   }
