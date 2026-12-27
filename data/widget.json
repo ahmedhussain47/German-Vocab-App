@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 1,
+ "today": 2,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "möglicherweise",
+   "meaning": "possibly / perhaps",
+   "example": "Möglicherweise verschiebt sich die Besprechung auf morgen.",
+   "translation": "The meeting may be postponed to tomorrow.",
+   "hint": "",
+   "date": "2026-12-27",
+   "time": "08:37",
+   "exam": false
+  },
   {
    "word": "chronisch",
    "meaning": "chronic",
@@ -394,16 +404,6 @@
    "hint": "Pl. die Folgen",
    "date": "2026-12-24",
    "time": "14:37",
-   "exam": false
-  },
-  {
-   "word": "verfügen über",
-   "meaning": "have at one's disposal",
-   "example": "Die Gemeinde verfügt über ein großes Angebot an Integrationskursen.",
-   "translation": "The municipality has at its disposal a wide range of integration courses.",
-   "hint": "über + Akkusativ",
-   "date": "2026-12-24",
-   "time": "14:07",
    "exam": false
   }
  ],
