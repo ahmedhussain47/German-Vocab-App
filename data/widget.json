@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "öffentlich",
-   "english": "public",
-   "meaning": "public",
-   "example": "Die Toiletten sind öffentlich.",
-   "translation": "The toilets are public.",
-   "pattern": "Suffix -lich"
-  },
-  {
-   "word": "natürlich",
-   "english": "natural",
-   "meaning": "of course",
-   "example": "Natürlich helfe ich dir!",
-   "translation": "Of course I'll help you!",
-   "pattern": "Suffix -lich"
-  },
-  {
-   "word": "zusätzlich",
-   "english": "additional",
-   "meaning": "additional",
-   "example": "Das kostet zusätzlich fünf Euro.",
-   "translation": "That costs an additional five euros.",
-   "pattern": "Suffix -lich"
-  },
-  {
-   "word": "beruflich",
-   "english": "professional",
-   "meaning": "professional",
-   "example": "Ich bin beruflich in Berlin.",
-   "translation": "I'm in Berlin for work.",
-   "pattern": "Suffix -lich"
-  },
-  {
-   "word": "hässlich",
-   "english": "ugly",
-   "meaning": "ugly",
-   "example": "Das Gebäude ist hässlich.",
-   "translation": "The building is ugly.",
-   "pattern": "Suffix -lich"
-  },
-  {
-   "word": "verständlich",
-   "english": "understandable",
-   "meaning": "understandable",
-   "example": "Der Text ist gut verständlich.",
-   "translation": "The text is easy to understand.",
-   "pattern": "Suffix -lich"
-  },
-  {
-   "word": "gesetzlich",
-   "english": "legal",
-   "meaning": "legal",
-   "example": "Das ist gesetzlich verboten.",
-   "translation": "That is forbidden by law.",
-   "pattern": "Suffix -lich"
-  },
-  {
-   "word": "arbeitslos",
-   "english": "unemployed",
-   "meaning": "unemployed",
-   "example": "Er ist seit einem Jahr arbeitslos.",
-   "translation": "He has been unemployed for a year.",
+   "word": "endlos",
+   "english": "endless",
+   "meaning": "endless",
+   "example": "Der Tag war endlos.",
+   "translation": "The day was endless.",
    "pattern": "Suffix -los"
   },
   {
-   "word": "kostenlos",
-   "english": "free of charge",
-   "meaning": "free of charge",
-   "example": "Der Eintritt ist kostenlos.",
-   "translation": "Admission is free.",
+   "word": "sinnlos",
+   "english": "pointless",
+   "meaning": "pointless",
+   "example": "Diese Diskussion ist sinnlos.",
+   "translation": "This discussion is pointless.",
    "pattern": "Suffix -los"
   },
   {
-   "word": "hilflos",
-   "english": "helpless",
-   "meaning": "helpless",
-   "example": "Ich fühle mich hilflos.",
-   "translation": "I feel helpless.",
+   "word": "hoffnungslos",
+   "english": "hopeless",
+   "meaning": "hopeless",
+   "example": "Die Situation ist nicht hoffnungslos.",
+   "translation": "The situation isn't hopeless.",
    "pattern": "Suffix -los"
+  },
+  {
+   "word": "obdachlos",
+   "english": "homeless",
+   "meaning": "homeless",
+   "example": "Viele Menschen sind obdachlos.",
+   "translation": "Many people are homeless.",
+   "pattern": "Suffix -los"
+  },
+  {
+   "word": "sprachlos",
+   "english": "speechless",
+   "meaning": "speechless",
+   "example": "Ich war total sprachlos.",
+   "translation": "I was totally speechless.",
+   "pattern": "Suffix -los"
+  },
+  {
+   "word": "harmlos",
+   "english": "harmless",
+   "meaning": "harmless",
+   "example": "Der Hund ist harmlos.",
+   "translation": "The dog is harmless.",
+   "pattern": "Suffix -los"
+  },
+  {
+   "word": "problemlos",
+   "english": "without problems",
+   "meaning": "without problems",
+   "example": "Alles hat problemlos funktioniert.",
+   "translation": "Everything worked without problems.",
+   "pattern": "Suffix -los"
+  },
+  {
+   "word": "wertvoll",
+   "english": "valuable",
+   "meaning": "valuable",
+   "example": "Der Ring ist sehr wertvoll.",
+   "translation": "The ring is very valuable.",
+   "pattern": "Suffix -voll"
+  },
+  {
+   "word": "sinnvoll",
+   "english": "sensible, meaningful",
+   "meaning": "sensible, meaningful",
+   "example": "Das ist eine sinnvolle Idee.",
+   "translation": "That's a sensible idea.",
+   "pattern": "Suffix -voll"
+  },
+  {
+   "word": "wundervoll",
+   "english": "wonderful",
+   "meaning": "wonderful",
+   "example": "Das war ein wundervoller Abend.",
+   "translation": "That was a wonderful evening.",
+   "pattern": "Suffix -voll"
   }
  ],
  "batches": [
@@ -4445,6 +4445,52 @@
     [
      "helpless",
      "hilflos"
+    ]
+   ]
+  },
+  {
+   "id": 69,
+   "pattern": "Suffix -los + Suffix -voll",
+   "words": [
+    [
+     "endless",
+     "endlos"
+    ],
+    [
+     "pointless",
+     "sinnlos"
+    ],
+    [
+     "hopeless",
+     "hoffnungslos"
+    ],
+    [
+     "homeless",
+     "obdachlos"
+    ],
+    [
+     "speechless",
+     "sprachlos"
+    ],
+    [
+     "harmless",
+     "harmlos"
+    ],
+    [
+     "without problems",
+     "problemlos"
+    ],
+    [
+     "valuable",
+     "wertvoll"
+    ],
+    [
+     "sensible, meaningful",
+     "sinnvoll"
+    ],
+    [
+     "wonderful",
+     "wundervoll"
     ]
    ]
   }
