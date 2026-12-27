@@ -409,83 +409,83 @@
  ],
  "patterns": [
   {
-   "word": "sichtbar",
-   "english": "visible",
-   "meaning": "visible",
-   "example": "Der Berg ist von hier sichtbar.",
-   "translation": "The mountain is visible from here.",
-   "pattern": "Suffix -bar"
-  },
-  {
-   "word": "furchtbar",
-   "english": "terrible",
-   "meaning": "terrible",
-   "example": "Das Wetter ist furchtbar.",
-   "translation": "The weather is terrible.",
-   "pattern": "Suffix -bar"
-  },
-  {
-   "word": "wunderbar",
-   "english": "wonderful",
-   "meaning": "wonderful",
-   "example": "Das ist wunderbar!",
-   "translation": "That's wonderful!",
-   "pattern": "Suffix -bar"
-  },
-  {
-   "word": "offenbar",
-   "english": "obvious",
-   "meaning": "apparently",
-   "example": "Er ist offenbar krank.",
-   "translation": "He is apparently ill.",
-   "pattern": "Suffix -bar"
-  },
-  {
-   "word": "vergleichbar",
-   "english": "comparable",
-   "meaning": "comparable",
-   "example": "Die Preise sind vergleichbar.",
-   "translation": "The prices are comparable.",
-   "pattern": "Suffix -bar"
-  },
-  {
-   "word": "absehbar",
-   "english": "foreseeable",
-   "meaning": "foreseeable",
-   "example": "Ein Ende ist nicht absehbar.",
-   "translation": "An end is not foreseeable.",
-   "pattern": "Suffix -bar"
-  },
-  {
-   "word": "erkennbar",
-   "english": "recognisable",
-   "meaning": "recognisable",
-   "example": "Das Problem ist klar erkennbar.",
-   "translation": "The problem is clearly recognisable.",
-   "pattern": "Suffix -bar"
-  },
-  {
-   "word": "unmittelbar",
-   "english": "immediately",
-   "meaning": "directly",
-   "example": "Das Hotel liegt unmittelbar am Meer.",
-   "translation": "The hotel is directly by the sea.",
-   "pattern": "Suffix -bar"
-  },
-  {
-   "word": "freundlich",
-   "english": "friendly",
-   "meaning": "friendly",
-   "example": "Die Verkäuferin ist sehr freundlich.",
-   "translation": "The saleswoman is very friendly.",
+   "word": "möglich",
+   "english": "possible",
+   "meaning": "possible",
+   "example": "So schnell wie möglich.",
+   "translation": "As quickly as possible.",
    "pattern": "Suffix -lich"
   },
   {
-   "word": "wirtschaftlich",
-   "english": "economic",
-   "meaning": "economic",
-   "example": "Die wirtschaftliche Lage ist schwierig.",
-   "translation": "The economic situation is difficult.",
+   "word": "persönlich",
+   "english": "personal",
+   "meaning": "personal",
+   "example": "Ich kenne ihn persönlich.",
+   "translation": "I know him personally.",
+   "pattern": "Suffix -lich"
+  },
+  {
+   "word": "täglich",
+   "english": "daily",
+   "meaning": "daily",
+   "example": "Ich laufe täglich fünf Kilometer.",
+   "translation": "I run five kilometres daily.",
+   "pattern": "Suffix -lich"
+  },
+  {
+   "word": "jährlich",
+   "english": "annual",
+   "meaning": "annual",
+   "example": "Die Gebühr wird jährlich bezahlt.",
+   "translation": "The fee is paid annually.",
+   "pattern": "Suffix -lich"
+  },
+  {
+   "word": "monatlich",
+   "english": "monthly",
+   "meaning": "monthly",
+   "example": "Die Miete wird monatlich bezahlt.",
+   "translation": "The rent is paid monthly.",
+   "pattern": "Suffix -lich"
+  },
+  {
+   "word": "glücklich",
+   "english": "happy",
+   "meaning": "happy",
+   "example": "Ich bin sehr glücklich.",
+   "translation": "I am very happy.",
+   "pattern": "Suffix -lich"
+  },
+  {
+   "word": "deutlich",
+   "english": "clear",
+   "meaning": "clear",
+   "example": "Sprich bitte deutlich.",
+   "translation": "Please speak clearly.",
+   "pattern": "Suffix -lich"
+  },
+  {
+   "word": "endlich",
+   "english": "finally",
+   "meaning": "finally",
+   "example": "Endlich ist Wochenende!",
+   "translation": "Finally it's the weekend!",
+   "pattern": "Suffix -lich"
+  },
+  {
+   "word": "wahrscheinlich",
+   "english": "probably",
+   "meaning": "probably",
+   "example": "Wahrscheinlich regnet es morgen.",
+   "translation": "It will probably rain tomorrow.",
+   "pattern": "Suffix -lich"
+  },
+  {
+   "word": "ehrlich",
+   "english": "honest",
+   "meaning": "honest",
+   "example": "Sei bitte ehrlich zu mir.",
+   "translation": "Please be honest with me.",
    "pattern": "Suffix -lich"
   }
  ],
@@ -4353,6 +4353,52 @@
     [
      "economic",
      "wirtschaftlich"
+    ]
+   ]
+  },
+  {
+   "id": 68,
+   "pattern": "Suffix -lich",
+   "words": [
+    [
+     "possible",
+     "möglich"
+    ],
+    [
+     "personal",
+     "persönlich"
+    ],
+    [
+     "daily",
+     "täglich"
+    ],
+    [
+     "annual",
+     "jährlich"
+    ],
+    [
+     "monthly",
+     "monatlich"
+    ],
+    [
+     "happy",
+     "glücklich"
+    ],
+    [
+     "clear",
+     "deutlich"
+    ],
+    [
+     "finally",
+     "endlich"
+    ],
+    [
+     "probably",
+     "wahrscheinlich"
+    ],
+    [
+     "honest",
+     "ehrlich"
     ]
    ]
   }
