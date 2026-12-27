@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 11,
+ "today": 12,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "veranstalten",
+   "meaning": "organize / hold",
+   "example": "Der Kulturverein veranstaltet jeden Monat ein Konzert.",
+   "translation": "The cultural association organizes a concert every month.",
+   "hint": "",
+   "date": "2026-12-27",
+   "time": "13:37",
+   "exam": false
+  },
   {
    "word": "der Stau",
    "meaning": "traffic jam / congestion",
@@ -394,16 +404,6 @@
    "hint": "auf + Akkusativ",
    "date": "2026-12-25",
    "time": "10:07",
-   "exam": false
-  },
-  {
-   "word": "hingegen",
-   "meaning": "on the other hand / however",
-   "example": "Hingegen ist die Nachfrage in den letzten Monaten gesunken.",
-   "translation": "On the other hand, demand has fallen in recent months.",
-   "hint": "",
-   "date": "2026-12-25",
-   "time": "09:38",
    "exam": false
   }
  ],
