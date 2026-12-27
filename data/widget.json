@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 8,
+ "today": 9,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "ebenso",
+   "meaning": "likewise / equally",
+   "example": "Ebenso sollte man die Kosten im Blick behalten.",
+   "translation": "Likewise, one should keep an eye on the costs.",
+   "hint": "",
+   "date": "2026-12-27",
+   "time": "12:07",
+   "exam": false
+  },
   {
    "word": "inzwischen",
    "meaning": "meanwhile / by now",
@@ -395,98 +405,88 @@
    "date": "2026-12-25",
    "time": "08:37",
    "exam": false
-  },
-  {
-   "word": "die Datenlage",
-   "meaning": "data situation / data availability",
-   "example": "Die Datenlage ist für die Studie unzureichend.",
-   "translation": "The data situation is inadequate for the study.",
-   "hint": "Pl. die Datenlagen",
-   "date": "2026-12-25",
-   "time": "08:08",
-   "exam": false
   }
  ],
  "patterns": [
   {
-   "word": "die Werbung",
-   "english": "advertising",
-   "meaning": "advertising",
-   "example": "Im Fernsehen gibt es zu viel Werbung.",
-   "translation": "There's too much advertising on TV.",
+   "word": "die Richtung",
+   "english": "direction",
+   "meaning": "direction",
+   "example": "In welche Richtung müssen wir?",
+   "translation": "Which direction do we have to go?",
    "pattern": "Suffix -ung"
   },
   {
-   "word": "die Erklärung",
-   "english": "explanation",
-   "meaning": "explanation",
-   "example": "Danke für die Erklärung!",
-   "translation": "Thanks for the explanation!",
+   "word": "die Versicherung",
+   "english": "insurance",
+   "meaning": "insurance",
+   "example": "Ich brauche eine neue Versicherung.",
+   "translation": "I need new insurance.",
    "pattern": "Suffix -ung"
   },
   {
-   "word": "die Stimmung",
-   "english": "mood",
-   "meaning": "mood",
-   "example": "Die Stimmung auf der Party war super.",
-   "translation": "The mood at the party was great.",
+   "word": "die Ausrüstung",
+   "english": "equipment",
+   "meaning": "equipment",
+   "example": "Die Ausrüstung ist teuer.",
+   "translation": "The equipment is expensive.",
    "pattern": "Suffix -ung"
   },
   {
-   "word": "die Lieferung",
-   "english": "delivery",
-   "meaning": "delivery",
-   "example": "Die Lieferung kommt morgen.",
-   "translation": "The delivery comes tomorrow.",
+   "word": "die Abrechnung",
+   "english": "statement",
+   "meaning": "statement, settlement",
+   "example": "Die Abrechnung kommt am Monatsende.",
+   "translation": "The statement comes at the end of the month.",
    "pattern": "Suffix -ung"
   },
   {
-   "word": "die Änderung",
-   "english": "change",
-   "meaning": "change",
-   "example": "Gibt es eine Änderung im Plan?",
-   "translation": "Is there a change in the plan?",
-   "pattern": "Suffix -ung"
+   "word": "die Freundschaft",
+   "english": "friendship",
+   "meaning": "friendship",
+   "example": "Unsere Freundschaft ist mir wichtig.",
+   "translation": "Our friendship is important to me.",
+   "pattern": "Suffix -schaft"
   },
   {
-   "word": "die Warnung",
-   "english": "warning",
-   "meaning": "warning",
-   "example": "Das ist meine letzte Warnung.",
-   "translation": "That's my final warning.",
-   "pattern": "Suffix -ung"
+   "word": "die Wirtschaft",
+   "english": "economy",
+   "meaning": "economy",
+   "example": "Die Wirtschaft wächst.",
+   "translation": "The economy is growing.",
+   "pattern": "Suffix -schaft"
   },
   {
-   "word": "die Hoffnung",
-   "english": "hope",
-   "meaning": "hope",
-   "example": "Wir haben noch Hoffnung.",
-   "translation": "We still have hope.",
-   "pattern": "Suffix -ung"
+   "word": "die Wissenschaft",
+   "english": "science",
+   "meaning": "science",
+   "example": "Die Wissenschaft hat eine Antwort.",
+   "translation": "Science has an answer.",
+   "pattern": "Suffix -schaft"
   },
   {
-   "word": "die Bestellung",
-   "english": "order",
-   "meaning": "order",
-   "example": "Ihre Bestellung ist unterwegs.",
-   "translation": "Your order is on its way.",
-   "pattern": "Suffix -ung"
+   "word": "die Landschaft",
+   "english": "landscape",
+   "meaning": "landscape",
+   "example": "Die Landschaft ist wunderschön.",
+   "translation": "The landscape is beautiful.",
+   "pattern": "Suffix -schaft"
   },
   {
-   "word": "die Entschuldigung",
-   "english": "apology",
-   "meaning": "apology",
-   "example": "Entschuldigung, wo ist der Bahnhof?",
-   "translation": "Excuse me, where is the station?",
-   "pattern": "Suffix -ung"
+   "word": "die Mannschaft",
+   "english": "team (sports)",
+   "meaning": "team (sports)",
+   "example": "Unsere Mannschaft hat gewonnen.",
+   "translation": "Our team has won.",
+   "pattern": "Suffix -schaft"
   },
   {
-   "word": "die Einladung",
-   "english": "invitation",
-   "meaning": "invitation",
-   "example": "Vielen Dank für die Einladung.",
-   "translation": "Many thanks for the invitation.",
-   "pattern": "Suffix -ung"
+   "word": "die Nachbarschaft",
+   "english": "neighbourhood",
+   "meaning": "neighbourhood",
+   "example": "Wir haben eine nette Nachbarschaft.",
+   "translation": "We have a nice neighbourhood.",
+   "pattern": "Suffix -schaft"
   }
  ],
  "batches": [
@@ -4169,6 +4169,52 @@
     [
      "invitation",
      "die Einladung"
+    ]
+   ]
+  },
+  {
+   "id": 64,
+   "pattern": "Suffix -ung + Suffix -schaft",
+   "words": [
+    [
+     "direction",
+     "die Richtung"
+    ],
+    [
+     "insurance",
+     "die Versicherung"
+    ],
+    [
+     "equipment",
+     "die Ausrüstung"
+    ],
+    [
+     "statement",
+     "die Abrechnung"
+    ],
+    [
+     "friendship",
+     "die Freundschaft"
+    ],
+    [
+     "economy",
+     "die Wirtschaft"
+    ],
+    [
+     "science",
+     "die Wissenschaft"
+    ],
+    [
+     "landscape",
+     "die Landschaft"
+    ],
+    [
+     "team (sports)",
+     "die Mannschaft"
+    ],
+    [
+     "neighbourhood",
+     "die Nachbarschaft"
     ]
    ]
   }
