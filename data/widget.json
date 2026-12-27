@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "endlos",
-   "english": "endless",
-   "meaning": "endless",
-   "example": "Der Tag war endlos.",
-   "translation": "The day was endless.",
-   "pattern": "Suffix -los"
-  },
-  {
-   "word": "sinnlos",
-   "english": "pointless",
-   "meaning": "pointless",
-   "example": "Diese Diskussion ist sinnlos.",
-   "translation": "This discussion is pointless.",
-   "pattern": "Suffix -los"
-  },
-  {
-   "word": "hoffnungslos",
-   "english": "hopeless",
-   "meaning": "hopeless",
-   "example": "Die Situation ist nicht hoffnungslos.",
-   "translation": "The situation isn't hopeless.",
-   "pattern": "Suffix -los"
-  },
-  {
-   "word": "obdachlos",
-   "english": "homeless",
-   "meaning": "homeless",
-   "example": "Viele Menschen sind obdachlos.",
-   "translation": "Many people are homeless.",
-   "pattern": "Suffix -los"
-  },
-  {
-   "word": "sprachlos",
-   "english": "speechless",
-   "meaning": "speechless",
-   "example": "Ich war total sprachlos.",
-   "translation": "I was totally speechless.",
-   "pattern": "Suffix -los"
-  },
-  {
-   "word": "harmlos",
-   "english": "harmless",
-   "meaning": "harmless",
-   "example": "Der Hund ist harmlos.",
-   "translation": "The dog is harmless.",
-   "pattern": "Suffix -los"
-  },
-  {
-   "word": "problemlos",
-   "english": "without problems",
-   "meaning": "without problems",
-   "example": "Alles hat problemlos funktioniert.",
-   "translation": "Everything worked without problems.",
-   "pattern": "Suffix -los"
-  },
-  {
-   "word": "wertvoll",
-   "english": "valuable",
-   "meaning": "valuable",
-   "example": "Der Ring ist sehr wertvoll.",
-   "translation": "The ring is very valuable.",
+   "word": "liebevoll",
+   "english": "loving",
+   "meaning": "loving",
+   "example": "Sie ist eine liebevolle Mutter.",
+   "translation": "She is a loving mother.",
    "pattern": "Suffix -voll"
   },
   {
-   "word": "sinnvoll",
-   "english": "sensible, meaningful",
-   "meaning": "sensible, meaningful",
-   "example": "Das ist eine sinnvolle Idee.",
-   "translation": "That's a sensible idea.",
+   "word": "geheimnisvoll",
+   "english": "mysterious",
+   "meaning": "mysterious",
+   "example": "Sie lächelt geheimnisvoll.",
+   "translation": "She smiles mysteriously.",
    "pattern": "Suffix -voll"
   },
   {
-   "word": "wundervoll",
-   "english": "wonderful",
-   "meaning": "wonderful",
-   "example": "Das war ein wundervoller Abend.",
-   "translation": "That was a wonderful evening.",
-   "pattern": "Suffix -voll"
+   "word": "regelmäßig",
+   "english": "regular",
+   "meaning": "regular",
+   "example": "Ich mache regelmäßig Sport.",
+   "translation": "I do sport regularly.",
+   "pattern": "Suffix -mäßig"
+  },
+  {
+   "word": "planmäßig",
+   "english": "as planned",
+   "meaning": "on schedule",
+   "example": "Der Zug fährt planmäßig ab.",
+   "translation": "The train leaves on schedule.",
+   "pattern": "Suffix -mäßig"
+  },
+  {
+   "word": "mäßig",
+   "english": "moderate",
+   "meaning": "moderate",
+   "example": "Das Wetter war nur mäßig.",
+   "translation": "The weather was only moderate.",
+   "pattern": "Suffix -mäßig"
+  },
+  {
+   "word": "verhältnismäßig",
+   "english": "relatively",
+   "meaning": "relatively",
+   "example": "Die Wohnung ist verhältnismäßig billig.",
+   "translation": "The apartment is relatively cheap.",
+   "pattern": "Suffix -mäßig"
+  },
+  {
+   "word": "gleichmäßig",
+   "english": "even, uniform",
+   "meaning": "even, uniform",
+   "example": "Verteile die Butter gleichmäßig.",
+   "translation": "Spread the butter evenly.",
+   "pattern": "Suffix -mäßig"
+  },
+  {
+   "word": "unregelmäßig",
+   "english": "irregular",
+   "meaning": "irregular",
+   "example": "Die Verben sind unregelmäßig.",
+   "translation": "The verbs are irregular.",
+   "pattern": "Suffix -mäßig"
+  },
+  {
+   "word": "das Brötchen",
+   "english": "bread roll",
+   "meaning": "bread roll",
+   "example": "Zum Frühstück esse ich zwei Brötchen.",
+   "translation": "I eat two rolls for breakfast.",
+   "pattern": "Diminutives -chen / -lein"
+  },
+  {
+   "word": "das Mädchen",
+   "english": "girl",
+   "meaning": "girl",
+   "example": "Das Mädchen spielt Fußball.",
+   "translation": "The girl plays football.",
+   "pattern": "Diminutives -chen / -lein"
   }
  ],
  "batches": [
@@ -4491,6 +4491,52 @@
     [
      "wonderful",
      "wundervoll"
+    ]
+   ]
+  },
+  {
+   "id": 70,
+   "pattern": "Suffix -voll + Suffix -mäßig + Diminutives -chen / -lein",
+   "words": [
+    [
+     "loving",
+     "liebevoll"
+    ],
+    [
+     "mysterious",
+     "geheimnisvoll"
+    ],
+    [
+     "regular",
+     "regelmäßig"
+    ],
+    [
+     "as planned",
+     "planmäßig"
+    ],
+    [
+     "moderate",
+     "mäßig"
+    ],
+    [
+     "relatively",
+     "verhältnismäßig"
+    ],
+    [
+     "even, uniform",
+     "gleichmäßig"
+    ],
+    [
+     "irregular",
+     "unregelmäßig"
+    ],
+    [
+     "bread roll",
+     "das Brötchen"
+    ],
+    [
+     "girl",
+     "das Mädchen"
     ]
    ]
   }
