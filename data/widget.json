@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "die Herrschaft",
-   "english": "rule, reign",
-   "meaning": "rule, reign",
-   "example": "Die Herrschaft des Königs war lang.",
-   "translation": "The king's reign was long.",
-   "pattern": "Suffix -schaft"
-  },
-  {
-   "word": "die Belegschaft",
-   "english": "crew, staff",
-   "meaning": "crew, staff",
-   "example": "Die Belegschaft feiert Weihnachten.",
-   "translation": "The staff celebrate Christmas.",
-   "pattern": "Suffix -schaft"
-  },
-  {
-   "word": "das Wachstum",
-   "english": "growth",
-   "meaning": "growth",
-   "example": "Das Wachstum der Wirtschaft ist schwach.",
-   "translation": "Economic growth is weak.",
-   "pattern": "Suffix -tum"
-  },
-  {
-   "word": "das Eigentum",
-   "english": "property",
-   "meaning": "property",
-   "example": "Das Haus ist unser Eigentum.",
-   "translation": "The house is our property.",
-   "pattern": "Suffix -tum"
-  },
-  {
-   "word": "der Irrtum",
-   "english": "mistake, error",
-   "meaning": "mistake, error",
-   "example": "Das war ein Irrtum.",
-   "translation": "That was a mistake.",
-   "pattern": "Suffix -tum"
-  },
-  {
-   "word": "der Reichtum",
-   "english": "wealth",
-   "meaning": "wealth",
-   "example": "Gesundheit ist der größte Reichtum.",
-   "translation": "Health is the greatest wealth.",
-   "pattern": "Suffix -tum"
-  },
-  {
-   "word": "das Christentum",
-   "english": "Christianity",
-   "meaning": "Christianity",
-   "example": "Das Christentum ist eine Weltreligion.",
-   "translation": "Christianity is a world religion.",
-   "pattern": "Suffix -tum"
-  },
-  {
-   "word": "das Judentum",
-   "english": "Judaism",
-   "meaning": "Judaism",
-   "example": "Das Judentum hat eine lange Geschichte.",
-   "translation": "Judaism has a long history.",
-   "pattern": "Suffix -tum"
-  },
-  {
-   "word": "das Bistum",
-   "english": "bishopric",
-   "meaning": "diocese",
-   "example": "Das Bistum ist sehr alt.",
-   "translation": "The diocese is very old.",
-   "pattern": "Suffix -tum"
-  },
-  {
-   "word": "dankbar",
-   "english": "grateful",
-   "meaning": "grateful",
-   "example": "Ich bin dir sehr dankbar.",
-   "translation": "I'm very grateful to you.",
+   "word": "sichtbar",
+   "english": "visible",
+   "meaning": "visible",
+   "example": "Der Berg ist von hier sichtbar.",
+   "translation": "The mountain is visible from here.",
    "pattern": "Suffix -bar"
+  },
+  {
+   "word": "furchtbar",
+   "english": "terrible",
+   "meaning": "terrible",
+   "example": "Das Wetter ist furchtbar.",
+   "translation": "The weather is terrible.",
+   "pattern": "Suffix -bar"
+  },
+  {
+   "word": "wunderbar",
+   "english": "wonderful",
+   "meaning": "wonderful",
+   "example": "Das ist wunderbar!",
+   "translation": "That's wonderful!",
+   "pattern": "Suffix -bar"
+  },
+  {
+   "word": "offenbar",
+   "english": "obvious",
+   "meaning": "apparently",
+   "example": "Er ist offenbar krank.",
+   "translation": "He is apparently ill.",
+   "pattern": "Suffix -bar"
+  },
+  {
+   "word": "vergleichbar",
+   "english": "comparable",
+   "meaning": "comparable",
+   "example": "Die Preise sind vergleichbar.",
+   "translation": "The prices are comparable.",
+   "pattern": "Suffix -bar"
+  },
+  {
+   "word": "absehbar",
+   "english": "foreseeable",
+   "meaning": "foreseeable",
+   "example": "Ein Ende ist nicht absehbar.",
+   "translation": "An end is not foreseeable.",
+   "pattern": "Suffix -bar"
+  },
+  {
+   "word": "erkennbar",
+   "english": "recognisable",
+   "meaning": "recognisable",
+   "example": "Das Problem ist klar erkennbar.",
+   "translation": "The problem is clearly recognisable.",
+   "pattern": "Suffix -bar"
+  },
+  {
+   "word": "unmittelbar",
+   "english": "immediately",
+   "meaning": "directly",
+   "example": "Das Hotel liegt unmittelbar am Meer.",
+   "translation": "The hotel is directly by the sea.",
+   "pattern": "Suffix -bar"
+  },
+  {
+   "word": "freundlich",
+   "english": "friendly",
+   "meaning": "friendly",
+   "example": "Die Verkäuferin ist sehr freundlich.",
+   "translation": "The saleswoman is very friendly.",
+   "pattern": "Suffix -lich"
+  },
+  {
+   "word": "wirtschaftlich",
+   "english": "economic",
+   "meaning": "economic",
+   "example": "Die wirtschaftliche Lage ist schwierig.",
+   "translation": "The economic situation is difficult.",
+   "pattern": "Suffix -lich"
   }
  ],
  "batches": [
@@ -4307,6 +4307,52 @@
     [
      "grateful",
      "dankbar"
+    ]
+   ]
+  },
+  {
+   "id": 67,
+   "pattern": "Suffix -bar + Suffix -lich",
+   "words": [
+    [
+     "visible",
+     "sichtbar"
+    ],
+    [
+     "terrible",
+     "furchtbar"
+    ],
+    [
+     "wonderful",
+     "wunderbar"
+    ],
+    [
+     "obvious",
+     "offenbar"
+    ],
+    [
+     "comparable",
+     "vergleichbar"
+    ],
+    [
+     "foreseeable",
+     "absehbar"
+    ],
+    [
+     "recognisable",
+     "erkennbar"
+    ],
+    [
+     "immediately",
+     "unmittelbar"
+    ],
+    [
+     "friendly",
+     "freundlich"
+    ],
+    [
+     "economic",
+     "wirtschaftlich"
     ]
    ]
   }
