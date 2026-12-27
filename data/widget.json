@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 6,
+ "today": 7,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "eindeutig",
+   "meaning": "clear / unambiguous",
+   "example": "Die Antwort auf die Frage ist eindeutig.",
+   "translation": "The answer to the question is clear.",
+   "hint": "",
+   "date": "2026-12-27",
+   "time": "11:07",
+   "exam": false
+  },
   {
    "word": "umsetzen",
    "meaning": "to implement / to carry out",
@@ -395,97 +405,87 @@
    "date": "2026-12-24",
    "time": "17:42",
    "exam": false
-  },
-  {
-   "word": "somit",
-   "meaning": "therefore / thus / consequently",
-   "example": "Somit ist die neue Regelung sofort wirksam.",
-   "translation": "Therefore, the new regulation is effective immediately.",
-   "hint": "",
-   "date": "2026-12-24",
-   "time": "16:57",
-   "exam": false
   }
  ],
  "patterns": [
   {
-   "word": "die Wohnung",
-   "english": "apartment",
-   "meaning": "apartment",
-   "example": "Wir suchen eine neue Wohnung.",
-   "translation": "We're looking for a new apartment.",
+   "word": "die Werbung",
+   "english": "advertising",
+   "meaning": "advertising",
+   "example": "Im Fernsehen gibt es zu viel Werbung.",
+   "translation": "There's too much advertising on TV.",
    "pattern": "Suffix -ung"
   },
   {
-   "word": "die Sitzung",
-   "english": "meeting",
-   "meaning": "meeting",
-   "example": "Die Sitzung dauert zwei Stunden.",
-   "translation": "The meeting lasts two hours.",
+   "word": "die Erklärung",
+   "english": "explanation",
+   "meaning": "explanation",
+   "example": "Danke für die Erklärung!",
+   "translation": "Thanks for the explanation!",
    "pattern": "Suffix -ung"
   },
   {
-   "word": "die Meinung",
-   "english": "opinion",
-   "meaning": "opinion",
-   "example": "Was ist deine Meinung?",
-   "translation": "What's your opinion?",
+   "word": "die Stimmung",
+   "english": "mood",
+   "meaning": "mood",
+   "example": "Die Stimmung auf der Party war super.",
+   "translation": "The mood at the party was great.",
    "pattern": "Suffix -ung"
   },
   {
-   "word": "die Rechnung",
-   "english": "invoice, bill",
-   "meaning": "invoice, bill",
-   "example": "Die Rechnung, bitte!",
-   "translation": "The bill, please!",
+   "word": "die Lieferung",
+   "english": "delivery",
+   "meaning": "delivery",
+   "example": "Die Lieferung kommt morgen.",
+   "translation": "The delivery comes tomorrow.",
    "pattern": "Suffix -ung"
   },
   {
-   "word": "die Zeitung",
-   "english": "newspaper",
-   "meaning": "newspaper",
-   "example": "Ich lese jeden Morgen die Zeitung.",
-   "translation": "I read the newspaper every morning.",
+   "word": "die Änderung",
+   "english": "change",
+   "meaning": "change",
+   "example": "Gibt es eine Änderung im Plan?",
+   "translation": "Is there a change in the plan?",
    "pattern": "Suffix -ung"
   },
   {
-   "word": "die Übung",
-   "english": "practice, exercise",
-   "meaning": "practice, exercise",
-   "example": "Übung macht den Meister.",
-   "translation": "Practice makes perfect.",
+   "word": "die Warnung",
+   "english": "warning",
+   "meaning": "warning",
+   "example": "Das ist meine letzte Warnung.",
+   "translation": "That's my final warning.",
    "pattern": "Suffix -ung"
   },
   {
-   "word": "die Ausbildung",
-   "english": "training, education",
-   "meaning": "training, education",
-   "example": "Ich mache eine Ausbildung als Koch.",
-   "translation": "I'm training to be a cook.",
+   "word": "die Hoffnung",
+   "english": "hope",
+   "meaning": "hope",
+   "example": "Wir haben noch Hoffnung.",
+   "translation": "We still have hope.",
    "pattern": "Suffix -ung"
   },
   {
-   "word": "die Anleitung",
-   "english": "instructions",
-   "meaning": "instructions",
-   "example": "Lies bitte die Anleitung.",
-   "translation": "Please read the instructions.",
+   "word": "die Bestellung",
+   "english": "order",
+   "meaning": "order",
+   "example": "Ihre Bestellung ist unterwegs.",
+   "translation": "Your order is on its way.",
    "pattern": "Suffix -ung"
   },
   {
-   "word": "die Anmeldung",
-   "english": "registration",
-   "meaning": "registration",
-   "example": "Die Anmeldung ist online.",
-   "translation": "Registration is online.",
+   "word": "die Entschuldigung",
+   "english": "apology",
+   "meaning": "apology",
+   "example": "Entschuldigung, wo ist der Bahnhof?",
+   "translation": "Excuse me, where is the station?",
    "pattern": "Suffix -ung"
   },
   {
-   "word": "die Heizung",
-   "english": "heating",
-   "meaning": "heating",
-   "example": "Die Heizung ist kaputt.",
-   "translation": "The heating is broken.",
+   "word": "die Einladung",
+   "english": "invitation",
+   "meaning": "invitation",
+   "example": "Vielen Dank für die Einladung.",
+   "translation": "Many thanks for the invitation.",
    "pattern": "Suffix -ung"
   }
  ],
@@ -4123,6 +4123,52 @@
     [
      "heating",
      "die Heizung"
+    ]
+   ]
+  },
+  {
+   "id": 64,
+   "pattern": "Suffix -ung",
+   "words": [
+    [
+     "advertising",
+     "die Werbung"
+    ],
+    [
+     "explanation",
+     "die Erklärung"
+    ],
+    [
+     "mood",
+     "die Stimmung"
+    ],
+    [
+     "delivery",
+     "die Lieferung"
+    ],
+    [
+     "change",
+     "die Änderung"
+    ],
+    [
+     "warning",
+     "die Warnung"
+    ],
+    [
+     "hope",
+     "die Hoffnung"
+    ],
+    [
+     "order",
+     "die Bestellung"
+    ],
+    [
+     "apology",
+     "die Entschuldigung"
+    ],
+    [
+     "invitation",
+     "die Einladung"
     ]
    ]
   }
