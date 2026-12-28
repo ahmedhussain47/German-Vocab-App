@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 9,
+ "today": 10,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Umleitung",
+   "meaning": "detour / alternative route",
+   "example": "Wegen der Sperrung gibt es eine Umleitung durch die Altstadt.",
+   "translation": "Because of the closure, there is a detour through the old town.",
+   "hint": "Pl. Umleitungen",
+   "date": "2026-12-28",
+   "time": "12:52",
+   "exam": false
+  },
   {
    "word": "reagieren auf",
    "meaning": "to react to / to respond to",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-25",
    "time": "16:08",
-   "exam": false
-  },
-  {
-   "word": "erheblich",
-   "meaning": "considerable / substantial",
-   "example": "Die Kosten sind erheblich gestiegen.",
-   "translation": "The costs have risen considerably.",
-   "hint": "",
-   "date": "2026-12-25",
-   "time": "15:37",
    "exam": false
   }
  ],
