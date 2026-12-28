@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 3,
+ "today": 4,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Gentrifizierung",
+   "meaning": "gentrification / displacement through renovation",
+   "example": "Die Gentrifizierung verdrängt viele einkommensschwache Haushalte aus den Stadtvierteln.",
+   "translation": "Gentrification displaces many low-income households from the city districts.",
+   "hint": "Pl. die Gentrifizierungen",
+   "date": "2026-12-28",
+   "time": "09:37",
+   "exam": false
+  },
   {
    "word": "sich stützen auf",
    "meaning": "be based on",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-25",
    "time": "12:38",
-   "exam": false
-  },
-  {
-   "word": "überzeugend",
-   "meaning": "convincing / persuasive",
-   "example": "Ihre Argumente waren überzeugend, aber nicht ausreichend.",
-   "translation": "Her arguments were convincing, but not sufficient.",
-   "hint": "",
-   "date": "2026-12-25",
-   "time": "12:07",
    "exam": false
   }
  ],
