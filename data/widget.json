@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 2,
+ "today": 3,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "sich stützen auf",
+   "meaning": "be based on",
+   "example": "Die Theorie stützt sich auf neue Daten.",
+   "translation": "The theory is based on new data.",
+   "hint": "auf + Akkusativ",
+   "date": "2026-12-28",
+   "time": "09:09",
+   "exam": false
+  },
   {
    "word": "insofern",
    "meaning": "insofar as / provided that",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-25",
    "time": "12:07",
-   "exam": false
-  },
-  {
-   "word": "bezweifeln",
-   "meaning": "to doubt / to question",
-   "example": "Ich bezweifle, dass das Projekt termingerecht abgeschlossen wird.",
-   "translation": "I doubt that the project will be completed on time.",
-   "hint": "",
-   "date": "2026-12-25",
-   "time": "11:37",
    "exam": false
   }
  ],
