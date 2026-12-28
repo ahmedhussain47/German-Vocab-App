@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 6,
+ "today": 7,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "idealerweise",
+   "meaning": "ideally / if possible",
+   "example": "Idealerweise nutzt man für kurze Wege das Fahrrad.",
+   "translation": "Ideally, one uses the bicycle for short distances.",
+   "hint": "",
+   "date": "2026-12-28",
+   "time": "11:22",
+   "exam": false
+  },
   {
    "word": "lebenswert",
    "meaning": "livable / worth living",
@@ -394,16 +404,6 @@
    "hint": "Pl. die Komponenten",
    "date": "2026-12-25",
    "time": "14:22",
-   "exam": false
-  },
-  {
-   "word": "jemandem auf den Zahn fühlen",
-   "meaning": "to question someone closely",
-   "example": "Im Vorstellungsgespräch wollte der Chef ihn auf den Zahn fühlen.",
-   "translation": "In the job interview, the boss wanted to question him closely.",
-   "hint": "",
-   "date": "2026-12-25",
-   "time": "13:52",
    "exam": false
   }
  ],
