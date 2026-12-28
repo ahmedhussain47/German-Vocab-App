@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 1,
+ "today": 2,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "insofern",
+   "meaning": "insofar as / provided that",
+   "example": "Insofern Sie zustimmen, können wir starten.",
+   "translation": "Insofar as you agree, we can start.",
+   "hint": "",
+   "date": "2026-12-28",
+   "time": "08:37",
+   "exam": false
+  },
   {
    "word": "tatsächlich",
    "meaning": "actually / in fact",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-25",
    "time": "11:37",
-   "exam": false
-  },
-  {
-   "word": "der Fortschritt",
-   "meaning": "progress / advancement",
-   "example": "Der technische Fortschritt verändert unseren Arbeitsalltag rapide.",
-   "translation": "Technical progress is rapidly changing our daily working life.",
-   "hint": "Pl. Fortschritte",
-   "date": "2026-12-25",
-   "time": "11:07",
    "exam": false
   }
  ],
