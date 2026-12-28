@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 11,
+ "today": 12,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "zuverlässig",
+   "meaning": "reliable / dependable",
+   "example": "Der Zug ist leider nicht immer zuverlässig.",
+   "translation": "The train is unfortunately not always reliable.",
+   "hint": "",
+   "date": "2026-12-28",
+   "time": "13:52",
+   "exam": false
+  },
   {
    "word": "stornieren",
    "meaning": "cancel / call off",
@@ -394,16 +404,6 @@
    "hint": "für + Akkusativ",
    "date": "2026-12-25",
    "time": "17:07",
-   "exam": false
-  },
-  {
-   "word": "demnach",
-   "meaning": "accordingly / therefore",
-   "example": "Das Wetter war schlecht; demnach blieben wir zu Hause.",
-   "translation": "The weather was bad; accordingly, we stayed at home.",
-   "hint": "",
-   "date": "2026-12-25",
-   "time": "16:37",
    "exam": false
   }
  ],
