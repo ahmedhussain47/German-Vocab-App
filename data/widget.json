@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 7,
+ "today": 8,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "deshalb",
+   "meaning": "therefore / for that reason",
+   "example": "Die Mieten steigen, deshalb ziehen viele junge Familien aufs Land.",
+   "translation": "Rents are rising, therefore many young families are moving to the countryside.",
+   "hint": "",
+   "date": "2026-12-28",
+   "time": "11:52",
+   "exam": false
+  },
   {
    "word": "idealerweise",
    "meaning": "ideally / if possible",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-25",
    "time": "14:52",
-   "exam": false
-  },
-  {
-   "word": "die Komponente",
-   "meaning": "component / ingredient",
-   "example": "Jede Mahlzeit sollte verschiedene Komponenten enthalten.",
-   "translation": "Every meal should contain various components.",
-   "hint": "Pl. die Komponenten",
-   "date": "2026-12-25",
-   "time": "14:22",
    "exam": false
   }
  ],
