@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 2,
+ "today": 3,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "in Betracht ziehen",
+   "meaning": "take into consideration / consider",
+   "example": "Wir ziehen diese Option in Betracht.",
+   "translation": "We are taking this option into consideration.",
+   "hint": "",
+   "date": "2026-12-29",
+   "time": "09:24",
+   "exam": false
+  },
   {
    "word": "daher",
    "meaning": "therefore / for that reason",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-26",
    "time": "08:37",
-   "exam": false
-  },
-  {
-   "word": "anmerken",
-   "meaning": "to point out / to remark",
-   "example": "Sie merkte an, dass der Termin ungünstig ist.",
-   "translation": "She pointed out that the appointment is inconvenient.",
-   "hint": "",
-   "date": "2026-12-26",
-   "time": "08:07",
    "exam": false
   }
  ],
