@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 6,
+ "today": 7,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "offenbar",
+   "meaning": "apparently / evidently",
+   "example": "Offenbar gibt es keine einfache Lösung für das Problem.",
+   "translation": "Apparently, there is no simple solution to the problem.",
+   "hint": "",
+   "date": "2026-12-29",
+   "time": "11:22",
+   "exam": false
+  },
   {
    "word": "zukunftsfähig",
    "meaning": "future-proof / sustainable",
@@ -394,16 +404,6 @@
    "hint": "Pl. Unverträglichkeiten",
    "date": "2026-12-26",
    "time": "10:37",
-   "exam": false
-  },
-  {
-   "word": "Aufmerksamkeit schenken",
-   "meaning": "to pay attention",
-   "example": "Bitte schenken Sie diesem Thema Ihre volle Aufmerksamkeit.",
-   "translation": "Please pay your full attention to this topic.",
-   "hint": "",
-   "date": "2026-12-26",
-   "time": "10:07",
    "exam": false
   }
  ],
