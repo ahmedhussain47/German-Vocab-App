@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 8,
+ "today": 9,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Emission",
+   "meaning": "emission / release",
+   "example": "Die Fabrik stößt schädliche Emissionen aus.",
+   "translation": "The factory emits harmful emissions.",
+   "hint": "Pl. die Emissionen",
+   "date": "2026-12-30",
+   "time": "12:07",
+   "exam": false
+  },
   {
    "word": "in Frage stellen",
    "meaning": "call into question / challenge",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-27",
    "time": "11:07",
-   "exam": false
-  },
-  {
-   "word": "umsetzen",
-   "meaning": "to implement / to carry out",
-   "example": "Wir müssen das Projekt bis Freitag umsetzen.",
-   "translation": "We must implement the project by Friday.",
-   "hint": "",
-   "date": "2026-12-27",
-   "time": "10:37",
    "exam": false
   }
  ],
