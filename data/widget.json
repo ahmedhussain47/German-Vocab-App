@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 10,
+ "today": 11,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "überlastet",
+   "meaning": "overloaded / overburdened",
+   "example": "Die Autobahn ist am Morgen stark überlastet.",
+   "translation": "The motorway is heavily overloaded in the morning.",
+   "hint": "",
+   "date": "2026-12-30",
+   "time": "13:07",
+   "exam": false
+  },
   {
    "word": "verhängen",
    "meaning": "impose / sentence",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-27",
    "time": "12:07",
-   "exam": false
-  },
-  {
-   "word": "inzwischen",
-   "meaning": "meanwhile / by now",
-   "example": "Inzwischen habe ich alle E-Mails beantwortet.",
-   "translation": "By now I have answered all emails.",
-   "hint": "",
-   "date": "2026-12-27",
-   "time": "11:37",
    "exam": false
   }
  ],
