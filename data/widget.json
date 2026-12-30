@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 6,
+ "today": 7,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "sich freuen auf",
+   "meaning": "look forward to",
+   "example": "Ich freue mich sehr auf das Wochenende.",
+   "translation": "I am really looking forward to the weekend.",
+   "hint": "auf + Akkusativ",
+   "date": "2026-12-30",
+   "time": "11:07",
+   "exam": false
+  },
   {
    "word": "komplex",
    "meaning": "complex / complicated",
@@ -394,16 +404,6 @@
    "hint": "Pl. Aussichten",
    "date": "2026-12-27",
    "time": "10:07",
-   "exam": false
-  },
-  {
-   "word": "in Kraft treten",
-   "meaning": "come into force / take effect",
-   "example": "Das neue Gesetz tritt nächsten Monat in Kraft.",
-   "translation": "The new law comes into force next month.",
-   "hint": "",
-   "date": "2026-12-27",
-   "time": "09:37",
    "exam": false
   }
  ],
