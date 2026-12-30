@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 5,
+ "today": 6,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "komplex",
+   "meaning": "complex / complicated",
+   "example": "Die technischen Zusammenhänge sind für Laien zu komplex.",
+   "translation": "The technical connections are too complex for laypeople.",
+   "hint": "",
+   "date": "2026-12-30",
+   "time": "10:37",
+   "exam": false
+  },
   {
    "word": "sich verzögern",
    "meaning": "be delayed / postpone",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-27",
    "time": "09:37",
-   "exam": false
-  },
-  {
-   "word": "stattdessen",
-   "meaning": "instead / rather",
-   "example": "Er hat nicht zugesagt, sondern stattdessen eine Absage erteilt.",
-   "translation": "He did not agree, but instead declined.",
-   "hint": "",
-   "date": "2026-12-27",
-   "time": "09:07",
    "exam": false
   }
  ],
