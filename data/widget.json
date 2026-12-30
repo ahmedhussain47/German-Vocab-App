@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 12,
+ "today": 13,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "sofern",
+   "meaning": "if / provided that",
+   "example": "Sofern das Wetter mitspielt, fahren wir ans Meer.",
+   "translation": "Provided the weather cooperates, we will drive to the sea.",
+   "hint": "",
+   "date": "2026-12-30",
+   "time": "14:07",
+   "exam": false
+  },
   {
    "word": "ebenfalls",
    "meaning": "also / too",
@@ -394,16 +404,6 @@
    "hint": "Pl. die Staus",
    "date": "2026-12-27",
    "time": "13:07",
-   "exam": false
-  },
-  {
-   "word": "sich ärgern über",
-   "meaning": "to be annoyed about",
-   "example": "Ich ärgere mich über die verspätete Lieferung.",
-   "translation": "I am annoyed about the delayed delivery.",
-   "hint": "über + Akkusativ",
-   "date": "2026-12-27",
-   "time": "12:39",
    "exam": false
   }
  ],
