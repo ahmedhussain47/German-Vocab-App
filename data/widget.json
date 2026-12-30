@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 7,
+ "today": 8,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "in Frage stellen",
+   "meaning": "call into question / challenge",
+   "example": "Die neuen Ergebnisse stellen die alte Theorie in Frage.",
+   "translation": "The new results call the old theory into question.",
+   "hint": "",
+   "date": "2026-12-30",
+   "time": "11:37",
+   "exam": false
+  },
   {
    "word": "sich freuen auf",
    "meaning": "look forward to",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-27",
    "time": "10:37",
-   "exam": false
-  },
-  {
-   "word": "die Aussicht",
-   "meaning": "prospect / outlook",
-   "example": "Die Aussichten auf einen neuen Job sind gut.",
-   "translation": "The prospects for a new job are good.",
-   "hint": "Pl. Aussichten",
-   "date": "2026-12-27",
-   "time": "10:07",
    "exam": false
   }
  ],
