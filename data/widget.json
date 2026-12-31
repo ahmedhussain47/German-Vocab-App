@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 9,
+ "today": 10,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "wesentlich",
+   "meaning": "essential / substantial",
+   "example": "Das ist ein wesentlicher Unterschied zwischen den beiden Modellen.",
+   "translation": "That is an essential difference between the two models.",
+   "hint": "",
+   "date": "2026-12-31",
+   "time": "12:37",
+   "exam": false
+  },
   {
    "word": "begründen",
    "meaning": "justify / account for",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-28",
    "time": "11:52",
-   "exam": false
-  },
-  {
-   "word": "idealerweise",
-   "meaning": "ideally / if possible",
-   "example": "Idealerweise nutzt man für kurze Wege das Fahrrad.",
-   "translation": "Ideally, one uses the bicycle for short distances.",
-   "hint": "",
-   "date": "2026-12-28",
-   "time": "11:22",
    "exam": false
   }
  ],
