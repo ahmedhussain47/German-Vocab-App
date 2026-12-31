@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 2,
+ "today": 3,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "beanstanden",
+   "meaning": "object to / dispute",
+   "example": "Wir beanstanden die Rechnung aus dem Juni.",
+   "translation": "We are disputing the invoice from June.",
+   "hint": "",
+   "date": "2026-12-31",
+   "time": "09:07",
+   "exam": false
+  },
   {
    "word": "die bilanz",
    "meaning": "balance / assessment",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-28",
    "time": "08:07",
-   "exam": false
-  },
-  {
-   "word": "verträglich",
-   "meaning": "socially acceptable / tolerable",
-   "example": "Die Lösung muss sozial verträglich sein.",
-   "translation": "The solution must be socially tolerable.",
-   "hint": "",
-   "date": "2026-12-27",
-   "time": "14:07",
    "exam": false
   }
  ],
