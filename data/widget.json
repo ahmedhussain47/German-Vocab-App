@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 5,
+ "today": 6,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "insoweit",
+   "meaning": "insofar / to that extent",
+   "example": "Insoweit teile ich Ihre Meinung nicht.",
+   "translation": "To that extent, I do not share your opinion.",
+   "hint": "",
+   "date": "2026-12-31",
+   "time": "10:37",
+   "exam": false
+  },
   {
    "word": "voraussichtlich",
    "meaning": "probably / expectedly",
@@ -394,16 +404,6 @@
    "hint": "Pl. die Gentrifizierungen",
    "date": "2026-12-28",
    "time": "09:37",
-   "exam": false
-  },
-  {
-   "word": "sich stützen auf",
-   "meaning": "be based on",
-   "example": "Die Theorie stützt sich auf neue Daten.",
-   "translation": "The theory is based on new data.",
-   "hint": "auf + Akkusativ",
-   "date": "2026-12-28",
-   "time": "09:09",
    "exam": false
   }
  ],
