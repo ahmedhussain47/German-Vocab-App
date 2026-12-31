@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 12,
+ "today": 13,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "etwas auf die leichte Schulter nehmen",
+   "meaning": "take lightly / underestimate",
+   "example": "Du solltest die Frist nicht auf die leichte Schulter nehmen.",
+   "translation": "You shouldn't take the deadline lightly.",
+   "hint": "",
+   "date": "2026-12-31",
+   "time": "14:07",
+   "exam": false
+  },
   {
    "word": "sich aufregen über",
    "meaning": "get annoyed about / be upset about",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-28",
    "time": "13:22",
-   "exam": false
-  },
-  {
-   "word": "die Umleitung",
-   "meaning": "detour / alternative route",
-   "example": "Wegen der Sperrung gibt es eine Umleitung durch die Altstadt.",
-   "translation": "Because of the closure, there is a detour through the old town.",
-   "hint": "Pl. Umleitungen",
-   "date": "2026-12-28",
-   "time": "12:52",
    "exam": false
   }
  ],
