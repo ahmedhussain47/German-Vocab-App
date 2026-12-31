@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 10,
+ "today": 11,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "außerdem",
+   "meaning": "furthermore / moreover",
+   "example": "Außerdem ist die Bahnverbindung sehr unzuverlässig.",
+   "translation": "Furthermore, the train connection is very unreliable.",
+   "hint": "",
+   "date": "2026-12-31",
+   "time": "13:07",
+   "exam": false
+  },
   {
    "word": "wesentlich",
    "meaning": "essential / substantial",
@@ -394,16 +404,6 @@
    "hint": "auf + Akkusativ",
    "date": "2026-12-28",
    "time": "12:22",
-   "exam": false
-  },
-  {
-   "word": "deshalb",
-   "meaning": "therefore / for that reason",
-   "example": "Die Mieten steigen, deshalb ziehen viele junge Familien aufs Land.",
-   "translation": "Rents are rising, therefore many young families are moving to the countryside.",
-   "hint": "",
-   "date": "2026-12-28",
-   "time": "11:52",
    "exam": false
   }
  ],
