@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 7,
+ "today": 8,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Zulassung",
+   "meaning": "admission / acceptance",
+   "example": "Die Zulassung zum Masterstudiengang ist begrenzt.",
+   "translation": "Admission to the master's program is limited.",
+   "hint": "Pl. die Zulassungen",
+   "date": "2026-12-31",
+   "time": "11:37",
+   "exam": false
+  },
   {
    "word": "sich bemühen um",
    "meaning": "strive for / apply for",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-28",
    "time": "10:37",
-   "exam": false
-  },
-  {
-   "word": "sanieren",
-   "meaning": "to renovate / to refurbish / to restore",
-   "example": "Die Stadt will die alten Wohnblocks energetisch sanieren.",
-   "translation": "The city wants to energetically renovate the old apartment blocks.",
-   "hint": "",
-   "date": "2026-12-28",
-   "time": "10:07",
    "exam": false
   }
  ],
