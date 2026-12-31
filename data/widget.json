@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 8,
+ "today": 9,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "begründen",
+   "meaning": "justify / account for",
+   "example": "Sie muss ihre Entscheidung schriftlich begründen.",
+   "translation": "She must justify her decision in writing.",
+   "hint": "",
+   "date": "2026-12-31",
+   "time": "12:07",
+   "exam": false
+  },
   {
    "word": "die Zulassung",
    "meaning": "admission / acceptance",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-28",
    "time": "11:22",
-   "exam": false
-  },
-  {
-   "word": "lebenswert",
-   "meaning": "livable / worth living",
-   "example": "Eine lebenswerte Stadt braucht gute öffentliche Verkehrsmittel.",
-   "translation": "A livable city needs good public transport.",
-   "hint": "",
-   "date": "2026-12-28",
-   "time": "10:37",
    "exam": false
   }
  ],
