@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 6,
+ "today": 7,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "sich bemühen um",
+   "meaning": "strive for / apply for",
+   "example": "Sie bemüht sich um eine Stelle im Museum.",
+   "translation": "She is applying for a position at the museum.",
+   "hint": "um + Akkusativ",
+   "date": "2026-12-31",
+   "time": "11:07",
+   "exam": false
+  },
   {
    "word": "insoweit",
    "meaning": "insofar / to that extent",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-28",
    "time": "10:07",
-   "exam": false
-  },
-  {
-   "word": "die Gentrifizierung",
-   "meaning": "gentrification / displacement through renovation",
-   "example": "Die Gentrifizierung verdrängt viele einkommensschwache Haushalte aus den Stadtvierteln.",
-   "translation": "Gentrification displaces many low-income households from the city districts.",
-   "hint": "Pl. die Gentrifizierungen",
-   "date": "2026-12-28",
-   "time": "09:37",
    "exam": false
   }
  ],
