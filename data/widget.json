@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 12,
+ "today": 13,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Quote",
+   "meaning": "quota / proportion",
+   "example": "Die Firma will die Quote für Frauen in Führungspositionen erhöhen.",
+   "translation": "The company wants to increase the quota for women in leadership positions.",
+   "hint": "Pl. die Quoten",
+   "date": "2027-01-01",
+   "time": "14:07",
+   "exam": false
+  },
   {
    "word": "Kontakt pflegen",
    "meaning": "maintain contact / keep in touch",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-29",
    "time": "13:52",
-   "exam": false
-  },
-  {
-   "word": "erforderlich",
-   "meaning": "required / necessary",
-   "example": "Für diese Stelle sind Englischkenntnisse erforderlich.",
-   "translation": "English skills are required for this position.",
-   "hint": "",
-   "date": "2026-12-29",
-   "time": "13:22",
    "exam": false
   }
  ],
