@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 2,
+ "today": 3,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "entscheidend",
+   "meaning": "decisive / crucial",
+   "example": "Das war ein entscheidender Punkt in der Debatte.",
+   "translation": "That was a decisive point in the debate.",
+   "hint": "",
+   "date": "2027-01-01",
+   "time": "09:07",
+   "exam": false
+  },
   {
    "word": "vorschlagen",
    "meaning": "suggest / propose",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-29",
    "time": "08:42",
-   "exam": false
-  },
-  {
-   "word": "theoretisch",
-   "meaning": "theoretically / in theory",
-   "example": "Theoretisch klingt das gut, aber praktisch ist es schwierig.",
-   "translation": "Theoretically that sounds good, but in practice it is difficult.",
-   "hint": "",
-   "date": "2026-12-29",
-   "time": "08:09",
    "exam": false
   }
  ],
