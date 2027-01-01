@@ -409,84 +409,84 @@
  ],
  "patterns": [
   {
-   "word": "sympathisch",
-   "english": "sympathetic",
-   "meaning": "likeable",
-   "example": "Dein Kollege ist sympathisch.",
-   "translation": "Your colleague is likeable.",
+   "word": "engagiert",
+   "english": "engaged",
+   "meaning": "committed",
+   "example": "Sie ist sehr engagiert.",
+   "translation": "She is very committed.",
    "pattern": "False friends"
   },
   {
-   "word": "wer",
-   "english": "where",
-   "meaning": "who",
-   "example": "Wer ist das?",
-   "translation": "Who is that?",
+   "word": "genial",
+   "english": "genial",
+   "meaning": "brilliant",
+   "example": "Die Idee ist genial!",
+   "translation": "The idea is brilliant!",
    "pattern": "False friends"
   },
   {
-   "word": "will",
-   "english": "will",
-   "meaning": "want",
-   "example": "Ich will nach Hause.",
-   "translation": "I want to go home.",
+   "word": "familiär",
+   "english": "familiar",
+   "meaning": "family-related, informal",
+   "example": "Die Atmosphäre ist familiär.",
+   "translation": "The atmosphere is informal.",
    "pattern": "False friends"
   },
   {
-   "word": "die Wand",
-   "english": "wand",
-   "meaning": "wall",
-   "example": "Das Bild hängt an der Wand.",
-   "translation": "The picture hangs on the wall.",
+   "word": "stark",
+   "english": "stark",
+   "meaning": "strong",
+   "example": "Der Kaffee ist sehr stark.",
+   "translation": "The coffee is very strong.",
    "pattern": "False friends"
   },
   {
-   "word": "der Rat",
-   "english": "rat",
-   "meaning": "advice",
-   "example": "Kannst du mir einen Rat geben?",
-   "translation": "Can you give me some advice?",
+   "word": "die Fabrik",
+   "english": "fabric",
+   "meaning": "factory",
+   "example": "Die Fabrik ist geschlossen.",
+   "translation": "The factory is closed.",
    "pattern": "False friends"
   },
   {
-   "word": "der See",
+   "word": "die Chips",
+   "english": "chips",
+   "meaning": "crisps",
+   "example": "Wir essen Chips beim Film.",
+   "translation": "We eat crisps while watching the film.",
+   "pattern": "False friends"
+  },
+  {
+   "word": "nachkommen",
+   "english": "come",
+   "meaning": "to come later, catch up",
+   "example": "Ihr geht schon vor, ich komme nach.",
+   "translation": "You go ahead, I'll come along later.",
+   "pattern": "Prefix nach-"
+  },
+  {
+   "word": "nachsehen",
    "english": "see",
-   "meaning": "lake",
-   "example": "Wir schwimmen im See.",
-   "translation": "We swim in the lake.",
-   "pattern": "False friends"
+   "meaning": "to check, look into",
+   "example": "Ich sehe nach, ob die Bahn pünktlich ist.",
+   "translation": "I'll check whether the train is on time.",
+   "pattern": "Prefix nach-"
   },
   {
-   "word": "hell",
-   "english": "hell",
-   "meaning": "bright",
-   "example": "Das Zimmer ist schön hell.",
-   "translation": "The room is nicely bright.",
-   "pattern": "False friends"
+   "word": "nachgehen",
+   "english": "go",
+   "meaning": "to pursue (a job)",
+   "example": "Sie geht einem Handwerk nach.",
+   "translation": "She pursues a trade.",
+   "pattern": "Prefix nach-"
   },
   {
-   "word": "spenden",
-   "english": "spend",
-   "meaning": "donate",
-   "example": "Wir spenden Geld für Kinder.",
-   "translation": "We donate money for children.",
-   "pattern": "False friends"
-  },
-  {
-   "word": "die Rente",
-   "english": "rent",
-   "meaning": "pension",
-   "example": "Er geht bald in Rente.",
-   "translation": "He's retiring soon.",
-   "pattern": "False friends"
-  },
-  {
-   "word": "blank",
-   "english": "blank",
-   "meaning": "shiny, broke",
-   "example": "Ich bin total blank.",
-   "translation": "I'm totally broke.",
-   "pattern": "False friends"
+   "word": "nachlesen",
+   "english": "read",
+   "meaning": "to read up on, look up later",
+   "example": "Die Regeln kannst du später nachlesen.",
+   "translation": "You can read up on the rules later.",
+   "pattern": "Prefix nach-"
   }
  ],
  "batches": [
@@ -4675,6 +4675,52 @@
     [
      "blank",
      "blank"
+    ]
+   ]
+  },
+  {
+   "id": 73,
+   "pattern": "False friends + Prefix nach-",
+   "words": [
+    [
+     "engaged",
+     "engagiert"
+    ],
+    [
+     "genial",
+     "genial"
+    ],
+    [
+     "familiar",
+     "familiär"
+    ],
+    [
+     "stark",
+     "stark"
+    ],
+    [
+     "fabric",
+     "die Fabrik"
+    ],
+    [
+     "chips",
+     "die Chips"
+    ],
+    [
+     "come",
+     "nachkommen"
+    ],
+    [
+     "see",
+     "nachsehen"
+    ],
+    [
+     "go",
+     "nachgehen"
+    ],
+    [
+     "read",
+     "nachlesen"
     ]
    ]
   }
