@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 10,
+ "today": 11,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "sich freuen über",
+   "meaning": "be happy about / be pleased with",
+   "example": "Ich freue mich über deine Nachricht.",
+   "translation": "I'm happy about your message.",
+   "hint": "über + Akkusativ",
+   "date": "2027-01-01",
+   "time": "13:07",
+   "exam": false
+  },
   {
    "word": "selbst wenn",
    "meaning": "even if / even though",
@@ -394,16 +404,6 @@
    "hint": "Pl. Grundlagen",
    "date": "2026-12-29",
    "time": "12:52",
-   "exam": false
-  },
-  {
-   "word": "Unterstützung leisten",
-   "meaning": "provide support / lend support",
-   "example": "Der Arbeitgeber leistet Unterstützung bei der Weiterbildung.",
-   "translation": "The employer provides support for further training.",
-   "hint": "",
-   "date": "2026-12-29",
-   "time": "12:22",
    "exam": false
   }
  ],
