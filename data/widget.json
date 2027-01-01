@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 11,
+ "today": 12,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "Kontakt pflegen",
+   "meaning": "maintain contact / keep in touch",
+   "example": "Wir pflegen Kontakt zu unseren Partnern.",
+   "translation": "We maintain contact with our partners.",
+   "hint": "",
+   "date": "2027-01-01",
+   "time": "13:37",
+   "exam": false
+  },
   {
    "word": "sich freuen über",
    "meaning": "be happy about / be pleased with",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-29",
    "time": "13:22",
-   "exam": false
-  },
-  {
-   "word": "die Grundlage",
-   "meaning": "basis / foundation",
-   "example": "Diese Studie bildet die Grundlage für weitere Forschungen.",
-   "translation": "This study forms the basis for further research.",
-   "hint": "Pl. Grundlagen",
-   "date": "2026-12-29",
-   "time": "12:52",
    "exam": false
   }
  ],
