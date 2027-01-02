@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 1,
+ "today": 2,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "idyllisch",
+   "meaning": "idyllic / picturesque",
+   "example": "Das kleine Dorf am See ist besonders idyllisch.",
+   "translation": "The small village by the lake is especially idyllic.",
+   "hint": "",
+   "date": "2027-01-02",
+   "time": "08:37",
+   "exam": false
+  },
   {
    "word": "befristen",
    "meaning": "limit to a fixed term / fix a term",
@@ -394,16 +404,6 @@
    "hint": "auf + Akkusativ",
    "date": "2026-12-30",
    "time": "08:39",
-   "exam": false
-  },
-  {
-   "word": "sobald",
-   "meaning": "as soon as",
-   "example": "Sobald die Ergebnisse vorliegen, informieren wir Sie.",
-   "translation": "As soon as the results are available, we will inform you.",
-   "hint": "",
-   "date": "2026-12-30",
-   "time": "08:11",
    "exam": false
   }
  ],
