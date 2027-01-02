@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 12,
+ "today": 13,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "belastbar",
+   "meaning": "resilient / stress-resistant",
+   "example": "Im Beruf ist es wichtig, belastbar zu sein.",
+   "translation": "In the workplace, it is important to be resilient.",
+   "hint": "",
+   "date": "2027-01-02",
+   "time": "14:07",
+   "exam": false
+  },
   {
    "word": "entstehen",
    "meaning": "arise / develop / originate",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-30",
    "time": "14:07",
-   "exam": false
-  },
-  {
-   "word": "ebenfalls",
-   "meaning": "also / too",
-   "example": "Sie kommt ebenfalls aus Österreich.",
-   "translation": "She also comes from Austria.",
-   "hint": "",
-   "date": "2026-12-30",
-   "time": "13:37",
    "exam": false
   }
  ],
