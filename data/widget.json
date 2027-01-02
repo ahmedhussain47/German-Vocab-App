@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 10,
+ "today": 11,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "die Zugehörigkeit",
+   "meaning": "belonging / connection",
+   "example": "Viele Migranten suchen nach Zugehörigkeit in ihrer neuen Heimat.",
+   "translation": "Many migrants seek a sense of belonging in their new home.",
+   "hint": "",
+   "date": "2027-01-02",
+   "time": "13:07",
+   "exam": false
+  },
   {
    "word": "sich für etw. interessieren",
    "meaning": "be interested in",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-30",
    "time": "13:07",
-   "exam": false
-  },
-  {
-   "word": "verhängen",
-   "meaning": "impose / sentence",
-   "example": "Das Gericht verhängt eine hohe Geldstrafe.",
-   "translation": "The court imposes a high fine.",
-   "hint": "",
-   "date": "2026-12-30",
-   "time": "12:37",
    "exam": false
   }
  ],
