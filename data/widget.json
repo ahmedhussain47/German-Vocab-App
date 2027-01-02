@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 3,
+ "today": 4,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "Kontakt aufnehmen",
+   "meaning": "get in touch / make contact",
+   "example": "Ich werde morgen Kontakt mit Ihnen aufnehmen.",
+   "translation": "I will get in touch with you tomorrow.",
+   "hint": "",
+   "date": "2027-01-02",
+   "time": "09:37",
+   "exam": false
+  },
   {
    "word": "hoffen auf",
    "meaning": "hope for",
@@ -394,16 +404,6 @@
    "hint": "Pl. die Algorithmen",
    "date": "2026-12-30",
    "time": "09:37",
-   "exam": false
-  },
-  {
-   "word": "ins Gewicht fallen",
-   "meaning": "carry weight / be important",
-   "example": "Dieses Argument fällt ins Gewicht.",
-   "translation": "This argument carries weight.",
-   "hint": "",
-   "date": "2026-12-30",
-   "time": "09:07",
    "exam": false
   }
  ],
