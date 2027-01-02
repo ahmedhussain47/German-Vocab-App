@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 8,
+ "today": 9,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "zwar",
+   "meaning": "indeed / although",
+   "example": "Zwar ist der Kurs teuer, aber er lohnt sich.",
+   "translation": "Although the course is expensive, it is worth it.",
+   "hint": "",
+   "date": "2027-01-02",
+   "time": "12:07",
+   "exam": false
+  },
   {
    "word": "anschließend",
    "meaning": "subsequently / afterwards",
@@ -394,16 +404,6 @@
    "hint": "Pl. die Emissionen",
    "date": "2026-12-30",
    "time": "12:07",
-   "exam": false
-  },
-  {
-   "word": "in Frage stellen",
-   "meaning": "call into question / challenge",
-   "example": "Die neuen Ergebnisse stellen die alte Theorie in Frage.",
-   "translation": "The new results call the old theory into question.",
-   "hint": "",
-   "date": "2026-12-30",
-   "time": "11:37",
    "exam": false
   }
  ],
