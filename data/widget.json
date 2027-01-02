@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 11,
+ "today": 12,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "entstehen",
+   "meaning": "arise / develop / originate",
+   "example": "Viele Krankheiten entstehen durch eine ungesunde Ernährung.",
+   "translation": "Many diseases arise from an unhealthy diet.",
+   "hint": "",
+   "date": "2027-01-02",
+   "time": "13:37",
+   "exam": false
+  },
   {
    "word": "die Zugehörigkeit",
    "meaning": "belonging / connection",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-30",
    "time": "13:37",
-   "exam": false
-  },
-  {
-   "word": "überlastet",
-   "meaning": "overloaded / overburdened",
-   "example": "Die Autobahn ist am Morgen stark überlastet.",
-   "translation": "The motorway is heavily overloaded in the morning.",
-   "hint": "",
-   "date": "2026-12-30",
-   "time": "13:07",
    "exam": false
   }
  ],
