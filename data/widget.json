@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 2,
+ "today": 3,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "hoffen auf",
+   "meaning": "hope for",
+   "example": "Ich hoffe auf eine schnelle Antwort.",
+   "translation": "I hope for a quick reply.",
+   "hint": "auf + Akkusativ",
+   "date": "2027-01-02",
+   "time": "09:07",
+   "exam": false
+  },
   {
    "word": "idyllisch",
    "meaning": "idyllic / picturesque",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-30",
    "time": "09:07",
-   "exam": false
-  },
-  {
-   "word": "sich vorbereiten auf",
-   "meaning": "prepare for",
-   "example": "Sie bereitet sich auf die Prüfung vor.",
-   "translation": "She is preparing for the exam.",
-   "hint": "auf + Akkusativ",
-   "date": "2026-12-30",
-   "time": "08:39",
    "exam": false
   }
  ],
