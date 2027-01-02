@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 7,
+ "today": 8,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "anschließend",
+   "meaning": "subsequently / afterwards",
+   "example": "Nach dem Seminar gehe ich anschließend in die Mensa.",
+   "translation": "After the seminar, I then go to the cafeteria.",
+   "hint": "",
+   "date": "2027-01-02",
+   "time": "11:37",
+   "exam": false
+  },
   {
    "word": "kritisch",
    "meaning": "critical / skeptical",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-30",
    "time": "11:37",
-   "exam": false
-  },
-  {
-   "word": "sich freuen auf",
-   "meaning": "look forward to",
-   "example": "Ich freue mich sehr auf das Wochenende.",
-   "translation": "I am really looking forward to the weekend.",
-   "hint": "auf + Akkusativ",
-   "date": "2026-12-30",
-   "time": "11:07",
    "exam": false
   }
  ],
