@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 0,
+ "today": 1,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "befristen",
+   "meaning": "limit to a fixed term / fix a term",
+   "example": "Der Arbeitsvertrag wurde auf zwei Jahre befristet.",
+   "translation": "The employment contract was limited to a period of two years.",
+   "hint": "",
+   "date": "2027-01-02",
+   "time": "08:08",
+   "exam": false
+  },
   {
    "word": "die Quote",
    "meaning": "quota / proportion",
@@ -394,16 +404,6 @@
    "hint": "",
    "date": "2026-12-30",
    "time": "08:11",
-   "exam": false
-  },
-  {
-   "word": "derzeit",
-   "meaning": "at present / currently",
-   "example": "Derzeit gibt es noch keine endgültige Lösung.",
-   "translation": "At present, there is no final solution yet.",
-   "hint": "",
-   "date": "2026-12-29",
-   "time": "13:52",
    "exam": false
   }
  ],
