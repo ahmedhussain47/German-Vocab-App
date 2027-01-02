@@ -1,11 +1,21 @@
 {
  "timezone": "Europe/Berlin",
- "today": 6,
+ "today": 7,
  "exam_list": {
   "done": 109,
   "total": 109
  },
  "words": [
+  {
+   "word": "kritisch",
+   "meaning": "critical / skeptical",
+   "example": "Viele Experten sind kritisch gegenüber dem neuen Gesetz.",
+   "translation": "Many experts are critical of the new law.",
+   "hint": "",
+   "date": "2027-01-02",
+   "time": "11:07",
+   "exam": false
+  },
   {
    "word": "beantragen",
    "meaning": "apply for / request",
@@ -394,16 +404,6 @@
    "hint": "auf + Akkusativ",
    "date": "2026-12-30",
    "time": "11:07",
-   "exam": false
-  },
-  {
-   "word": "komplex",
-   "meaning": "complex / complicated",
-   "example": "Die technischen Zusammenhänge sind für Laien zu komplex.",
-   "translation": "The technical connections are too complex for laypeople.",
-   "hint": "",
-   "date": "2026-12-30",
-   "time": "10:37",
    "exam": false
   }
  ],
